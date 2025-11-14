@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: d8e2c31480c384b38bebcce416ad6767
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5461803050701037461
+    second: mboh lah_0
+  - first:
+      213: -1333765922595190370
+    second: mboh lah_1
+  - first:
+      213: -7924367894689850913
+    second: mboh lah_2
+  - first:
+      213: -1313580139907611345
+    second: mboh lah_3
+  - first:
+      213: 5203951042824324767
+    second: mboh lah_4
+  - first:
+      213: -3570189736624450804
+    second: mboh lah_5
+  - first:
+      213: -8727370188036902781
+    second: mboh lah_6
+  - first:
+      213: 2594514543128709134
+    second: mboh lah_7
+  - first:
+      213: -1255025940572637371
+    second: mboh lah_8
+  - first:
+      213: 1083551211844356266
+    second: mboh lah_9
+  - first:
+      213: 5489320979243683441
+    second: mboh lah_10
+  - first:
+      213: -7225854844967472048
+    second: mboh lah_11
+  - first:
+      213: -8224725260450879223
+    second: mboh lah_12
+  - first:
+      213: 3395869225460543515
+    second: mboh lah_13
+  - first:
+      213: -5939977422780162842
+    second: mboh lah_14
+  - first:
+      213: 1863303444846552153
+    second: mboh lah_15
+  - first:
+      213: 6444211288121616631
+    second: mboh lah_16
+  - first:
+      213: -3142040218352566450
+    second: mboh lah_17
+  - first:
+      213: 4928692516956837834
+    second: mboh lah_18
+  - first:
+      213: 140857601551009485
+    second: mboh lah_19
+  - first:
+      213: 2762857408898190101
+    second: mboh lah_20
+  - first:
+      213: -2118954597488570926
+    second: mboh lah_21
+  - first:
+      213: 6570870681055076726
+    second: mboh lah_22
+  - first:
+      213: 420782668254142785
+    second: mboh lah_23
+  - first:
+      213: 1057573050385282064
+    second: mboh lah_24
+  - first:
+      213: 2571644293021746141
+    second: mboh lah_25
+  - first:
+      213: -2816913092856953397
+    second: mboh lah_26
+  - first:
+      213: 9078591402469416136
+    second: mboh lah_27
+  - first:
+      213: 4205661206990089068
+    second: mboh lah_28
+  - first:
+      213: 6907427967238902074
+    second: mboh lah_29
+  - first:
+      213: 7895519247239810923
+    second: mboh lah_30
+  - first:
+      213: -8449284194255459629
+    second: mboh lah_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mboh lah_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 356
+        width: 547
+        height: 481
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f1e2ecfe83ccb40800000000000000
+      internalID: 5461803050701037461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_1
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 0
+        width: 2134
+        height: 837
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e994132c5f28d7de0800000000000000
+      internalID: -1333765922595190370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_2
+      rect:
+        serializedVersion: 2
+        x: 2712
+        y: 343
+        width: 963
+        height: 494
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd95087826df60290800000000000000
+      internalID: -7924367894689850913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_3
+      rect:
+        serializedVersion: 2
+        x: 4351
+        y: 368
+        width: 613
+        height: 469
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f258cc882d935cde0800000000000000
+      internalID: -1313580139907611345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_4
+      rect:
+        serializedVersion: 2
+        x: 5350
+        y: 268
+        width: 1929
+        height: 569
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f964118d6e5283840800000000000000
+      internalID: 5203951042824324767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_5
+      rect:
+        serializedVersion: 2
+        x: 8124
+        y: 693
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0311c7a953247ec0800000000000000
+      internalID: -3570189736624450804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_6
+      rect:
+        serializedVersion: 2
+        x: 8164
+        y: 688
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380f9b6bd0722e680800000000000000
+      internalID: -8727370188036902781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_7
+      rect:
+        serializedVersion: 2
+        x: 8260
+        y: 694
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0885cb0b31910420800000000000000
+      internalID: 2594514543128709134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_8
+      rect:
+        serializedVersion: 2
+        x: 9449
+        y: 339
+        width: 677
+        height: 498
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54774447e80459ee0800000000000000
+      internalID: -1255025940572637371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_9
+      rect:
+        serializedVersion: 2
+        x: 12058
+        y: 559
+        width: 428
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa84de5161c890f00800000000000000
+      internalID: 1083551211844356266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_10
+      rect:
+        serializedVersion: 2
+        x: 13467
+        y: 0
+        width: 583
+        height: 712
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e4be1d85cfd2c40800000000000000
+      internalID: 5489320979243683441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_11
+      rect:
+        serializedVersion: 2
+        x: 18511
+        y: 0
+        width: 941
+        height: 804
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054bd2f7d4b98bb90800000000000000
+      internalID: -7225854844967472048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_12
+      rect:
+        serializedVersion: 2
+        x: 19773
+        y: 0
+        width: 1456
+        height: 780
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 909a4abb3f7ebdd80800000000000000
+      internalID: -8224725260450879223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_13
+      rect:
+        serializedVersion: 2
+        x: 23036
+        y: 0
+        width: 830
+        height: 837
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10b147811d802f20800000000000000
+      internalID: 3395869225460543515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_14
+      rect:
+        serializedVersion: 2
+        x: 8211
+        y: 0
+        width: 498
+        height: 620
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec195d5106f09da0800000000000000
+      internalID: -5939977422780162842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_15
+      rect:
+        serializedVersion: 2
+        x: 14152
+        y: 0
+        width: 944
+        height: 630
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95427d26c98cbd910800000000000000
+      internalID: 1863303444846552153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_16
+      rect:
+        serializedVersion: 2
+        x: 17567
+        y: 537
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f82d0e06007e6950800000000000000
+      internalID: 6444211288121616631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_17
+      rect:
+        serializedVersion: 2
+        x: 22796
+        y: 0
+        width: 341
+        height: 549
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fba13911b3564d0800000000000000
+      internalID: -3142040218352566450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_18
+      rect:
+        serializedVersion: 2
+        x: 3337
+        y: 0
+        width: 703
+        height: 458
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac796581bbb366440800000000000000
+      internalID: 4928692516956837834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_19
+      rect:
+        serializedVersion: 2
+        x: 5034
+        y: 0
+        width: 430
+        height: 380
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc68c580e3d64f100800000000000000
+      internalID: 140857601551009485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_20
+      rect:
+        serializedVersion: 2
+        x: 6905
+        y: 131
+        width: 23
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51bce66dc24a75620800000000000000
+      internalID: 2762857408898190101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_21
+      rect:
+        serializedVersion: 2
+        x: 6990
+        y: 108
+        width: 20
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd43813506f792e0800000000000000
+      internalID: -2118954597488570926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_22
+      rect:
+        serializedVersion: 2
+        x: 7740
+        y: 0
+        width: 261
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6712159021c603b50800000000000000
+      internalID: 6570870681055076726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_23
+      rect:
+        serializedVersion: 2
+        x: 8768
+        y: 0
+        width: 541
+        height: 405
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141edec7b9be6d500800000000000000
+      internalID: 420782668254142785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_24
+      rect:
+        serializedVersion: 2
+        x: 9541
+        y: 0
+        width: 1372
+        height: 519
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014bd3806114dae00800000000000000
+      internalID: 1057573050385282064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_25
+      rect:
+        serializedVersion: 2
+        x: 11879
+        y: 0
+        width: 402
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3c83efbd050b320800000000000000
+      internalID: 2571644293021746141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_26
+      rect:
+        serializedVersion: 2
+        x: 15465
+        y: 0
+        width: 689
+        height: 452
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc54d19777058e8d0800000000000000
+      internalID: -2816913092856953397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_27
+      rect:
+        serializedVersion: 2
+        x: 16212
+        y: 0
+        width: 396
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ccda15b7c2adfd70800000000000000
+      internalID: 9078591402469416136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_28
+      rect:
+        serializedVersion: 2
+        x: 16620
+        y: 0
+        width: 1132
+        height: 489
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6be840d5928d5a30800000000000000
+      internalID: 4205661206990089068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_29
+      rect:
+        serializedVersion: 2
+        x: 17654
+        y: 15
+        width: 625
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a319fda932d1cdf50800000000000000
+      internalID: 6907427967238902074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_30
+      rect:
+        serializedVersion: 2
+        x: 21094
+        y: 13
+        width: 395
+        height: 435
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f0df05ce4829d60800000000000000
+      internalID: 7895519247239810923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mboh lah_31
+      rect:
+        serializedVersion: 2
+        x: 21778
+        y: 0
+        width: 566
+        height: 376
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3daa413aacc1eba80800000000000000
+      internalID: -8449284194255459629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mboh lah_0: 5461803050701037461
+      mboh lah_1: -1333765922595190370
+      mboh lah_10: 5489320979243683441
+      mboh lah_11: -7225854844967472048
+      mboh lah_12: -8224725260450879223
+      mboh lah_13: 3395869225460543515
+      mboh lah_14: -5939977422780162842
+      mboh lah_15: 1863303444846552153
+      mboh lah_16: 6444211288121616631
+      mboh lah_17: -3142040218352566450
+      mboh lah_18: 4928692516956837834
+      mboh lah_19: 140857601551009485
+      mboh lah_2: -7924367894689850913
+      mboh lah_20: 2762857408898190101
+      mboh lah_21: -2118954597488570926
+      mboh lah_22: 6570870681055076726
+      mboh lah_23: 420782668254142785
+      mboh lah_24: 1057573050385282064
+      mboh lah_25: 2571644293021746141
+      mboh lah_26: -2816913092856953397
+      mboh lah_27: 9078591402469416136
+      mboh lah_28: 4205661206990089068
+      mboh lah_29: 6907427967238902074
+      mboh lah_3: -1313580139907611345
+      mboh lah_30: 7895519247239810923
+      mboh lah_31: -8449284194255459629
+      mboh lah_4: 5203951042824324767
+      mboh lah_5: -3570189736624450804
+      mboh lah_6: -8727370188036902781
+      mboh lah_7: 2594514543128709134
+      mboh lah_8: -1255025940572637371
+      mboh lah_9: 1083551211844356266
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

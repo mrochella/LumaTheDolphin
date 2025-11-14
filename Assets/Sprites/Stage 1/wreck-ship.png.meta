@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: c06db536d09ec473a933951aeae746b6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1531665869729339353
+    second: wreck-ship_0
+  - first:
+      213: 6657952431858742095
+    second: wreck-ship_1
+  - first:
+      213: -6522916690024770086
+    second: wreck-ship_2
+  - first:
+      213: -9161172299591881908
+    second: wreck-ship_3
+  - first:
+      213: -3620905977215377570
+    second: wreck-ship_4
+  - first:
+      213: -2979986947754437020
+    second: wreck-ship_5
+  - first:
+      213: -7385302134131372693
+    second: wreck-ship_6
+  - first:
+      213: -4192167343464415729
+    second: wreck-ship_7
+  - first:
+      213: -2487161876099301132
+    second: wreck-ship_8
+  - first:
+      213: 3284809551865597815
+    second: wreck-ship_9
+  - first:
+      213: -7056592381734278552
+    second: wreck-ship_10
+  - first:
+      213: 1666009849990871459
+    second: wreck-ship_11
+  - first:
+      213: 2198824398255486267
+    second: wreck-ship_12
+  - first:
+      213: 4826673466244556003
+    second: wreck-ship_13
+  - first:
+      213: -1780150879810962319
+    second: wreck-ship_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: wreck-ship_0
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 668
+        width: 510
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d79ecf4ef1914510800000000000000
+      internalID: 1531665869729339353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wreck-ship_1
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 0
+        width: 695
+        height: 850
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f437360267cc56c50800000000000000
+      internalID: 6657952431858742095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wreck-ship_2
+      rect:
+        serializedVersion: 2
+        x: 2734
+        y: 0
+        width: 1127
+        height: 752
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad55b9f84d1f975a0800000000000000
+      internalID: -6522916690024770086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wreck-ship_3
+      rect:
+        serializedVersion: 2
+        x: 7944
+        y: 0
+        width: 1124
+        height: 960
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b6dacd45afcd080800000000000000
+      internalID: -9161172299591881908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wreck-ship_4
+      rect:
+        serializedVersion: 2
+        x: 9453
+        y: 0
+        width: 1739
+        height: 932
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f1df6b235ffbdc0800000000000000
+      internalID: -3620905977215377570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wreck-ship_5
+      rect:
+        serializedVersion: 2
+        x: 13353
+        y: 0
+        width: 991
+        height: 1000
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466dbcfd8a5f4a6d0800000000000000
+      internalID: -2979986947754437020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wreck-ship_6
+      rect:
+        serializedVersion: 2
+        x: 6816
+        y: 642
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d4a2886d2228990800000000000000
+      internalID: -7385302134131372693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wreck-ship_7
+      rect:
+        serializedVersion: 2
+        x: 13066
+        y: 0
+        width: 407
+        height: 655
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e7fcd130e62d5c0800000000000000
+      internalID: -4192167343464415729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wreck-ship_8
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 0
+        width: 480
+        height: 575
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f005348373db7dd0800000000000000
+      internalID: -2487161876099301132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wreck-ship_9
+      rect:
+        serializedVersion: 2
+        x: 4304
+        y: 0
+        width: 822
+        height: 540
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f42cd32ecf59d20800000000000000
+      internalID: 3284809551865597815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wreck-ship_10
+      rect:
+        serializedVersion: 2
+        x: 5196
+        y: 0
+        width: 473
+        height: 463
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a2002cd92f11e90800000000000000
+      internalID: -7056592381734278552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wreck-ship_11
+      rect:
+        serializedVersion: 2
+        x: 5684
+        y: 0
+        width: 1352
+        height: 584
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9f105b12bde1710800000000000000
+      internalID: 1666009849990871459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wreck-ship_12
+      rect:
+        serializedVersion: 2
+        x: 6920
+        y: 18
+        width: 746
+        height: 469
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35fa7de32bc38e10800000000000000
+      internalID: 2198824398255486267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wreck-ship_13
+      rect:
+        serializedVersion: 2
+        x: 11031
+        y: 16
+        width: 472
+        height: 519
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e46f4ad1f9cbf240800000000000000
+      internalID: 4826673466244556003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wreck-ship_14
+      rect:
+        serializedVersion: 2
+        x: 11849
+        y: 0
+        width: 676
+        height: 449
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17cb44ad432ab47e0800000000000000
+      internalID: -1780150879810962319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      wreck-ship_0: 1531665869729339353
+      wreck-ship_1: 6657952431858742095
+      wreck-ship_10: -7056592381734278552
+      wreck-ship_11: 1666009849990871459
+      wreck-ship_12: 2198824398255486267
+      wreck-ship_13: 4826673466244556003
+      wreck-ship_14: -1780150879810962319
+      wreck-ship_2: -6522916690024770086
+      wreck-ship_3: -9161172299591881908
+      wreck-ship_4: -3620905977215377570
+      wreck-ship_5: -2979986947754437020
+      wreck-ship_6: -7385302134131372693
+      wreck-ship_7: -4192167343464415729
+      wreck-ship_8: -2487161876099301132
+      wreck-ship_9: 3284809551865597815
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

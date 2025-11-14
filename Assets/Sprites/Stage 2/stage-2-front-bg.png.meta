@@ -1,0 +1,6565 @@
+fileFormatVersion: 2
+guid: d5cddb8a0e20747068703b017bbef95f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1517133931719877540
+    second: stage-2-front-bg_0
+  - first:
+      213: -6418920585255230913
+    second: stage-2-front-bg_1
+  - first:
+      213: 5689246383091807420
+    second: stage-2-front-bg_2
+  - first:
+      213: 1081845069091904430
+    second: stage-2-front-bg_3
+  - first:
+      213: 8935102207574164009
+    second: stage-2-front-bg_4
+  - first:
+      213: -2494594273947430990
+    second: stage-2-front-bg_5
+  - first:
+      213: -5564666121305891600
+    second: stage-2-front-bg_6
+  - first:
+      213: 9008243659809718275
+    second: stage-2-front-bg_7
+  - first:
+      213: 5456421568665306678
+    second: stage-2-front-bg_8
+  - first:
+      213: -1630942650186334398
+    second: stage-2-front-bg_9
+  - first:
+      213: 7377008899663360219
+    second: stage-2-front-bg_10
+  - first:
+      213: -8199948693770594270
+    second: stage-2-front-bg_11
+  - first:
+      213: -4177209670172563419
+    second: stage-2-front-bg_12
+  - first:
+      213: 6957264847814699144
+    second: stage-2-front-bg_13
+  - first:
+      213: -2757090703211002399
+    second: stage-2-front-bg_14
+  - first:
+      213: 4448377879907367944
+    second: stage-2-front-bg_15
+  - first:
+      213: -1412008250104571109
+    second: stage-2-front-bg_16
+  - first:
+      213: -5504874466506891975
+    second: stage-2-front-bg_17
+  - first:
+      213: 5364226273072697483
+    second: stage-2-front-bg_18
+  - first:
+      213: -5130308556773762348
+    second: stage-2-front-bg_19
+  - first:
+      213: -328427741163546592
+    second: stage-2-front-bg_20
+  - first:
+      213: -8512972155859534210
+    second: stage-2-front-bg_21
+  - first:
+      213: -4709272468651775614
+    second: stage-2-front-bg_22
+  - first:
+      213: -4131766397865281185
+    second: stage-2-front-bg_23
+  - first:
+      213: -1022642653663350077
+    second: stage-2-front-bg_24
+  - first:
+      213: 3976228170977437559
+    second: stage-2-front-bg_25
+  - first:
+      213: 7031104913073223093
+    second: stage-2-front-bg_26
+  - first:
+      213: 4836328423116685611
+    second: stage-2-front-bg_27
+  - first:
+      213: 668029804364834026
+    second: stage-2-front-bg_28
+  - first:
+      213: 7820381703518755509
+    second: stage-2-front-bg_29
+  - first:
+      213: 3731921525164118932
+    second: stage-2-front-bg_30
+  - first:
+      213: 8715639142645528418
+    second: stage-2-front-bg_31
+  - first:
+      213: -5403369119862709385
+    second: stage-2-front-bg_32
+  - first:
+      213: -5666993516674711987
+    second: stage-2-front-bg_33
+  - first:
+      213: 8008158996378926826
+    second: stage-2-front-bg_34
+  - first:
+      213: -3513411623182582234
+    second: stage-2-front-bg_35
+  - first:
+      213: 204227516625345667
+    second: stage-2-front-bg_36
+  - first:
+      213: -3072909494766867812
+    second: stage-2-front-bg_37
+  - first:
+      213: -5543986244292032767
+    second: stage-2-front-bg_38
+  - first:
+      213: 4263489001129409196
+    second: stage-2-front-bg_39
+  - first:
+      213: -5003109231244816724
+    second: stage-2-front-bg_40
+  - first:
+      213: -289241259917803673
+    second: stage-2-front-bg_41
+  - first:
+      213: 572529324998963852
+    second: stage-2-front-bg_42
+  - first:
+      213: 1280326781991773360
+    second: stage-2-front-bg_43
+  - first:
+      213: 6538392160048132082
+    second: stage-2-front-bg_44
+  - first:
+      213: -1788047209655172295
+    second: stage-2-front-bg_45
+  - first:
+      213: 6157741361770648640
+    second: stage-2-front-bg_46
+  - first:
+      213: 1474614085382296836
+    second: stage-2-front-bg_47
+  - first:
+      213: 8130351866236637908
+    second: stage-2-front-bg_48
+  - first:
+      213: 542600933661294529
+    second: stage-2-front-bg_49
+  - first:
+      213: 8827873454924236411
+    second: stage-2-front-bg_50
+  - first:
+      213: -1381492079697230809
+    second: stage-2-front-bg_51
+  - first:
+      213: 8271860578035181793
+    second: stage-2-front-bg_52
+  - first:
+      213: 666036716782036130
+    second: stage-2-front-bg_53
+  - first:
+      213: 7224306928841340971
+    second: stage-2-front-bg_54
+  - first:
+      213: -6044960659951496058
+    second: stage-2-front-bg_55
+  - first:
+      213: 6075882150338584029
+    second: stage-2-front-bg_56
+  - first:
+      213: 4353080461131767288
+    second: stage-2-front-bg_57
+  - first:
+      213: 3017500982692259827
+    second: stage-2-front-bg_58
+  - first:
+      213: 7788078210924728887
+    second: stage-2-front-bg_59
+  - first:
+      213: -3739553245330072717
+    second: stage-2-front-bg_60
+  - first:
+      213: 686878090242975299
+    second: stage-2-front-bg_61
+  - first:
+      213: 460053081628417363
+    second: stage-2-front-bg_62
+  - first:
+      213: 5968431920760632063
+    second: stage-2-front-bg_63
+  - first:
+      213: 6939016681547035187
+    second: stage-2-front-bg_64
+  - first:
+      213: -483314910852454913
+    second: stage-2-front-bg_65
+  - first:
+      213: 7638641334303227270
+    second: stage-2-front-bg_66
+  - first:
+      213: -2606635609397510086
+    second: stage-2-front-bg_67
+  - first:
+      213: 4696671948302789408
+    second: stage-2-front-bg_68
+  - first:
+      213: -3256425058478627245
+    second: stage-2-front-bg_69
+  - first:
+      213: -8702777877927999798
+    second: stage-2-front-bg_70
+  - first:
+      213: 1037681519277224812
+    second: stage-2-front-bg_71
+  - first:
+      213: -4273435355423088259
+    second: stage-2-front-bg_72
+  - first:
+      213: -9033908608216293061
+    second: stage-2-front-bg_73
+  - first:
+      213: -4028298650902173303
+    second: stage-2-front-bg_74
+  - first:
+      213: -4583555052216824435
+    second: stage-2-front-bg_75
+  - first:
+      213: 2455972215834570315
+    second: stage-2-front-bg_76
+  - first:
+      213: -5920971013439754485
+    second: stage-2-front-bg_77
+  - first:
+      213: -6898611423662712878
+    second: stage-2-front-bg_78
+  - first:
+      213: -7668620240733347973
+    second: stage-2-front-bg_79
+  - first:
+      213: -1291508520492126583
+    second: stage-2-front-bg_80
+  - first:
+      213: -3583895275669869501
+    second: stage-2-front-bg_81
+  - first:
+      213: 6875786226489199715
+    second: stage-2-front-bg_82
+  - first:
+      213: 6477774083010229469
+    second: stage-2-front-bg_83
+  - first:
+      213: 8921535439101968065
+    second: stage-2-front-bg_84
+  - first:
+      213: 4897904044796172971
+    second: stage-2-front-bg_85
+  - first:
+      213: -6281476503708115228
+    second: stage-2-front-bg_86
+  - first:
+      213: -5962021841667775344
+    second: stage-2-front-bg_87
+  - first:
+      213: -4945257597895971590
+    second: stage-2-front-bg_88
+  - first:
+      213: -848685431000668929
+    second: stage-2-front-bg_89
+  - first:
+      213: 5564678226543297185
+    second: stage-2-front-bg_90
+  - first:
+      213: 4106402922598618016
+    second: stage-2-front-bg_91
+  - first:
+      213: 4681800354832282529
+    second: stage-2-front-bg_92
+  - first:
+      213: -2413109187223994683
+    second: stage-2-front-bg_93
+  - first:
+      213: 8378377911600756675
+    second: stage-2-front-bg_94
+  - first:
+      213: 8910669117794883530
+    second: stage-2-front-bg_95
+  - first:
+      213: -4421094428669217730
+    second: stage-2-front-bg_96
+  - first:
+      213: -5837994968406376882
+    second: stage-2-front-bg_97
+  - first:
+      213: 2073483520770356312
+    second: stage-2-front-bg_98
+  - first:
+      213: 6614558173097610554
+    second: stage-2-front-bg_99
+  - first:
+      213: -6456436881786534953
+    second: stage-2-front-bg_100
+  - first:
+      213: 622276623868094088
+    second: stage-2-front-bg_101
+  - first:
+      213: -7901490546221797427
+    second: stage-2-front-bg_102
+  - first:
+      213: -4891048077929576782
+    second: stage-2-front-bg_103
+  - first:
+      213: -8449167392626352166
+    second: stage-2-front-bg_104
+  - first:
+      213: -8874098371966024335
+    second: stage-2-front-bg_105
+  - first:
+      213: 1949293424840501471
+    second: stage-2-front-bg_106
+  - first:
+      213: -8587089752415313986
+    second: stage-2-front-bg_107
+  - first:
+      213: -5830657570768826168
+    second: stage-2-front-bg_108
+  - first:
+      213: -2195701388687103155
+    second: stage-2-front-bg_109
+  - first:
+      213: 5129758566865917029
+    second: stage-2-front-bg_110
+  - first:
+      213: 5547934306096163456
+    second: stage-2-front-bg_111
+  - first:
+      213: 8346408411005555769
+    second: stage-2-front-bg_112
+  - first:
+      213: -7921589724893689566
+    second: stage-2-front-bg_113
+  - first:
+      213: -245627457519915529
+    second: stage-2-front-bg_114
+  - first:
+      213: -7630610831366954210
+    second: stage-2-front-bg_115
+  - first:
+      213: -7126245557834955277
+    second: stage-2-front-bg_116
+  - first:
+      213: 7583224144520684556
+    second: stage-2-front-bg_117
+  - first:
+      213: 4780898164844129271
+    second: stage-2-front-bg_118
+  - first:
+      213: 5581199765191059123
+    second: stage-2-front-bg_119
+  - first:
+      213: -3624340859923436507
+    second: stage-2-front-bg_120
+  - first:
+      213: 7216985555276852616
+    second: stage-2-front-bg_121
+  - first:
+      213: 7458440173292263499
+    second: stage-2-front-bg_122
+  - first:
+      213: -127308420417042381
+    second: stage-2-front-bg_123
+  - first:
+      213: 6834898420826010548
+    second: stage-2-front-bg_124
+  - first:
+      213: 7444084668287555758
+    second: stage-2-front-bg_125
+  - first:
+      213: 854744249888048517
+    second: stage-2-front-bg_126
+  - first:
+      213: 6465377588938958802
+    second: stage-2-front-bg_127
+  - first:
+      213: -3717424895916105693
+    second: stage-2-front-bg_128
+  - first:
+      213: 2681121345011736077
+    second: stage-2-front-bg_129
+  - first:
+      213: 5887114521838398242
+    second: stage-2-front-bg_130
+  - first:
+      213: -5924509788226596161
+    second: stage-2-front-bg_131
+  - first:
+      213: -5810983611070835453
+    second: stage-2-front-bg_132
+  - first:
+      213: -6603191040002590026
+    second: stage-2-front-bg_133
+  - first:
+      213: 863771234370730316
+    second: stage-2-front-bg_134
+  - first:
+      213: -4621154964353242659
+    second: stage-2-front-bg_135
+  - first:
+      213: 2693406758131289952
+    second: stage-2-front-bg_136
+  - first:
+      213: 3681862150975855283
+    second: stage-2-front-bg_137
+  - first:
+      213: -1723037514379019799
+    second: stage-2-front-bg_138
+  - first:
+      213: -6505699756207385444
+    second: stage-2-front-bg_139
+  - first:
+      213: -798363784794116309
+    second: stage-2-front-bg_140
+  - first:
+      213: 4762433963352184789
+    second: stage-2-front-bg_141
+  - first:
+      213: -5219856043984768384
+    second: stage-2-front-bg_142
+  - first:
+      213: -5458415583732033304
+    second: stage-2-front-bg_143
+  - first:
+      213: -5448151503722413135
+    second: stage-2-front-bg_144
+  - first:
+      213: -5141596687796246033
+    second: stage-2-front-bg_145
+  - first:
+      213: -3217519636437931721
+    second: stage-2-front-bg_146
+  - first:
+      213: 4887173519740856534
+    second: stage-2-front-bg_147
+  - first:
+      213: 7952371518419548371
+    second: stage-2-front-bg_148
+  - first:
+      213: -8117358893492228342
+    second: stage-2-front-bg_149
+  - first:
+      213: -8912630550837191088
+    second: stage-2-front-bg_150
+  - first:
+      213: -3720298043234686582
+    second: stage-2-front-bg_151
+  - first:
+      213: 6704862031408008084
+    second: stage-2-front-bg_152
+  - first:
+      213: -3472578756183771872
+    second: stage-2-front-bg_153
+  - first:
+      213: 7878846299009927496
+    second: stage-2-front-bg_154
+  - first:
+      213: 5903602004796683920
+    second: stage-2-front-bg_155
+  - first:
+      213: -6252700243353361119
+    second: stage-2-front-bg_156
+  - first:
+      213: -736379457733786655
+    second: stage-2-front-bg_157
+  - first:
+      213: -6924920494914940660
+    second: stage-2-front-bg_158
+  - first:
+      213: -717127411387627554
+    second: stage-2-front-bg_159
+  - first:
+      213: 5801198843327804491
+    second: stage-2-front-bg_160
+  - first:
+      213: -8969135266551553616
+    second: stage-2-front-bg_161
+  - first:
+      213: -2413542461845954683
+    second: stage-2-front-bg_162
+  - first:
+      213: -3870528998693717583
+    second: stage-2-front-bg_163
+  - first:
+      213: 2172804468907248278
+    second: stage-2-front-bg_164
+  - first:
+      213: -2945116885626909610
+    second: stage-2-front-bg_165
+  - first:
+      213: -8086317455355148674
+    second: stage-2-front-bg_166
+  - first:
+      213: 7069950443699752449
+    second: stage-2-front-bg_167
+  - first:
+      213: -3027882660996250681
+    second: stage-2-front-bg_168
+  - first:
+      213: -2889718294282096047
+    second: stage-2-front-bg_169
+  - first:
+      213: -3562284717560720146
+    second: stage-2-front-bg_170
+  - first:
+      213: -7355427199344093153
+    second: stage-2-front-bg_171
+  - first:
+      213: -8405170651172050402
+    second: stage-2-front-bg_172
+  - first:
+      213: 5864707412091040174
+    second: stage-2-front-bg_173
+  - first:
+      213: 8573944315184493991
+    second: stage-2-front-bg_174
+  - first:
+      213: -8783182935307135638
+    second: stage-2-front-bg_175
+  - first:
+      213: -7372162805317207460
+    second: stage-2-front-bg_176
+  - first:
+      213: 3583648342798078538
+    second: stage-2-front-bg_177
+  - first:
+      213: 8894447560896522072
+    second: stage-2-front-bg_178
+  - first:
+      213: 8003151273018827284
+    second: stage-2-front-bg_179
+  - first:
+      213: 5449533764372707400
+    second: stage-2-front-bg_180
+  - first:
+      213: 5615990782235550988
+    second: stage-2-front-bg_181
+  - first:
+      213: -4470995527867503355
+    second: stage-2-front-bg_182
+  - first:
+      213: 791296876460420432
+    second: stage-2-front-bg_183
+  - first:
+      213: 569695313899865921
+    second: stage-2-front-bg_184
+  - first:
+      213: -6932596951658350763
+    second: stage-2-front-bg_185
+  - first:
+      213: 5963171667419734167
+    second: stage-2-front-bg_186
+  - first:
+      213: 4593500098761532785
+    second: stage-2-front-bg_187
+  - first:
+      213: 3821838918127104694
+    second: stage-2-front-bg_188
+  - first:
+      213: -4268130514782478840
+    second: stage-2-front-bg_189
+  - first:
+      213: 7779676520740187071
+    second: stage-2-front-bg_190
+  - first:
+      213: 1747160983908701562
+    second: stage-2-front-bg_191
+  - first:
+      213: 2000196667483530786
+    second: stage-2-front-bg_192
+  - first:
+      213: 7236576641067243045
+    second: stage-2-front-bg_193
+  - first:
+      213: 4557403650782188440
+    second: stage-2-front-bg_194
+  - first:
+      213: -5196946470739441246
+    second: stage-2-front-bg_195
+  - first:
+      213: -7386820998064174050
+    second: stage-2-front-bg_196
+  - first:
+      213: -2428397344286502669
+    second: stage-2-front-bg_197
+  - first:
+      213: -4721263667513683815
+    second: stage-2-front-bg_198
+  - first:
+      213: 6617270970738921020
+    second: stage-2-front-bg_199
+  - first:
+      213: -5758944631663677376
+    second: stage-2-front-bg_200
+  - first:
+      213: 708195242711945916
+    second: stage-2-front-bg_201
+  - first:
+      213: 7636854561384813705
+    second: stage-2-front-bg_202
+  - first:
+      213: -3538007525905153962
+    second: stage-2-front-bg_203
+  - first:
+      213: 4861861937764902674
+    second: stage-2-front-bg_204
+  - first:
+      213: 5529690761143088898
+    second: stage-2-front-bg_205
+  - first:
+      213: 1258707272458126703
+    second: stage-2-front-bg_206
+  - first:
+      213: -8651909685493330942
+    second: stage-2-front-bg_207
+  - first:
+      213: 7997256889558594372
+    second: stage-2-front-bg_208
+  - first:
+      213: 2855453959566084377
+    second: stage-2-front-bg_209
+  - first:
+      213: 6781050411437504411
+    second: stage-2-front-bg_210
+  - first:
+      213: -702802548980325422
+    second: stage-2-front-bg_211
+  - first:
+      213: -6597674204185695293
+    second: stage-2-front-bg_212
+  - first:
+      213: -28856473648574900
+    second: stage-2-front-bg_213
+  - first:
+      213: 2501202511069255689
+    second: stage-2-front-bg_214
+  - first:
+      213: -5497433381244791892
+    second: stage-2-front-bg_215
+  - first:
+      213: 1081060454069116877
+    second: stage-2-front-bg_216
+  - first:
+      213: 3890476139723943053
+    second: stage-2-front-bg_217
+  - first:
+      213: 3321424921744344115
+    second: stage-2-front-bg_218
+  - first:
+      213: -7956209720437508146
+    second: stage-2-front-bg_219
+  - first:
+      213: -4786918414375870792
+    second: stage-2-front-bg_220
+  - first:
+      213: -7925837887380481376
+    second: stage-2-front-bg_221
+  - first:
+      213: 9068555689397756015
+    second: stage-2-front-bg_222
+  - first:
+      213: -8658181511867981588
+    second: stage-2-front-bg_223
+  - first:
+      213: -6261641576207945926
+    second: stage-2-front-bg_224
+  - first:
+      213: -6096812866432749630
+    second: stage-2-front-bg_225
+  - first:
+      213: 4081093383059962469
+    second: stage-2-front-bg_226
+  - first:
+      213: 1727761960046023233
+    second: stage-2-front-bg_227
+  - first:
+      213: -4403707092625117309
+    second: stage-2-front-bg_228
+  - first:
+      213: -2471087932301328049
+    second: stage-2-front-bg_229
+  - first:
+      213: 529007203110919220
+    second: stage-2-front-bg_230
+  - first:
+      213: -6640104646974122844
+    second: stage-2-front-bg_231
+  - first:
+      213: 1085957826138536214
+    second: stage-2-front-bg_232
+  - first:
+      213: 5038500836344728011
+    second: stage-2-front-bg_233
+  - first:
+      213: -4461388218516784224
+    second: stage-2-front-bg_234
+  - first:
+      213: 6022675552463630411
+    second: stage-2-front-bg_235
+  - first:
+      213: 6114961025973297979
+    second: stage-2-front-bg_236
+  - first:
+      213: -1227395928301265957
+    second: stage-2-front-bg_237
+  - first:
+      213: -2943449972423305480
+    second: stage-2-front-bg_238
+  - first:
+      213: 869730881411769521
+    second: stage-2-front-bg_239
+  - first:
+      213: -5918503633808831177
+    second: stage-2-front-bg_240
+  - first:
+      213: -7206006089712744615
+    second: stage-2-front-bg_241
+  - first:
+      213: -6655791131765266276
+    second: stage-2-front-bg_242
+  - first:
+      213: 2913519977365702822
+    second: stage-2-front-bg_243
+  - first:
+      213: 4878713655062532887
+    second: stage-2-front-bg_244
+  - first:
+      213: 3691783855901796544
+    second: stage-2-front-bg_245
+  - first:
+      213: 4079198220129699457
+    second: stage-2-front-bg_246
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: stage-2-front-bg_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 0
+        width: 1330
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c152b2abe02fae0800000000000000
+      internalID: -1517133931719877540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_1
+      rect:
+        serializedVersion: 2
+        x: 10103
+        y: 0
+        width: 3756
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f326b629cb96be6a0800000000000000
+      internalID: -6418920585255230913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_2
+      rect:
+        serializedVersion: 2
+        x: 11914
+        y: 319
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4fcd7417344fe40800000000000000
+      internalID: 5689246383091807420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab1b35cb5c730f00800000000000000
+      internalID: 1081845069091904430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 111
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922444a1e1cdffb70800000000000000
+      internalID: 8935102207574164009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 92
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bfc3aa89bb616dd0800000000000000
+      internalID: -2494594273947430990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 84
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc59e145a556c2b0800000000000000
+      internalID: -5564666121305891600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 71
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3008f1181e5b30d70800000000000000
+      internalID: 9008243659809718275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 46
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6364311e18a19bb40800000000000000
+      internalID: 5456421568665306678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 34
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ffb9efc4abd59e0800000000000000
+      internalID: -1630942650186334398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10
+        width: 51
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd074595286606660800000000000000
+      internalID: 7377008899663360219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2281063bb1ee33e80800000000000000
+      internalID: -8199948693770594270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_12
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 128
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528a901dfe19706c0800000000000000
+      internalID: -4177209670172563419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_13
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 41
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888ae46948b2d8060800000000000000
+      internalID: 6957264847814699144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_14
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 24
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e58395fc98dcb9d0800000000000000
+      internalID: -2757090703211002399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_15
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 82
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c759efc10dbbd30800000000000000
+      internalID: 4448377879907367944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_16
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 132
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b98984af9876ce0800000000000000
+      internalID: -1412008250104571109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_17
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 28
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d1dbab6d1ca93b0800000000000000
+      internalID: -5504874466506891975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_18
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 39
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80d05ddf5f817a40800000000000000
+      internalID: 5364226273072697483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_19
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 69
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da5a559c8b7dc8b0800000000000000
+      internalID: -5130308556773762348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_20
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 47
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0281091a5b0317bf0800000000000000
+      internalID: -328427741163546592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_21
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 7
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e733b8de8dbd980800000000000000
+      internalID: -8512972155859534210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_22
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 91
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289eb7bf3ad45aeb0800000000000000
+      internalID: -4709272468651775614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_23
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 8
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5938582a5409a6c0800000000000000
+      internalID: -4131766397865281185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_24
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 41
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2bb38bce7dec1f0800000000000000
+      internalID: -1022642653663350077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_25
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 51
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777e20d54766e2730800000000000000
+      internalID: 3976228170977437559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_26
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 82
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b5bb328aa0839160800000000000000
+      internalID: 7031104913073223093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_27
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 76
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21cefca3171e1340800000000000000
+      internalID: 4836328423116685611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_28
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 90
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae42a845191554900800000000000000
+      internalID: 668029804364834026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_29
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 66
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba1336a9b3978c60800000000000000
+      internalID: 7820381703518755509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_30
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 63
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4939a05cad27ac330800000000000000
+      internalID: 3731921525164118932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_31
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 36
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26770ef6f9b24f870800000000000000
+      internalID: 8715639142645528418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_32
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 106
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773a44ce9606305b0800000000000000
+      internalID: -5403369119862709385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_33
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 129
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e792eeb6bca51b0800000000000000
+      internalID: -5666993516674711987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_34
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 59
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeeb30c9d22b22f60800000000000000
+      internalID: 8008158996378926826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_35
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 114
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e397a5ebadd3fc0800000000000000
+      internalID: -3513411623182582234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_36
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 47
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c50d528df85d200800000000000000
+      internalID: 204227516625345667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_37
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 30
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9aee717815da55d0800000000000000
+      internalID: -3072909494766867812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_38
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 52
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107425552edcf03b0800000000000000
+      internalID: -5543986244292032767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_39
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 46
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa7a1858a4fa2b30800000000000000
+      internalID: 4263489001129409196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_40
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 73
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caecc2b69a2619ab0800000000000000
+      internalID: -5003109231244816724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_41
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 100
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f76384b986cfbf0800000000000000
+      internalID: -289241259917803673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_42
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 88
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82be00436802f700800000000000000
+      internalID: 572529324998963852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_43
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 95
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4e90dbc62a4c110800000000000000
+      internalID: 1280326781991773360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_44
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 66
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff2ed517090dba50800000000000000
+      internalID: 6538392160048132082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_45
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 25
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93300ea49849f27e0800000000000000
+      internalID: -1788047209655172295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_46
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 58
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044d117b421b47550800000000000000
+      internalID: 6157741361770648640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_47
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 32
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405dff3a2b1e67410800000000000000
+      internalID: 1474614085382296836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_48
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 52
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d218f522ffc4d070800000000000000
+      internalID: 8130351866236637908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_49
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 0
+        width: 2421
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf3da1aca4b78700800000000000000
+      internalID: 542600933661294529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_50
+      rect:
+        serializedVersion: 2
+        x: 4296
+        y: 0
+        width: 1188
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b760cda9228e28a70800000000000000
+      internalID: 8827873454924236411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_51
+      rect:
+        serializedVersion: 2
+        x: 6096
+        y: 0
+        width: 3635
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72481a1e544f3dce0800000000000000
+      internalID: -1381492079697230809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_52
+      rect:
+        serializedVersion: 2
+        x: 9692
+        y: 0
+        width: 53
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e828599e5d8bc270800000000000000
+      internalID: 8271860578035181793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_53
+      rect:
+        serializedVersion: 2
+        x: 9697
+        y: 88
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a429277ddc3e3900800000000000000
+      internalID: 666036716782036130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_54
+      rect:
+        serializedVersion: 2
+        x: 9698
+        y: 64
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b283bf130e4e14460800000000000000
+      internalID: 7224306928841340971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_55
+      rect:
+        serializedVersion: 2
+        x: 9700
+        y: 29
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 684516eae4cfb1ca0800000000000000
+      internalID: -6044960659951496058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_56
+      rect:
+        serializedVersion: 2
+        x: 9703
+        y: 112
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd5114df9ed15450800000000000000
+      internalID: 6075882150338584029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_57
+      rect:
+        serializedVersion: 2
+        x: 9704
+        y: 48
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fdd374ad9f396c30800000000000000
+      internalID: 4353080461131767288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_58
+      rect:
+        serializedVersion: 2
+        x: 9706
+        y: 25
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7a3c6082150e920800000000000000
+      internalID: 3017500982692259827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_59
+      rect:
+        serializedVersion: 2
+        x: 9707
+        y: 77
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732d02daedfc41c60800000000000000
+      internalID: 7788078210924728887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_60
+      rect:
+        serializedVersion: 2
+        x: 9707
+        y: 20
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b1179e2207a1cc0800000000000000
+      internalID: -3739553245330072717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_61
+      rect:
+        serializedVersion: 2
+        x: 9710
+        y: 118
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3466eecdbf7488900800000000000000
+      internalID: 686878090242975299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_62
+      rect:
+        serializedVersion: 2
+        x: 9712
+        y: 50
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d194c17df626600800000000000000
+      internalID: 460053081628417363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_63
+      rect:
+        serializedVersion: 2
+        x: 9713
+        y: 39
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff23a07b53124d250800000000000000
+      internalID: 5968431920760632063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_64
+      rect:
+        serializedVersion: 2
+        x: 9717
+        y: 28
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332fe1a48e65c4060800000000000000
+      internalID: 6939016681547035187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_65
+      rect:
+        serializedVersion: 2
+        x: 9718
+        y: 30
+        width: 41
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff56df736abea49f0800000000000000
+      internalID: -483314910852454913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_66
+      rect:
+        serializedVersion: 2
+        x: 9722
+        y: 104
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d72c182d7e10a60800000000000000
+      internalID: 7638641334303227270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_67
+      rect:
+        serializedVersion: 2
+        x: 9722
+        y: 80
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a304afa49be53dbd0800000000000000
+      internalID: -2606635609397510086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_68
+      rect:
+        serializedVersion: 2
+        x: 9723
+        y: 66
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b2121c04eed2140800000000000000
+      internalID: 4696671948302789408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_69
+      rect:
+        serializedVersion: 2
+        x: 9728
+        y: 49
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35663bf99aadec2d0800000000000000
+      internalID: -3256425058478627245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_70
+      rect:
+        serializedVersion: 2
+        x: 9731
+        y: 21
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac649fa11a5893780800000000000000
+      internalID: -8702777877927999798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_71
+      rect:
+        serializedVersion: 2
+        x: 9741
+        y: 26
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63b18a08d5966e00800000000000000
+      internalID: 1037681519277224812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_72
+      rect:
+        serializedVersion: 2
+        x: 9741
+        y: 13
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7169659f25b1b4c0800000000000000
+      internalID: -4273435355423088259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_73
+      rect:
+        serializedVersion: 2
+        x: 9744
+        y: 69
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31ace90cfb11a280800000000000000
+      internalID: -9033908608216293061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_74
+      rect:
+        serializedVersion: 2
+        x: 9744
+        y: 3
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9896ac748bb9818c0800000000000000
+      internalID: -4028298650902173303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_75
+      rect:
+        serializedVersion: 2
+        x: 9746
+        y: 9
+        width: 26
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d4b28f6f0f360c0800000000000000
+      internalID: -4583555052216824435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_76
+      rect:
+        serializedVersion: 2
+        x: 9755
+        y: 17
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e6c0fc7bd551220800000000000000
+      internalID: 2455972215834570315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_77
+      rect:
+        serializedVersion: 2
+        x: 9757
+        y: 53
+        width: 26
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0fe982eb3c74dda0800000000000000
+      internalID: -5920971013439754485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_78
+      rect:
+        serializedVersion: 2
+        x: 9766
+        y: 20
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7d129e5753340a0800000000000000
+      internalID: -6898611423662712878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_79
+      rect:
+        serializedVersion: 2
+        x: 9770
+        y: 49
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7fd7b96586939590800000000000000
+      internalID: -7668620240733347973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_80
+      rect:
+        serializedVersion: 2
+        x: 9771
+        y: 33
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e2da3e7d3a31ee0800000000000000
+      internalID: -1291508520492126583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_81
+      rect:
+        serializedVersion: 2
+        x: 9771
+        y: 10
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c2f7d2c32734ec0800000000000000
+      internalID: -3583895275669869501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_82
+      rect:
+        serializedVersion: 2
+        x: 9773
+        y: 18
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c896db423bb6f50800000000000000
+      internalID: 6875786226489199715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_83
+      rect:
+        serializedVersion: 2
+        x: 9779
+        y: 10
+        width: 78
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd47e01353da5e950800000000000000
+      internalID: 6477774083010229469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_84
+      rect:
+        serializedVersion: 2
+        x: 9780
+        y: 25
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce3bbaa639afcb70800000000000000
+      internalID: 8921535439101968065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_85
+      rect:
+        serializedVersion: 2
+        x: 9780
+        y: 0
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa560e47c9d8f340800000000000000
+      internalID: 4897904044796172971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_86
+      rect:
+        serializedVersion: 2
+        x: 9788
+        y: 61
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eed38b8666b3d8a0800000000000000
+      internalID: -6281476503708115228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_87
+      rect:
+        serializedVersion: 2
+        x: 9791
+        y: 16
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094a54029b4a24da0800000000000000
+      internalID: -5962021841667775344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_88
+      rect:
+        serializedVersion: 2
+        x: 9795
+        y: 0
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afceb927a6aee5bb0800000000000000
+      internalID: -4945257597895971590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_89
+      rect:
+        serializedVersion: 2
+        x: 9799
+        y: 15
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4e727d81dd834f0800000000000000
+      internalID: -848685431000668929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_90
+      rect:
+        serializedVersion: 2
+        x: 9810
+        y: 0
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a2c6763d55b93d40800000000000000
+      internalID: 5564678226543297185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_91
+      rect:
+        serializedVersion: 2
+        x: 9810
+        y: 10
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3dd1293bfdcf830800000000000000
+      internalID: 4106402922598618016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_92
+      rect:
+        serializedVersion: 2
+        x: 9813
+        y: 73
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a373131e9819f040800000000000000
+      internalID: 4681800354832282529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_93
+      rect:
+        serializedVersion: 2
+        x: 9819
+        y: 68
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce384bbaf9e28ed0800000000000000
+      internalID: -2413109187223994683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_94
+      rect:
+        serializedVersion: 2
+        x: 9822
+        y: 20
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c731fee15af54470800000000000000
+      internalID: 8378377911600756675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_95
+      rect:
+        serializedVersion: 2
+        x: 9826
+        y: 62
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac715351a5e09ab70800000000000000
+      internalID: 8910669117794883530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_96
+      rect:
+        serializedVersion: 2
+        x: 9829
+        y: 97
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3476b48a0e15a2c0800000000000000
+      internalID: -4421094428669217730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_97
+      rect:
+        serializedVersion: 2
+        x: 9830
+        y: 11
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ebe9bd1864bfea0800000000000000
+      internalID: -5837994968406376882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_98
+      rect:
+        serializedVersion: 2
+        x: 9831
+        y: 24
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854b42fb64e76cc10800000000000000
+      internalID: 2073483520770356312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_99
+      rect:
+        serializedVersion: 2
+        x: 9834
+        y: 14
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3dc3adec91abcb50800000000000000
+      internalID: 6614558173097610554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_100
+      rect:
+        serializedVersion: 2
+        x: 9837
+        y: 108
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3026a1dd02666a0800000000000000
+      internalID: -6456436881786534953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_101
+      rect:
+        serializedVersion: 2
+        x: 9837
+        y: 0
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886efadda45c2a800800000000000000
+      internalID: 622276623868094088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_102
+      rect:
+        serializedVersion: 2
+        x: 9840
+        y: 18
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfa75c4634485290800000000000000
+      internalID: -7901490546221797427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_103
+      rect:
+        serializedVersion: 2
+        x: 9843
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b686afdfa18f1cb0800000000000000
+      internalID: -4891048077929576782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_104
+      rect:
+        serializedVersion: 2
+        x: 9844
+        y: 60
+        width: 74
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf51b2a5078eba80800000000000000
+      internalID: -8449167392626352166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_105
+      rect:
+        serializedVersion: 2
+        x: 9849
+        y: 92
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175c7153c8ed8d480800000000000000
+      internalID: -8874098371966024335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_106
+      rect:
+        serializedVersion: 2
+        x: 9850
+        y: 7
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd86f96ca084d0b10800000000000000
+      internalID: 1949293424840501471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_107
+      rect:
+        serializedVersion: 2
+        x: 9852
+        y: 13
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf53e4dd5784d880800000000000000
+      internalID: -8587089752415313986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_108
+      rect:
+        serializedVersion: 2
+        x: 9853
+        y: 73
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0d16fd4d7551fa0800000000000000
+      internalID: -5830657570768826168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_109
+      rect:
+        serializedVersion: 2
+        x: 9856
+        y: 0
+        width: 165
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b2976683d4781e0800000000000000
+      internalID: -2195701388687103155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_110
+      rect:
+        serializedVersion: 2
+        x: 9859
+        y: 37
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5645f89ec30903740800000000000000
+      internalID: 5129758566865917029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_111
+      rect:
+        serializedVersion: 2
+        x: 9860
+        y: 0
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08aa0107bd83efc40800000000000000
+      internalID: 5547934306096163456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_112
+      rect:
+        serializedVersion: 2
+        x: 9865
+        y: 70
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93491588a3664d370800000000000000
+      internalID: 8346408411005555769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_113
+      rect:
+        serializedVersion: 2
+        x: 9878
+        y: 70
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229c3579d1cd01290800000000000000
+      internalID: -7921589724893689566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_114
+      rect:
+        serializedVersion: 2
+        x: 9882
+        y: 6
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd6177f02b579cf0800000000000000
+      internalID: -245627457519915529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_115
+      rect:
+        serializedVersion: 2
+        x: 9887
+        y: 71
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13ef19a0ef9a1690800000000000000
+      internalID: -7630610831366954210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_116
+      rect:
+        serializedVersion: 2
+        x: 9887
+        y: 10
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5ca0feb6d7a1d90800000000000000
+      internalID: -7126245557834955277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_117
+      rect:
+        serializedVersion: 2
+        x: 9891
+        y: 8
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04225a8e260d3960800000000000000
+      internalID: 7583224144520684556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_118
+      rect:
+        serializedVersion: 2
+        x: 9897
+        y: 10
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fbe9d6fc89295240800000000000000
+      internalID: 4780898164844129271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_119
+      rect:
+        serializedVersion: 2
+        x: 9900
+        y: 66
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b6e4b0bd97647d40800000000000000
+      internalID: 5581199765191059123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_120
+      rect:
+        serializedVersion: 2
+        x: 9902
+        y: 59
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c6453c031c3bdc0800000000000000
+      internalID: -3624340859923436507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_121
+      rect:
+        serializedVersion: 2
+        x: 9905
+        y: 75
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88de6631022e72460800000000000000
+      internalID: 7216985555276852616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_122
+      rect:
+        serializedVersion: 2
+        x: 9908
+        y: 11
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48969332d3b18760800000000000000
+      internalID: 7458440173292263499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_123
+      rect:
+        serializedVersion: 2
+        x: 9910
+        y: 107
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33840288aa5bb3ef0800000000000000
+      internalID: -127308420417042381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_124
+      rect:
+        serializedVersion: 2
+        x: 9914
+        y: 64
+        width: 55
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b37631a6ef6ade50800000000000000
+      internalID: 6834898420826010548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_125
+      rect:
+        serializedVersion: 2
+        x: 9916
+        y: 9
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8163bb093be4760800000000000000
+      internalID: 7444084668287555758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_126
+      rect:
+        serializedVersion: 2
+        x: 9923
+        y: 81
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585826cdd59acdb00800000000000000
+      internalID: 854744249888048517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_127
+      rect:
+        serializedVersion: 2
+        x: 9934
+        y: 5
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d76a7f79a2a9b950800000000000000
+      internalID: 6465377588938958802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_128
+      rect:
+        serializedVersion: 2
+        x: 9946
+        y: 97
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3202abfb0cd096cc0800000000000000
+      internalID: -3717424895916105693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_129
+      rect:
+        serializedVersion: 2
+        x: 9953
+        y: 62
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e542978a1453520800000000000000
+      internalID: 2681121345011736077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_130
+      rect:
+        serializedVersion: 2
+        x: 9954
+        y: 2
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ba832677b33b150800000000000000
+      internalID: 5887114521838398242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_131
+      rect:
+        serializedVersion: 2
+        x: 9959
+        y: 78
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2dd6cacb9e7cda0800000000000000
+      internalID: -5924509788226596161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_132
+      rect:
+        serializedVersion: 2
+        x: 9961
+        y: 70
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3059182913d3b5fa0800000000000000
+      internalID: -5810983611070835453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_133
+      rect:
+        serializedVersion: 2
+        x: 9962
+        y: 18
+        width: 89
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba7a9cfbb0cc54a0800000000000000
+      internalID: -6603191040002590026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_134
+      rect:
+        serializedVersion: 2
+        x: 9964
+        y: 90
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c493ed77c5bbcfb00800000000000000
+      internalID: 863771234370730316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_135
+      rect:
+        serializedVersion: 2
+        x: 9980
+        y: 111
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd921b93b0c5edfb0800000000000000
+      internalID: -4621154964353242659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_136
+      rect:
+        serializedVersion: 2
+        x: 9981
+        y: 5
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f4d0e1d27e06520800000000000000
+      internalID: 2693406758131289952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_137
+      rect:
+        serializedVersion: 2
+        x: 9984
+        y: 92
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba1fd47e1a981330800000000000000
+      internalID: 3681862150975855283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_138
+      rect:
+        serializedVersion: 2
+        x: 9997
+        y: 117
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e934cc728a8618e0800000000000000
+      internalID: -1723037514379019799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_139
+      rect:
+        serializedVersion: 2
+        x: 10002
+        y: 67
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94d9e75a8c17b5a0800000000000000
+      internalID: -6505699756207385444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_140
+      rect:
+        serializedVersion: 2
+        x: 10004
+        y: 62
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f6fcd1e54abe4f0800000000000000
+      internalID: -798363784794116309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_141
+      rect:
+        serializedVersion: 2
+        x: 10005
+        y: 108
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7dcdb0570971240800000000000000
+      internalID: 4762433963352184789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_142
+      rect:
+        serializedVersion: 2
+        x: 10007
+        y: 60
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082bc9f75985f87b0800000000000000
+      internalID: -5219856043984768384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_143
+      rect:
+        serializedVersion: 2
+        x: 10007
+        y: 8
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8123f42ffcf34b0800000000000000
+      internalID: -5458415583732033304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_144
+      rect:
+        serializedVersion: 2
+        x: 10010
+        y: 113
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b38d1aa2174464b0800000000000000
+      internalID: -5448151503722413135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_145
+      rect:
+        serializedVersion: 2
+        x: 10010
+        y: 74
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe96495cd0165a8b0800000000000000
+      internalID: -5141596687796246033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_146
+      rect:
+        serializedVersion: 2
+        x: 10010
+        y: 16
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739e54410f21953d0800000000000000
+      internalID: -3217519636437931721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_147
+      rect:
+        serializedVersion: 2
+        x: 10011
+        y: 33
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d869df3c6ab2d340800000000000000
+      internalID: 4887173519740856534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_148
+      rect:
+        serializedVersion: 2
+        x: 10013
+        y: 46
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8b45533cf7c5e60800000000000000
+      internalID: 7952371518419548371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_149
+      rect:
+        serializedVersion: 2
+        x: 10016
+        y: 117
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0fa90f0819595f80800000000000000
+      internalID: -8117358893492228342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_150
+      rect:
+        serializedVersion: 2
+        x: 10017
+        y: 79
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e1e033cb9ff4480800000000000000
+      internalID: -8912630550837191088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_151
+      rect:
+        serializedVersion: 2
+        x: 10017
+        y: 7
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a896a6204a8de5cc0800000000000000
+      internalID: -3720298043234686582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_152
+      rect:
+        serializedVersion: 2
+        x: 10021
+        y: 110
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b04126e747c0d50800000000000000
+      internalID: 6704862031408008084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_153
+      rect:
+        serializedVersion: 2
+        x: 10023
+        y: 99
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025391f050ceecfc0800000000000000
+      internalID: -3472578756183771872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_154
+      rect:
+        serializedVersion: 2
+        x: 10025
+        y: 9
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849436c07f8475d60800000000000000
+      internalID: 7878846299009927496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_155
+      rect:
+        serializedVersion: 2
+        x: 10027
+        y: 120
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096b037aebecde150800000000000000
+      internalID: 5903602004796683920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_156
+      rect:
+        serializedVersion: 2
+        x: 10032
+        y: 122
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125ace3c142f939a0800000000000000
+      internalID: -6252700243353361119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_157
+      rect:
+        serializedVersion: 2
+        x: 10036
+        y: 37
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e302e1e8cad7c5f0800000000000000
+      internalID: -736379457733786655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_158
+      rect:
+        serializedVersion: 2
+        x: 10036
+        y: 10
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01d5caef7db5ef90800000000000000
+      internalID: -6924920494914940660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_159
+      rect:
+        serializedVersion: 2
+        x: 10039
+        y: 94
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed78b893b604c06f0800000000000000
+      internalID: -717127411387627554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_160
+      rect:
+        serializedVersion: 2
+        x: 10041
+        y: 123
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44f5f7ac9ff18050800000000000000
+      internalID: 5801198843327804491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_161
+      rect:
+        serializedVersion: 2
+        x: 10041
+        y: 118
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b124cedefa378380800000000000000
+      internalID: -8969135266551553616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_162
+      rect:
+        serializedVersion: 2
+        x: 10042
+        y: 86
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f995f1bef518ed0800000000000000
+      internalID: -2413542461845954683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_163
+      rect:
+        serializedVersion: 2
+        x: 10042
+        y: 38
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b93304f16e194ac0800000000000000
+      internalID: -3870528998693717583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_164
+      rect:
+        serializedVersion: 2
+        x: 10042
+        y: 32
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a0997072a572e10800000000000000
+      internalID: 2172804468907248278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_165
+      rect:
+        serializedVersion: 2
+        x: 10044
+        y: 73
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c0432ebc7d027d0800000000000000
+      internalID: -2945116885626909610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_166
+      rect:
+        serializedVersion: 2
+        x: 10046
+        y: 106
+        width: 34
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7604841e11a7cf80800000000000000
+      internalID: -8086317455355148674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_167
+      rect:
+        serializedVersion: 2
+        x: 10047
+        y: 133
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ec65868728d1260800000000000000
+      internalID: 7069950443699752449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_168
+      rect:
+        serializedVersion: 2
+        x: 10049
+        y: 3
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c301c123cccaf5d0800000000000000
+      internalID: -3027882660996250681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_169
+      rect:
+        serializedVersion: 2
+        x: 10050
+        y: 96
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1523e509588a5e7d0800000000000000
+      internalID: -2889718294282096047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_170
+      rect:
+        serializedVersion: 2
+        x: 10053
+        y: 79
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee49df45ce8309ec0800000000000000
+      internalID: -3562284717560720146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_171
+      rect:
+        serializedVersion: 2
+        x: 10059
+        y: 138
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1859d3dee54ce990800000000000000
+      internalID: -7355427199344093153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_172
+      rect:
+        serializedVersion: 2
+        x: 10060
+        y: 55
+        width: 19
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ae95443d5da5b80800000000000000
+      internalID: -8405170651172050402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_173
+      rect:
+        serializedVersion: 2
+        x: 10060
+        y: 32
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea179499150a36150800000000000000
+      internalID: 5864707412091040174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_174
+      rect:
+        serializedVersion: 2
+        x: 10060
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a53d8e8de4ccf670800000000000000
+      internalID: 8573944315184493991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_175
+      rect:
+        serializedVersion: 2
+        x: 10064
+        y: 113
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65deb7d7addb1680800000000000000
+      internalID: -8783182935307135638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_176
+      rect:
+        serializedVersion: 2
+        x: 10064
+        y: 0
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a78baecf0d0b990800000000000000
+      internalID: -7372162805317207460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_177
+      rect:
+        serializedVersion: 2
+        x: 10065
+        y: 13
+        width: 49
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4295684e2dabb130800000000000000
+      internalID: 3583648342798078538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_178
+      rect:
+        serializedVersion: 2
+        x: 10067
+        y: 26
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857a39c8eec6f6b70800000000000000
+      internalID: 8894447560896522072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_179
+      rect:
+        serializedVersion: 2
+        x: 10070
+        y: 16
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412a0082ea7e01f60800000000000000
+      internalID: 8003151273018827284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_180
+      rect:
+        serializedVersion: 2
+        x: 10072
+        y: 5
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848bee8f512a0ab40800000000000000
+      internalID: 5449533764372707400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_181
+      rect:
+        serializedVersion: 2
+        x: 10074
+        y: 30
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05a4059cd100fd40800000000000000
+      internalID: 5615990782235550988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_182
+      rect:
+        serializedVersion: 2
+        x: 10077
+        y: 67
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50de8197145d3f1c0800000000000000
+      internalID: -4470995527867503355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_183
+      rect:
+        serializedVersion: 2
+        x: 10077
+        y: 50
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05dac4111504bfa00800000000000000
+      internalID: 791296876460420432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_184
+      rect:
+        serializedVersion: 2
+        x: 10077
+        y: 3
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147c43f9ed6f7e700800000000000000
+      internalID: 569695313899865921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_185
+      rect:
+        serializedVersion: 2
+        x: 10079
+        y: 114
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557b27d8dc77acf90800000000000000
+      internalID: -6932596951658350763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_186
+      rect:
+        serializedVersion: 2
+        x: 10081
+        y: 78
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7902a3b890171c250800000000000000
+      internalID: 5963171667419734167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_187
+      rect:
+        serializedVersion: 2
+        x: 10086
+        y: 5
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175276e90046fbf30800000000000000
+      internalID: 4593500098761532785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_188
+      rect:
+        serializedVersion: 2
+        x: 10093
+        y: 15
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2babf3f36e90530800000000000000
+      internalID: 3821838918127104694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_189
+      rect:
+        serializedVersion: 2
+        x: 10099
+        y: 7
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e926b09ed84c4c0800000000000000
+      internalID: -4268130514782478840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_190
+      rect:
+        serializedVersion: 2
+        x: 10101
+        y: 100
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb6a2eb396f6fb60800000000000000
+      internalID: 7779676520740187071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_191
+      rect:
+        serializedVersion: 2
+        x: 10101
+        y: 49
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75dc4378a92f3810800000000000000
+      internalID: 1747160983908701562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_192
+      rect:
+        serializedVersion: 2
+        x: 10102
+        y: 4
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226a646854022cb10800000000000000
+      internalID: 2000196667483530786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_193
+      rect:
+        serializedVersion: 2
+        x: 10103
+        y: 18
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526d3b03d1c7d6460800000000000000
+      internalID: 7236576641067243045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_194
+      rect:
+        serializedVersion: 2
+        x: 10108
+        y: 129
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893d0f669762f3f30800000000000000
+      internalID: 4557403650782188440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_195
+      rect:
+        serializedVersion: 2
+        x: 10108
+        y: 99
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a90bde28bcb0e7b0800000000000000
+      internalID: -5196946470739441246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_196
+      rect:
+        serializedVersion: 2
+        x: 10109
+        y: 43
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c0df6707dbc7990800000000000000
+      internalID: -7386820998064174050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_197
+      rect:
+        serializedVersion: 2
+        x: 10109
+        y: 5
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f01d484b799c4ed0800000000000000
+      internalID: -2428397344286502669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_198
+      rect:
+        serializedVersion: 2
+        x: 10112
+        y: 16
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99093ee65b3ba7eb0800000000000000
+      internalID: -4721263667513683815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_199
+      rect:
+        serializedVersion: 2
+        x: 10113
+        y: 135
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ec56953e445db50800000000000000
+      internalID: 6617270970738921020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_200
+      rect:
+        serializedVersion: 2
+        x: 10118
+        y: 72
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0403b84ae5e1410b0800000000000000
+      internalID: -5758944631663677376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_201
+      rect:
+        serializedVersion: 2
+        x: 10120
+        y: 68
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb2977132d304d900800000000000000
+      internalID: 708195242711945916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_202
+      rect:
+        serializedVersion: 2
+        x: 10121
+        y: 18
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984d9a403ce8bf960800000000000000
+      internalID: 7636854561384813705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_203
+      rect:
+        serializedVersion: 2
+        x: 10122
+        y: 37
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650c3cd76e876eec0800000000000000
+      internalID: -3538007525905153962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_204
+      rect:
+        serializedVersion: 2
+        x: 10122
+        y: 0
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21728735cadc87340800000000000000
+      internalID: 4861861937764902674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_205
+      rect:
+        serializedVersion: 2
+        x: 10123
+        y: 57
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20771bf13786dbc40800000000000000
+      internalID: 5529690761143088898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_206
+      rect:
+        serializedVersion: 2
+        x: 10124
+        y: 32
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65411b6893d77110800000000000000
+      internalID: 1258707272458126703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_207
+      rect:
+        serializedVersion: 2
+        x: 10126
+        y: 11
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c88671bfd3ee780800000000000000
+      internalID: -8651909685493330942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_208
+      rect:
+        serializedVersion: 2
+        x: 10128
+        y: 6
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4437faf05c6fbfe60800000000000000
+      internalID: 7997256889558594372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_209
+      rect:
+        serializedVersion: 2
+        x: 10132
+        y: 28
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9194b645f3c90a720800000000000000
+      internalID: 2855453959566084377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_210
+      rect:
+        serializedVersion: 2
+        x: 10136
+        y: 105
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97bfb1fb612b1e50800000000000000
+      internalID: 6781050411437504411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_211
+      rect:
+        serializedVersion: 2
+        x: 10137
+        y: 73
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3e9c82ec42f36f0800000000000000
+      internalID: -702802548980325422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_212
+      rect:
+        serializedVersion: 2
+        x: 14058
+        y: 0
+        width: 2290
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbe0cb644a5074a0800000000000000
+      internalID: -6597674204185695293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_213
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ec4baa03b799ff0800000000000000
+      internalID: -28856473648574900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_214
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 0
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908199f8e6e06b220800000000000000
+      internalID: 2501202511069255689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_215
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 0
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca39786677135b3b0800000000000000
+      internalID: -5497433381244791892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_216
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf138951c2b00f00800000000000000
+      internalID: 1081060454069116877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_217
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ce06bbf6fbdf530800000000000000
+      internalID: 3890476139723943053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_218
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 0
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33483b06e52181e20800000000000000
+      internalID: 3321424921744344115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_219
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 0
+        width: 12
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7ffceb96dd59190800000000000000
+      internalID: -7956209720437508146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_220
+      rect:
+        serializedVersion: 2
+        x: 6072
+        y: 0
+        width: 27
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be99567013719db0800000000000000
+      internalID: -4786918414375870792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_221
+      rect:
+        serializedVersion: 2
+        x: 9739
+        y: 0
+        width: 37
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa9a5f2f64c10290800000000000000
+      internalID: -7925837887380481376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_222
+      rect:
+        serializedVersion: 2
+        x: 9774
+        y: 1
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60a66c2a5bf9dd70800000000000000
+      internalID: 9068555689397756015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_223
+      rect:
+        serializedVersion: 2
+        x: 9794
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce02148b9c5f7d780800000000000000
+      internalID: -8658181511867981588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_224
+      rect:
+        serializedVersion: 2
+        x: 9835
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3fee4b792e2a19a0800000000000000
+      internalID: -6261641576207945926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_225
+      rect:
+        serializedVersion: 2
+        x: 9852
+        y: 0
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cfae321005c36ba0800000000000000
+      internalID: -6096812866432749630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_226
+      rect:
+        serializedVersion: 2
+        x: 9857
+        y: 2
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a7c703fc4f2a830800000000000000
+      internalID: 4081093383059962469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_227
+      rect:
+        serializedVersion: 2
+        x: 9890
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142d9fc395e3af710800000000000000
+      internalID: 1727761960046023233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_228
+      rect:
+        serializedVersion: 2
+        x: 9899
+        y: 0
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f26392bb3e2e2c0800000000000000
+      internalID: -4403707092625117309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_229
+      rect:
+        serializedVersion: 2
+        x: 9911
+        y: 0
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f41cc623e9ee4bdd0800000000000000
+      internalID: -2471087932301328049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_230
+      rect:
+        serializedVersion: 2
+        x: 9931
+        y: 0
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c9c099f39675700800000000000000
+      internalID: 529007203110919220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_231
+      rect:
+        serializedVersion: 2
+        x: 9937
+        y: 0
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4dfad110c99d3a0800000000000000
+      internalID: -6640104646974122844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_232
+      rect:
+        serializedVersion: 2
+        x: 9947
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619fa04a3e8121f00800000000000000
+      internalID: 1085957826138536214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_233
+      rect:
+        serializedVersion: 2
+        x: 9966
+        y: 0
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc906d6c0d95ce540800000000000000
+      internalID: 5038500836344728011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_234
+      rect:
+        serializedVersion: 2
+        x: 9977
+        y: 0
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0abb13e7d07f512c0800000000000000
+      internalID: -4461388218516784224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_235
+      rect:
+        serializedVersion: 2
+        x: 9988
+        y: 1
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4036066187d49350800000000000000
+      internalID: 6022675552463630411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_236
+      rect:
+        serializedVersion: 2
+        x: 10002
+        y: 0
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b332f7897a4bcd450800000000000000
+      internalID: 6114961025973297979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_237
+      rect:
+        serializedVersion: 2
+        x: 10020
+        y: 0
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb97def7e967fee0800000000000000
+      internalID: -1227395928301265957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_238
+      rect:
+        serializedVersion: 2
+        x: 10028
+        y: 0
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6539b58d3c627d0800000000000000
+      internalID: -2943449972423305480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_239
+      rect:
+        serializedVersion: 2
+        x: 10040
+        y: 5
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b46cbce0a7e11c00800000000000000
+      internalID: 869730881411769521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_240
+      rect:
+        serializedVersion: 2
+        x: 10040
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d47f87d404ddda0800000000000000
+      internalID: -5918503633808831177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_241
+      rect:
+        serializedVersion: 2
+        x: 10047
+        y: 0
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957ce55f3af1ffb90800000000000000
+      internalID: -7206006089712744615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_242
+      rect:
+        serializedVersion: 2
+        x: 10054
+        y: 2
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98afe3ca31e1a3a0800000000000000
+      internalID: -6655791131765266276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_243
+      rect:
+        serializedVersion: 2
+        x: 10075
+        y: 0
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a803e0abf6ee6820800000000000000
+      internalID: 2913519977365702822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_244
+      rect:
+        serializedVersion: 2
+        x: 10095
+        y: 0
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71399d2883ca4b340800000000000000
+      internalID: 4878713655062532887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_245
+      rect:
+        serializedVersion: 2
+        x: 10107
+        y: 0
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c86c866bd9db3330800000000000000
+      internalID: 3691783855901796544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-front-bg_246
+      rect:
+        serializedVersion: 2
+        x: 10121
+        y: 3
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1868c3f2b293c9830800000000000000
+      internalID: 4079198220129699457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      stage-2-front-bg_0: -1517133931719877540
+      stage-2-front-bg_1: -6418920585255230913
+      stage-2-front-bg_10: 7377008899663360219
+      stage-2-front-bg_100: -6456436881786534953
+      stage-2-front-bg_101: 622276623868094088
+      stage-2-front-bg_102: -7901490546221797427
+      stage-2-front-bg_103: -4891048077929576782
+      stage-2-front-bg_104: -8449167392626352166
+      stage-2-front-bg_105: -8874098371966024335
+      stage-2-front-bg_106: 1949293424840501471
+      stage-2-front-bg_107: -8587089752415313986
+      stage-2-front-bg_108: -5830657570768826168
+      stage-2-front-bg_109: -2195701388687103155
+      stage-2-front-bg_11: -8199948693770594270
+      stage-2-front-bg_110: 5129758566865917029
+      stage-2-front-bg_111: 5547934306096163456
+      stage-2-front-bg_112: 8346408411005555769
+      stage-2-front-bg_113: -7921589724893689566
+      stage-2-front-bg_114: -245627457519915529
+      stage-2-front-bg_115: -7630610831366954210
+      stage-2-front-bg_116: -7126245557834955277
+      stage-2-front-bg_117: 7583224144520684556
+      stage-2-front-bg_118: 4780898164844129271
+      stage-2-front-bg_119: 5581199765191059123
+      stage-2-front-bg_12: -4177209670172563419
+      stage-2-front-bg_120: -3624340859923436507
+      stage-2-front-bg_121: 7216985555276852616
+      stage-2-front-bg_122: 7458440173292263499
+      stage-2-front-bg_123: -127308420417042381
+      stage-2-front-bg_124: 6834898420826010548
+      stage-2-front-bg_125: 7444084668287555758
+      stage-2-front-bg_126: 854744249888048517
+      stage-2-front-bg_127: 6465377588938958802
+      stage-2-front-bg_128: -3717424895916105693
+      stage-2-front-bg_129: 2681121345011736077
+      stage-2-front-bg_13: 6957264847814699144
+      stage-2-front-bg_130: 5887114521838398242
+      stage-2-front-bg_131: -5924509788226596161
+      stage-2-front-bg_132: -5810983611070835453
+      stage-2-front-bg_133: -6603191040002590026
+      stage-2-front-bg_134: 863771234370730316
+      stage-2-front-bg_135: -4621154964353242659
+      stage-2-front-bg_136: 2693406758131289952
+      stage-2-front-bg_137: 3681862150975855283
+      stage-2-front-bg_138: -1723037514379019799
+      stage-2-front-bg_139: -6505699756207385444
+      stage-2-front-bg_14: -2757090703211002399
+      stage-2-front-bg_140: -798363784794116309
+      stage-2-front-bg_141: 4762433963352184789
+      stage-2-front-bg_142: -5219856043984768384
+      stage-2-front-bg_143: -5458415583732033304
+      stage-2-front-bg_144: -5448151503722413135
+      stage-2-front-bg_145: -5141596687796246033
+      stage-2-front-bg_146: -3217519636437931721
+      stage-2-front-bg_147: 4887173519740856534
+      stage-2-front-bg_148: 7952371518419548371
+      stage-2-front-bg_149: -8117358893492228342
+      stage-2-front-bg_15: 4448377879907367944
+      stage-2-front-bg_150: -8912630550837191088
+      stage-2-front-bg_151: -3720298043234686582
+      stage-2-front-bg_152: 6704862031408008084
+      stage-2-front-bg_153: -3472578756183771872
+      stage-2-front-bg_154: 7878846299009927496
+      stage-2-front-bg_155: 5903602004796683920
+      stage-2-front-bg_156: -6252700243353361119
+      stage-2-front-bg_157: -736379457733786655
+      stage-2-front-bg_158: -6924920494914940660
+      stage-2-front-bg_159: -717127411387627554
+      stage-2-front-bg_16: -1412008250104571109
+      stage-2-front-bg_160: 5801198843327804491
+      stage-2-front-bg_161: -8969135266551553616
+      stage-2-front-bg_162: -2413542461845954683
+      stage-2-front-bg_163: -3870528998693717583
+      stage-2-front-bg_164: 2172804468907248278
+      stage-2-front-bg_165: -2945116885626909610
+      stage-2-front-bg_166: -8086317455355148674
+      stage-2-front-bg_167: 7069950443699752449
+      stage-2-front-bg_168: -3027882660996250681
+      stage-2-front-bg_169: -2889718294282096047
+      stage-2-front-bg_17: -5504874466506891975
+      stage-2-front-bg_170: -3562284717560720146
+      stage-2-front-bg_171: -7355427199344093153
+      stage-2-front-bg_172: -8405170651172050402
+      stage-2-front-bg_173: 5864707412091040174
+      stage-2-front-bg_174: 8573944315184493991
+      stage-2-front-bg_175: -8783182935307135638
+      stage-2-front-bg_176: -7372162805317207460
+      stage-2-front-bg_177: 3583648342798078538
+      stage-2-front-bg_178: 8894447560896522072
+      stage-2-front-bg_179: 8003151273018827284
+      stage-2-front-bg_18: 5364226273072697483
+      stage-2-front-bg_180: 5449533764372707400
+      stage-2-front-bg_181: 5615990782235550988
+      stage-2-front-bg_182: -4470995527867503355
+      stage-2-front-bg_183: 791296876460420432
+      stage-2-front-bg_184: 569695313899865921
+      stage-2-front-bg_185: -6932596951658350763
+      stage-2-front-bg_186: 5963171667419734167
+      stage-2-front-bg_187: 4593500098761532785
+      stage-2-front-bg_188: 3821838918127104694
+      stage-2-front-bg_189: -4268130514782478840
+      stage-2-front-bg_19: -5130308556773762348
+      stage-2-front-bg_190: 7779676520740187071
+      stage-2-front-bg_191: 1747160983908701562
+      stage-2-front-bg_192: 2000196667483530786
+      stage-2-front-bg_193: 7236576641067243045
+      stage-2-front-bg_194: 4557403650782188440
+      stage-2-front-bg_195: -5196946470739441246
+      stage-2-front-bg_196: -7386820998064174050
+      stage-2-front-bg_197: -2428397344286502669
+      stage-2-front-bg_198: -4721263667513683815
+      stage-2-front-bg_199: 6617270970738921020
+      stage-2-front-bg_2: 5689246383091807420
+      stage-2-front-bg_20: -328427741163546592
+      stage-2-front-bg_200: -5758944631663677376
+      stage-2-front-bg_201: 708195242711945916
+      stage-2-front-bg_202: 7636854561384813705
+      stage-2-front-bg_203: -3538007525905153962
+      stage-2-front-bg_204: 4861861937764902674
+      stage-2-front-bg_205: 5529690761143088898
+      stage-2-front-bg_206: 1258707272458126703
+      stage-2-front-bg_207: -8651909685493330942
+      stage-2-front-bg_208: 7997256889558594372
+      stage-2-front-bg_209: 2855453959566084377
+      stage-2-front-bg_21: -8512972155859534210
+      stage-2-front-bg_210: 6781050411437504411
+      stage-2-front-bg_211: -702802548980325422
+      stage-2-front-bg_212: -6597674204185695293
+      stage-2-front-bg_213: -28856473648574900
+      stage-2-front-bg_214: 2501202511069255689
+      stage-2-front-bg_215: -5497433381244791892
+      stage-2-front-bg_216: 1081060454069116877
+      stage-2-front-bg_217: 3890476139723943053
+      stage-2-front-bg_218: 3321424921744344115
+      stage-2-front-bg_219: -7956209720437508146
+      stage-2-front-bg_22: -4709272468651775614
+      stage-2-front-bg_220: -4786918414375870792
+      stage-2-front-bg_221: -7925837887380481376
+      stage-2-front-bg_222: 9068555689397756015
+      stage-2-front-bg_223: -8658181511867981588
+      stage-2-front-bg_224: -6261641576207945926
+      stage-2-front-bg_225: -6096812866432749630
+      stage-2-front-bg_226: 4081093383059962469
+      stage-2-front-bg_227: 1727761960046023233
+      stage-2-front-bg_228: -4403707092625117309
+      stage-2-front-bg_229: -2471087932301328049
+      stage-2-front-bg_23: -4131766397865281185
+      stage-2-front-bg_230: 529007203110919220
+      stage-2-front-bg_231: -6640104646974122844
+      stage-2-front-bg_232: 1085957826138536214
+      stage-2-front-bg_233: 5038500836344728011
+      stage-2-front-bg_234: -4461388218516784224
+      stage-2-front-bg_235: 6022675552463630411
+      stage-2-front-bg_236: 6114961025973297979
+      stage-2-front-bg_237: -1227395928301265957
+      stage-2-front-bg_238: -2943449972423305480
+      stage-2-front-bg_239: 869730881411769521
+      stage-2-front-bg_24: -1022642653663350077
+      stage-2-front-bg_240: -5918503633808831177
+      stage-2-front-bg_241: -7206006089712744615
+      stage-2-front-bg_242: -6655791131765266276
+      stage-2-front-bg_243: 2913519977365702822
+      stage-2-front-bg_244: 4878713655062532887
+      stage-2-front-bg_245: 3691783855901796544
+      stage-2-front-bg_246: 4079198220129699457
+      stage-2-front-bg_25: 3976228170977437559
+      stage-2-front-bg_26: 7031104913073223093
+      stage-2-front-bg_27: 4836328423116685611
+      stage-2-front-bg_28: 668029804364834026
+      stage-2-front-bg_29: 7820381703518755509
+      stage-2-front-bg_3: 1081845069091904430
+      stage-2-front-bg_30: 3731921525164118932
+      stage-2-front-bg_31: 8715639142645528418
+      stage-2-front-bg_32: -5403369119862709385
+      stage-2-front-bg_33: -5666993516674711987
+      stage-2-front-bg_34: 8008158996378926826
+      stage-2-front-bg_35: -3513411623182582234
+      stage-2-front-bg_36: 204227516625345667
+      stage-2-front-bg_37: -3072909494766867812
+      stage-2-front-bg_38: -5543986244292032767
+      stage-2-front-bg_39: 4263489001129409196
+      stage-2-front-bg_4: 8935102207574164009
+      stage-2-front-bg_40: -5003109231244816724
+      stage-2-front-bg_41: -289241259917803673
+      stage-2-front-bg_42: 572529324998963852
+      stage-2-front-bg_43: 1280326781991773360
+      stage-2-front-bg_44: 6538392160048132082
+      stage-2-front-bg_45: -1788047209655172295
+      stage-2-front-bg_46: 6157741361770648640
+      stage-2-front-bg_47: 1474614085382296836
+      stage-2-front-bg_48: 8130351866236637908
+      stage-2-front-bg_49: 542600933661294529
+      stage-2-front-bg_5: -2494594273947430990
+      stage-2-front-bg_50: 8827873454924236411
+      stage-2-front-bg_51: -1381492079697230809
+      stage-2-front-bg_52: 8271860578035181793
+      stage-2-front-bg_53: 666036716782036130
+      stage-2-front-bg_54: 7224306928841340971
+      stage-2-front-bg_55: -6044960659951496058
+      stage-2-front-bg_56: 6075882150338584029
+      stage-2-front-bg_57: 4353080461131767288
+      stage-2-front-bg_58: 3017500982692259827
+      stage-2-front-bg_59: 7788078210924728887
+      stage-2-front-bg_6: -5564666121305891600
+      stage-2-front-bg_60: -3739553245330072717
+      stage-2-front-bg_61: 686878090242975299
+      stage-2-front-bg_62: 460053081628417363
+      stage-2-front-bg_63: 5968431920760632063
+      stage-2-front-bg_64: 6939016681547035187
+      stage-2-front-bg_65: -483314910852454913
+      stage-2-front-bg_66: 7638641334303227270
+      stage-2-front-bg_67: -2606635609397510086
+      stage-2-front-bg_68: 4696671948302789408
+      stage-2-front-bg_69: -3256425058478627245
+      stage-2-front-bg_7: 9008243659809718275
+      stage-2-front-bg_70: -8702777877927999798
+      stage-2-front-bg_71: 1037681519277224812
+      stage-2-front-bg_72: -4273435355423088259
+      stage-2-front-bg_73: -9033908608216293061
+      stage-2-front-bg_74: -4028298650902173303
+      stage-2-front-bg_75: -4583555052216824435
+      stage-2-front-bg_76: 2455972215834570315
+      stage-2-front-bg_77: -5920971013439754485
+      stage-2-front-bg_78: -6898611423662712878
+      stage-2-front-bg_79: -7668620240733347973
+      stage-2-front-bg_8: 5456421568665306678
+      stage-2-front-bg_80: -1291508520492126583
+      stage-2-front-bg_81: -3583895275669869501
+      stage-2-front-bg_82: 6875786226489199715
+      stage-2-front-bg_83: 6477774083010229469
+      stage-2-front-bg_84: 8921535439101968065
+      stage-2-front-bg_85: 4897904044796172971
+      stage-2-front-bg_86: -6281476503708115228
+      stage-2-front-bg_87: -5962021841667775344
+      stage-2-front-bg_88: -4945257597895971590
+      stage-2-front-bg_89: -848685431000668929
+      stage-2-front-bg_9: -1630942650186334398
+      stage-2-front-bg_90: 5564678226543297185
+      stage-2-front-bg_91: 4106402922598618016
+      stage-2-front-bg_92: 4681800354832282529
+      stage-2-front-bg_93: -2413109187223994683
+      stage-2-front-bg_94: 8378377911600756675
+      stage-2-front-bg_95: 8910669117794883530
+      stage-2-front-bg_96: -4421094428669217730
+      stage-2-front-bg_97: -5837994968406376882
+      stage-2-front-bg_98: 2073483520770356312
+      stage-2-front-bg_99: 6614558173097610554
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

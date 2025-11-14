@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: ab002cbed22a3437087cb57bc82ead0e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 101988394176588905
+    second: stage-2-rock-bg_0
+  - first:
+      213: -2379025218062245833
+    second: stage-2-rock-bg_1
+  - first:
+      213: -7948982318964535891
+    second: stage-2-rock-bg_2
+  - first:
+      213: -7361945088636826447
+    second: stage-2-rock-bg_3
+  - first:
+      213: 3295136331447735712
+    second: stage-2-rock-bg_4
+  - first:
+      213: -3309076680509068896
+    second: stage-2-rock-bg_5
+  - first:
+      213: -2236027678600264488
+    second: stage-2-rock-bg_6
+  - first:
+      213: 6943111144333051630
+    second: stage-2-rock-bg_7
+  - first:
+      213: 8141180270848334051
+    second: stage-2-rock-bg_8
+  - first:
+      213: -269514959814019351
+    second: stage-2-rock-bg_9
+  - first:
+      213: -3050531222186185778
+    second: stage-2-rock-bg_10
+  - first:
+      213: -3599097041883887778
+    second: stage-2-rock-bg_11
+  - first:
+      213: -382935458072486799
+    second: stage-2-rock-bg_12
+  - first:
+      213: 1876643164406046089
+    second: stage-2-rock-bg_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: stage-2-rock-bg_0
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 261
+        width: 784
+        height: 794
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cab1677e55a6100800000000000000
+      internalID: 101988394176588905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-rock-bg_1
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 203
+        width: 1466
+        height: 656
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73024b53b210cfed0800000000000000
+      internalID: -2379025218062245833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-rock-bg_2
+      rect:
+        serializedVersion: 2
+        x: 3196
+        y: 225
+        width: 902
+        height: 648
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad024842ba8fa190800000000000000
+      internalID: -7948982318964535891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-rock-bg_3
+      rect:
+        serializedVersion: 2
+        x: 4374
+        y: 243
+        width: 1107
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bcced772fd15d990800000000000000
+      internalID: -7361945088636826447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-rock-bg_4
+      rect:
+        serializedVersion: 2
+        x: 6106
+        y: 215
+        width: 2650
+        height: 711
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a51d6af80daabd20800000000000000
+      internalID: 3295136331447735712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-rock-bg_5
+      rect:
+        serializedVersion: 2
+        x: 8791
+        y: 285
+        width: 326
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a96ab39a4cc312d0800000000000000
+      internalID: -3309076680509068896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-rock-bg_6
+      rect:
+        serializedVersion: 2
+        x: 9988
+        y: 204
+        width: 1481
+        height: 431
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4071d5ca808f0e0800000000000000
+      internalID: -2236027678600264488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-rock-bg_7
+      rect:
+        serializedVersion: 2
+        x: 11620
+        y: 247
+        width: 359
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee60702bcc2ea5060800000000000000
+      internalID: 6943111144333051630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-rock-bg_8
+      rect:
+        serializedVersion: 2
+        x: 12678
+        y: 349
+        width: 287
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e8555092584bf070800000000000000
+      internalID: 8141180270848334051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-rock-bg_9
+      rect:
+        serializedVersion: 2
+        x: 13048
+        y: 282
+        width: 951
+        height: 693
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6b1ae629d724cf0800000000000000
+      internalID: -269514959814019351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-rock-bg_10
+      rect:
+        serializedVersion: 2
+        x: 14600
+        y: 192
+        width: 313
+        height: 431
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbaa5d04065aa5d0800000000000000
+      internalID: -3050531222186185778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-rock-bg_11
+      rect:
+        serializedVersion: 2
+        x: 14903
+        y: 260
+        width: 143
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e570a5a2f407d0ec0800000000000000
+      internalID: -3599097041883887778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-rock-bg_12
+      rect:
+        serializedVersion: 2
+        x: 15080
+        y: 194
+        width: 541
+        height: 752
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c10b1da3a8faaf0800000000000000
+      internalID: -382935458072486799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-rock-bg_13
+      rect:
+        serializedVersion: 2
+        x: 15635
+        y: 203
+        width: 477
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d5690e30d2b0a10800000000000000
+      internalID: 1876643164406046089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      stage-2-rock-bg_0: 101988394176588905
+      stage-2-rock-bg_1: -2379025218062245833
+      stage-2-rock-bg_10: -3050531222186185778
+      stage-2-rock-bg_11: -3599097041883887778
+      stage-2-rock-bg_12: -382935458072486799
+      stage-2-rock-bg_13: 1876643164406046089
+      stage-2-rock-bg_2: -7948982318964535891
+      stage-2-rock-bg_3: -7361945088636826447
+      stage-2-rock-bg_4: 3295136331447735712
+      stage-2-rock-bg_5: -3309076680509068896
+      stage-2-rock-bg_6: -2236027678600264488
+      stage-2-rock-bg_7: 6943111144333051630
+      stage-2-rock-bg_8: 8141180270848334051
+      stage-2-rock-bg_9: -269514959814019351
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

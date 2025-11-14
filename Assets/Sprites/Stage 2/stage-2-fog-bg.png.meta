@@ -1,0 +1,1885 @@
+fileFormatVersion: 2
+guid: 7d51113b6517846aa8b2d5f43dbe13f7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4295537704451624793
+    second: stage-2-fog-bg_0
+  - first:
+      213: -2749023111222606210
+    second: stage-2-fog-bg_1
+  - first:
+      213: -6171020736061533511
+    second: stage-2-fog-bg_2
+  - first:
+      213: -2963858062610021648
+    second: stage-2-fog-bg_3
+  - first:
+      213: 7865959317731743857
+    second: stage-2-fog-bg_4
+  - first:
+      213: -1505508344720674318
+    second: stage-2-fog-bg_5
+  - first:
+      213: 1347257276666184823
+    second: stage-2-fog-bg_6
+  - first:
+      213: 7746587896757010355
+    second: stage-2-fog-bg_7
+  - first:
+      213: -8185618153282596526
+    second: stage-2-fog-bg_8
+  - first:
+      213: 7582113643089227203
+    second: stage-2-fog-bg_9
+  - first:
+      213: -104971185703557587
+    second: stage-2-fog-bg_10
+  - first:
+      213: 580636257622662301
+    second: stage-2-fog-bg_11
+  - first:
+      213: -2702640163813712511
+    second: stage-2-fog-bg_12
+  - first:
+      213: 292380937969203959
+    second: stage-2-fog-bg_13
+  - first:
+      213: -7802467745241060509
+    second: stage-2-fog-bg_14
+  - first:
+      213: 6495825410198826794
+    second: stage-2-fog-bg_15
+  - first:
+      213: -4326525379645108220
+    second: stage-2-fog-bg_16
+  - first:
+      213: -7839240322668311825
+    second: stage-2-fog-bg_17
+  - first:
+      213: 8208244726582688862
+    second: stage-2-fog-bg_18
+  - first:
+      213: -8555926193579068518
+    second: stage-2-fog-bg_19
+  - first:
+      213: -7146722808915516960
+    second: stage-2-fog-bg_20
+  - first:
+      213: -8575066549478797724
+    second: stage-2-fog-bg_21
+  - first:
+      213: -8340823412080699729
+    second: stage-2-fog-bg_22
+  - first:
+      213: -2110598499316594019
+    second: stage-2-fog-bg_23
+  - first:
+      213: -2006912432574347488
+    second: stage-2-fog-bg_24
+  - first:
+      213: 4951778269867851336
+    second: stage-2-fog-bg_25
+  - first:
+      213: -2126822966550878795
+    second: stage-2-fog-bg_26
+  - first:
+      213: -7606996584585762408
+    second: stage-2-fog-bg_27
+  - first:
+      213: -4675228897127295881
+    second: stage-2-fog-bg_28
+  - first:
+      213: 6361264092191047129
+    second: stage-2-fog-bg_29
+  - first:
+      213: -2615976265217501028
+    second: stage-2-fog-bg_30
+  - first:
+      213: -8390283144596464541
+    second: stage-2-fog-bg_31
+  - first:
+      213: 2944784699004875683
+    second: stage-2-fog-bg_32
+  - first:
+      213: -9096778170228155237
+    second: stage-2-fog-bg_33
+  - first:
+      213: -6005719389999324426
+    second: stage-2-fog-bg_34
+  - first:
+      213: 7554768789235089854
+    second: stage-2-fog-bg_35
+  - first:
+      213: 2499994737686711398
+    second: stage-2-fog-bg_36
+  - first:
+      213: -5251765103964015147
+    second: stage-2-fog-bg_37
+  - first:
+      213: -6708649087558517021
+    second: stage-2-fog-bg_38
+  - first:
+      213: -2274291534877287986
+    second: stage-2-fog-bg_39
+  - first:
+      213: -8263664999688390421
+    second: stage-2-fog-bg_40
+  - first:
+      213: 8076781585895730982
+    second: stage-2-fog-bg_41
+  - first:
+      213: -1523484596813614277
+    second: stage-2-fog-bg_42
+  - first:
+      213: 966006265955385873
+    second: stage-2-fog-bg_43
+  - first:
+      213: 6123186141574643391
+    second: stage-2-fog-bg_44
+  - first:
+      213: 6455245155516230231
+    second: stage-2-fog-bg_45
+  - first:
+      213: 8659915044131825115
+    second: stage-2-fog-bg_46
+  - first:
+      213: -8329089409558489874
+    second: stage-2-fog-bg_47
+  - first:
+      213: -6422527437551135509
+    second: stage-2-fog-bg_48
+  - first:
+      213: -3222010156470740701
+    second: stage-2-fog-bg_49
+  - first:
+      213: -720983451049636959
+    second: stage-2-fog-bg_50
+  - first:
+      213: -7418553093646687552
+    second: stage-2-fog-bg_51
+  - first:
+      213: 5554686898235156296
+    second: stage-2-fog-bg_52
+  - first:
+      213: 8240326142610435855
+    second: stage-2-fog-bg_53
+  - first:
+      213: 353608178077781820
+    second: stage-2-fog-bg_54
+  - first:
+      213: 3160837400980539241
+    second: stage-2-fog-bg_55
+  - first:
+      213: -885100538946341934
+    second: stage-2-fog-bg_56
+  - first:
+      213: 2289737153432523297
+    second: stage-2-fog-bg_57
+  - first:
+      213: 8995147518259004931
+    second: stage-2-fog-bg_58
+  - first:
+      213: 2816806555648100319
+    second: stage-2-fog-bg_59
+  - first:
+      213: 1115337344141453418
+    second: stage-2-fog-bg_60
+  - first:
+      213: -2617176494065033600
+    second: stage-2-fog-bg_61
+  - first:
+      213: 3630371153516743296
+    second: stage-2-fog-bg_62
+  - first:
+      213: 5652890229135027339
+    second: stage-2-fog-bg_63
+  - first:
+      213: 1256613551761938771
+    second: stage-2-fog-bg_64
+  - first:
+      213: 4211074886955880768
+    second: stage-2-fog-bg_65
+  - first:
+      213: 3083450592151034032
+    second: stage-2-fog-bg_66
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: stage-2-fog-bg_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16348
+        height: 1549
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a03dde673f2364c0800000000000000
+      internalID: -4295537704451624793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_1
+      rect:
+        serializedVersion: 2
+        x: 16258
+        y: 939
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76cc389b0289d9d0800000000000000
+      internalID: -2749023111222606210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_2
+      rect:
+        serializedVersion: 2
+        x: 16334
+        y: 938
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b29b7506512c5aa0800000000000000
+      internalID: -6171020736061533511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_3
+      rect:
+        serializedVersion: 2
+        x: 16214
+        y: 929
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2c3759bc24ed6d0800000000000000
+      internalID: -2963858062610021648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_4
+      rect:
+        serializedVersion: 2
+        x: 16290
+        y: 901
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1781317e250892d60800000000000000
+      internalID: 7865959317731743857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_5
+      rect:
+        serializedVersion: 2
+        x: 16276
+        y: 893
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1b982132c5b1be0800000000000000
+      internalID: -1505508344720674318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_6
+      rect:
+        serializedVersion: 2
+        x: 16257
+        y: 829
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7748fb4ea5b62b210800000000000000
+      internalID: 1347257276666184823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_7
+      rect:
+        serializedVersion: 2
+        x: 16308
+        y: 792
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bfba8f16a8618b60800000000000000
+      internalID: 7746587896757010355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_8
+      rect:
+        serializedVersion: 2
+        x: 16247
+        y: 764
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2511a9aa8a7d66e80800000000000000
+      internalID: -8185618153282596526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_9
+      rect:
+        serializedVersion: 2
+        x: 16281
+        y: 760
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cde9f6cf24193960800000000000000
+      internalID: 7582113643089227203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_10
+      rect:
+        serializedVersion: 2
+        x: 16274
+        y: 738
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26ec7443411b8ef0800000000000000
+      internalID: -104971185703557587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_11
+      rect:
+        serializedVersion: 2
+        x: 16240
+        y: 705
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c9f479995de0800800000000000000
+      internalID: 580636257622662301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_12
+      rect:
+        serializedVersion: 2
+        x: 16319
+        y: 698
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d1e28171b4e7ad0800000000000000
+      internalID: -2702640163813712511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_13
+      rect:
+        serializedVersion: 2
+        x: 16194
+        y: 683
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7faffbaf9eebe0400800000000000000
+      internalID: 292380937969203959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_14
+      rect:
+        serializedVersion: 2
+        x: 16315
+        y: 678
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ba679cce018b390800000000000000
+      internalID: -7802467745241060509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_15
+      rect:
+        serializedVersion: 2
+        x: 16262
+        y: 670
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f6bd15bcec52a50800000000000000
+      internalID: 6495825410198826794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_16
+      rect:
+        serializedVersion: 2
+        x: 16290
+        y: 668
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4009a82171815f3c0800000000000000
+      internalID: -4326525379645108220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_17
+      rect:
+        serializedVersion: 2
+        x: 16338
+        y: 670
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feacf6ae57c653390800000000000000
+      internalID: -7839240322668311825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_18
+      rect:
+        serializedVersion: 2
+        x: 16231
+        y: 660
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c3f65f61b89e170800000000000000
+      internalID: 8208244726582688862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_19
+      rect:
+        serializedVersion: 2
+        x: 16252
+        y: 663
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93724b457e334980800000000000000
+      internalID: -8555926193579068518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_20
+      rect:
+        serializedVersion: 2
+        x: 16283
+        y: 659
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1a862687db1dc90800000000000000
+      internalID: -7146722808915516960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_21
+      rect:
+        serializedVersion: 2
+        x: 16205
+        y: 647
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e4bf8e76e3ff880800000000000000
+      internalID: -8575066549478797724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_22
+      rect:
+        serializedVersion: 2
+        x: 16216
+        y: 643
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa61bac5c417f3c80800000000000000
+      internalID: -8340823412080699729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_23
+      rect:
+        serializedVersion: 2
+        x: 16285
+        y: 647
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a03c8e8d5a5b2e0800000000000000
+      internalID: -2110598499316594019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_24
+      rect:
+        serializedVersion: 2
+        x: 16212
+        y: 633
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027471196c30624e0800000000000000
+      internalID: -2006912432574347488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_25
+      rect:
+        serializedVersion: 2
+        x: 16231
+        y: 636
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84eb8fdc91048b440800000000000000
+      internalID: 4951778269867851336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_26
+      rect:
+        serializedVersion: 2
+        x: 16325
+        y: 630
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b5a792c7c10c72e0800000000000000
+      internalID: -2126822966550878795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_27
+      rect:
+        serializedVersion: 2
+        x: 16196
+        y: 611
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899e720f8e48e6690800000000000000
+      internalID: -7606996584585762408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_28
+      rect:
+        serializedVersion: 2
+        x: 16336
+        y: 624
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7741617a6104e1fb0800000000000000
+      internalID: -4675228897127295881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_29
+      rect:
+        serializedVersion: 2
+        x: 16208
+        y: 614
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ddbe790dffb74850800000000000000
+      internalID: 6361264092191047129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_30
+      rect:
+        serializedVersion: 2
+        x: 16220
+        y: 612
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c989bd2627f22bbd0800000000000000
+      internalID: -2615976265217501028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_31
+      rect:
+        serializedVersion: 2
+        x: 16227
+        y: 605
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c51610fe9bf8b80800000000000000
+      internalID: -8390283144596464541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_32
+      rect:
+        serializedVersion: 2
+        x: 16242
+        y: 615
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3f034e41afdd820800000000000000
+      internalID: 2944784699004875683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_33
+      rect:
+        serializedVersion: 2
+        x: 16286
+        y: 615
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cd5037370c1c180800000000000000
+      internalID: -9096778170228155237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_34
+      rect:
+        serializedVersion: 2
+        x: 16309
+        y: 609
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f22a62d80667aca0800000000000000
+      internalID: -6005719389999324426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_35
+      rect:
+        serializedVersion: 2
+        x: 16300
+        y: 607
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1c09adf2ee7d860800000000000000
+      internalID: 7554768789235089854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_36
+      rect:
+        serializedVersion: 2
+        x: 16319
+        y: 601
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c8928e7f3c1b220800000000000000
+      internalID: 2499994737686711398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_37
+      rect:
+        serializedVersion: 2
+        x: 16206
+        y: 588
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5be66867bfd17b0800000000000000
+      internalID: -5251765103964015147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_38
+      rect:
+        serializedVersion: 2
+        x: 16215
+        y: 591
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee7355e23716e2a0800000000000000
+      internalID: -6708649087558517021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_39
+      rect:
+        serializedVersion: 2
+        x: 16247
+        y: 597
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec916f316e71070e0800000000000000
+      internalID: -2274291534877287986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_40
+      rect:
+        serializedVersion: 2
+        x: 16276
+        y: 592
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8bebe2770915d80800000000000000
+      internalID: -8263664999688390421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_41
+      rect:
+        serializedVersion: 2
+        x: 16320
+        y: 589
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f2bbb4f0e761070800000000000000
+      internalID: 8076781585895730982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_42
+      rect:
+        serializedVersion: 2
+        x: 16337
+        y: 586
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33352ab4de7bdae0800000000000000
+      internalID: -1523484596813614277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_43
+      rect:
+        serializedVersion: 2
+        x: 16343
+        y: 588
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112821da491f76d00800000000000000
+      internalID: 966006265955385873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_44
+      rect:
+        serializedVersion: 2
+        x: 16248
+        y: 571
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbeb62e8a5de9f450800000000000000
+      internalID: 6123186141574643391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_45
+      rect:
+        serializedVersion: 2
+        x: 16299
+        y: 567
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a2b908443a59950800000000000000
+      internalID: 6455245155516230231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_46
+      rect:
+        serializedVersion: 2
+        x: 16340
+        y: 575
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5e986b9d23e2870800000000000000
+      internalID: 8659915044131825115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_47
+      rect:
+        serializedVersion: 2
+        x: 16204
+        y: 560
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee45cc8bf41296c80800000000000000
+      internalID: -8329089409558489874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_48
+      rect:
+        serializedVersion: 2
+        x: 16314
+        y: 562
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be49094d2599ed6a0800000000000000
+      internalID: -6422527437551135509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_49
+      rect:
+        serializedVersion: 2
+        x: 16333
+        y: 564
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3295cd865de1943d0800000000000000
+      internalID: -3222010156470740701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_50
+      rect:
+        serializedVersion: 2
+        x: 16196
+        y: 549
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab40470f5d8ef5f0800000000000000
+      internalID: -720983451049636959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_51
+      rect:
+        serializedVersion: 2
+        x: 16231
+        y: 549
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c260d934410c0990800000000000000
+      internalID: -7418553093646687552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_52
+      rect:
+        serializedVersion: 2
+        x: 16259
+        y: 552
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847a2dfcd46361d40800000000000000
+      internalID: 5554686898235156296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_53
+      rect:
+        serializedVersion: 2
+        x: 16317
+        y: 548
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0fe8a3b7f48b5270800000000000000
+      internalID: 8240326142610435855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_54
+      rect:
+        serializedVersion: 2
+        x: 16339
+        y: 546
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3fcff3b3c448e400800000000000000
+      internalID: 353608178077781820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_55
+      rect:
+        serializedVersion: 2
+        x: 16188
+        y: 538
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967c63e8edc8ddb20800000000000000
+      internalID: 3160837400980539241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_56
+      rect:
+        serializedVersion: 2
+        x: 16214
+        y: 539
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3b891dfbd77b3f0800000000000000
+      internalID: -885100538946341934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_57
+      rect:
+        serializedVersion: 2
+        x: 16304
+        y: 537
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1221c5b3fc7c6cf10800000000000000
+      internalID: 2289737153432523297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_58
+      rect:
+        serializedVersion: 2
+        x: 16334
+        y: 534
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3068010720f25dc70800000000000000
+      internalID: 8995147518259004931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_59
+      rect:
+        serializedVersion: 2
+        x: 16342
+        y: 535
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7856663ae471720800000000000000
+      internalID: 2816806555648100319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_60
+      rect:
+        serializedVersion: 2
+        x: 16338
+        y: 519
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68674ab7697a7f00800000000000000
+      internalID: 1115337344141453418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_61
+      rect:
+        serializedVersion: 2
+        x: 16292
+        y: 511
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e50c458dbedabd0800000000000000
+      internalID: -2617176494065033600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_62
+      rect:
+        serializedVersion: 2
+        x: 16275
+        y: 497
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ac030645ba16230800000000000000
+      internalID: 3630371153516743296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_63
+      rect:
+        serializedVersion: 2
+        x: 16278
+        y: 484
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8caedd86b9137e40800000000000000
+      internalID: 5652890229135027339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_64
+      rect:
+        serializedVersion: 2
+        x: 16214
+        y: 436
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35956b41e53607110800000000000000
+      internalID: 1256613551761938771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_65
+      rect:
+        serializedVersion: 2
+        x: 16222
+        y: 441
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041d2976c4eb07a30800000000000000
+      internalID: 4211074886955880768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stage-2-fog-bg_66
+      rect:
+        serializedVersion: 2
+        x: 13936
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b851ab0afd9aca20800000000000000
+      internalID: 3083450592151034032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      stage-2-fog-bg_0: -4295537704451624793
+      stage-2-fog-bg_1: -2749023111222606210
+      stage-2-fog-bg_10: -104971185703557587
+      stage-2-fog-bg_11: 580636257622662301
+      stage-2-fog-bg_12: -2702640163813712511
+      stage-2-fog-bg_13: 292380937969203959
+      stage-2-fog-bg_14: -7802467745241060509
+      stage-2-fog-bg_15: 6495825410198826794
+      stage-2-fog-bg_16: -4326525379645108220
+      stage-2-fog-bg_17: -7839240322668311825
+      stage-2-fog-bg_18: 8208244726582688862
+      stage-2-fog-bg_19: -8555926193579068518
+      stage-2-fog-bg_2: -6171020736061533511
+      stage-2-fog-bg_20: -7146722808915516960
+      stage-2-fog-bg_21: -8575066549478797724
+      stage-2-fog-bg_22: -8340823412080699729
+      stage-2-fog-bg_23: -2110598499316594019
+      stage-2-fog-bg_24: -2006912432574347488
+      stage-2-fog-bg_25: 4951778269867851336
+      stage-2-fog-bg_26: -2126822966550878795
+      stage-2-fog-bg_27: -7606996584585762408
+      stage-2-fog-bg_28: -4675228897127295881
+      stage-2-fog-bg_29: 6361264092191047129
+      stage-2-fog-bg_3: -2963858062610021648
+      stage-2-fog-bg_30: -2615976265217501028
+      stage-2-fog-bg_31: -8390283144596464541
+      stage-2-fog-bg_32: 2944784699004875683
+      stage-2-fog-bg_33: -9096778170228155237
+      stage-2-fog-bg_34: -6005719389999324426
+      stage-2-fog-bg_35: 7554768789235089854
+      stage-2-fog-bg_36: 2499994737686711398
+      stage-2-fog-bg_37: -5251765103964015147
+      stage-2-fog-bg_38: -6708649087558517021
+      stage-2-fog-bg_39: -2274291534877287986
+      stage-2-fog-bg_4: 7865959317731743857
+      stage-2-fog-bg_40: -8263664999688390421
+      stage-2-fog-bg_41: 8076781585895730982
+      stage-2-fog-bg_42: -1523484596813614277
+      stage-2-fog-bg_43: 966006265955385873
+      stage-2-fog-bg_44: 6123186141574643391
+      stage-2-fog-bg_45: 6455245155516230231
+      stage-2-fog-bg_46: 8659915044131825115
+      stage-2-fog-bg_47: -8329089409558489874
+      stage-2-fog-bg_48: -6422527437551135509
+      stage-2-fog-bg_49: -3222010156470740701
+      stage-2-fog-bg_5: -1505508344720674318
+      stage-2-fog-bg_50: -720983451049636959
+      stage-2-fog-bg_51: -7418553093646687552
+      stage-2-fog-bg_52: 5554686898235156296
+      stage-2-fog-bg_53: 8240326142610435855
+      stage-2-fog-bg_54: 353608178077781820
+      stage-2-fog-bg_55: 3160837400980539241
+      stage-2-fog-bg_56: -885100538946341934
+      stage-2-fog-bg_57: 2289737153432523297
+      stage-2-fog-bg_58: 8995147518259004931
+      stage-2-fog-bg_59: 2816806555648100319
+      stage-2-fog-bg_6: 1347257276666184823
+      stage-2-fog-bg_60: 1115337344141453418
+      stage-2-fog-bg_61: -2617176494065033600
+      stage-2-fog-bg_62: 3630371153516743296
+      stage-2-fog-bg_63: 5652890229135027339
+      stage-2-fog-bg_64: 1256613551761938771
+      stage-2-fog-bg_65: 4211074886955880768
+      stage-2-fog-bg_66: 3083450592151034032
+      stage-2-fog-bg_7: 7746587896757010355
+      stage-2-fog-bg_8: -8185618153282596526
+      stage-2-fog-bg_9: 7582113643089227203
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

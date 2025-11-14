@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 995890c97fe19400d8c8548c207eea27
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6135090435646716108
+    second: cave-back_0
+  - first:
+      213: 1741958935549578569
+    second: cave-back_1
+  - first:
+      213: 3161585552048205380
+    second: cave-back_2
+  - first:
+      213: -4373013488180415814
+    second: cave-back_3
+  - first:
+      213: -3660354760595289604
+    second: cave-back_4
+  - first:
+      213: 352790701534046525
+    second: cave-back_5
+  - first:
+      213: -8642832666563637547
+    second: cave-back_6
+  - first:
+      213: 5061530963951623293
+    second: cave-back_7
+  - first:
+      213: 2073971873324321070
+    second: cave-back_8
+  - first:
+      213: 8959067628021997984
+    second: cave-back_9
+  - first:
+      213: -5092368052480929943
+    second: cave-back_10
+  - first:
+      213: -7336798046719636313
+    second: cave-back_11
+  - first:
+      213: 4751445596184821992
+    second: cave-back_12
+  - first:
+      213: -3972393107506195034
+    second: cave-back_13
+  - first:
+      213: 3194772694722709388
+    second: cave-back_14
+  - first:
+      213: 8721757885961912453
+    second: cave-back_15
+  - first:
+      213: 372174084192090347
+    second: cave-back_16
+  - first:
+      213: -8681491935732895443
+    second: cave-back_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cave-back_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 426
+        width: 652
+        height: 574
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc87e910f38342550800000000000000
+      internalID: 6135090435646716108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave-back_1
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 0
+        width: 2550
+        height: 1000
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d00ce2c6eac2810800000000000000
+      internalID: 1741958935549578569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave-back_2
+      rect:
+        serializedVersion: 2
+        x: 3241
+        y: 410
+        width: 1150
+        height: 590
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e27dc0f4530eb20800000000000000
+      internalID: 3161585552048205380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave-back_3
+      rect:
+        serializedVersion: 2
+        x: 5200
+        y: 440
+        width: 732
+        height: 560
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2b307d66fef43c0800000000000000
+      internalID: -4373013488180415814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave-back_4
+      rect:
+        serializedVersion: 2
+        x: 6394
+        y: 363
+        width: 2305
+        height: 637
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9cec61dbec33dc0800000000000000
+      internalID: -3660354760595289604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave-back_5
+      rect:
+        serializedVersion: 2
+        x: 9709
+        y: 829
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d396ffc164d55e400800000000000000
+      internalID: 352790701534046525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave-back_6
+      rect:
+        serializedVersion: 2
+        x: 9744
+        y: 823
+        width: 73
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de05504b7d7e0880800000000000000
+      internalID: -8642832666563637547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave-back_7
+      rect:
+        serializedVersion: 2
+        x: 9872
+        y: 830
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c1af5389b2e3640800000000000000
+      internalID: 5061530963951623293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave-back_8
+      rect:
+        serializedVersion: 2
+        x: 11293
+        y: 405
+        width: 808
+        height: 595
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29c5af2e6a38cc10800000000000000
+      internalID: 2073971873324321070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave-back_9
+      rect:
+        serializedVersion: 2
+        x: 3988
+        y: 0
+        width: 839
+        height: 547
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1e3fe5a80055c70800000000000000
+      internalID: 8959067628021997984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave-back_10
+      rect:
+        serializedVersion: 2
+        x: 6016
+        y: 0
+        width: 513
+        height: 454
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f835e9c364459b0800000000000000
+      internalID: -5092368052480929943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave-back_11
+      rect:
+        serializedVersion: 2
+        x: 8381
+        y: 320
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac0f7c6c057e2a90800000000000000
+      internalID: -7336798046719636313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave-back_12
+      rect:
+        serializedVersion: 2
+        x: 9250
+        y: 0
+        width: 312
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0c032789680f140800000000000000
+      internalID: 4751445596184821992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave-back_13
+      rect:
+        serializedVersion: 2
+        x: 9814
+        y: 0
+        width: 594
+        height: 741
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a512eee3893fd8c0800000000000000
+      internalID: -3972393107506195034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave-back_14
+      rect:
+        serializedVersion: 2
+        x: 10479
+        y: 0
+        width: 646
+        height: 483
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c878017d6dc165c20800000000000000
+      internalID: 3194772694722709388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave-back_15
+      rect:
+        serializedVersion: 2
+        x: 11403
+        y: 0
+        width: 1639
+        height: 620
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580c8b16698e90970800000000000000
+      internalID: 8721757885961912453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave-back_16
+      rect:
+        serializedVersion: 2
+        x: 8253
+        y: 157
+        width: 26
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be830e29b5a3a2500800000000000000
+      internalID: 372174084192090347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cave-back_17
+      rect:
+        serializedVersion: 2
+        x: 8354
+        y: 129
+        width: 23
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21f83ab415258780800000000000000
+      internalID: -8681491935732895443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cave-back_0: 6135090435646716108
+      cave-back_1: 1741958935549578569
+      cave-back_10: -5092368052480929943
+      cave-back_11: -7336798046719636313
+      cave-back_12: 4751445596184821992
+      cave-back_13: -3972393107506195034
+      cave-back_14: 3194772694722709388
+      cave-back_15: 8721757885961912453
+      cave-back_16: 372174084192090347
+      cave-back_17: -8681491935732895443
+      cave-back_2: 3161585552048205380
+      cave-back_3: -4373013488180415814
+      cave-back_4: -3660354760595289604
+      cave-back_5: 352790701534046525
+      cave-back_6: -8642832666563637547
+      cave-back_7: 5061530963951623293
+      cave-back_8: 2073971873324321070
+      cave-back_9: 8959067628021997984
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
