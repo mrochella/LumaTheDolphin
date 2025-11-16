@@ -14478,6 +14478,7 @@ MonoBehaviour:
   glowEffect: {fileID: 890329324}
   glowDuration: 0.5
   cardPrefab: {fileID: 1924666504}
+  cardBackSprite: {fileID: 0}
   targetCanvas: {fileID: 1447450854}
   cardPopDuration: 0.5
   cardStartScale: 0.1
@@ -14518,6 +14519,7 @@ MonoBehaviour:
   openParticles: {fileID: 0}
   boxIndex: 1
   coinsRequiredToOpen: 10
+  audioOnClose: {fileID: 0}
 --- !u!4 &318493209
 Transform:
   m_ObjectHideFlags: 0
@@ -66906,6 +66908,7 @@ MonoBehaviour:
   glowEffect: {fileID: 367416688}
   glowDuration: 0.5
   cardPrefab: {fileID: 1924666504}
+  cardBackSprite: {fileID: 5389948007866672867, guid: 9f53b518e9934422b93780c683b26627, type: 3}
   targetCanvas: {fileID: 1447450854}
   cardPopDuration: 0.5
   cardStartScale: 0.1
@@ -66946,6 +66949,7 @@ MonoBehaviour:
   openParticles: {fileID: 0}
   boxIndex: 2
   coinsRequiredToOpen: 10
+  audioOnClose: {fileID: 0}
 --- !u!4 &700266130
 Transform:
   m_ObjectHideFlags: 0
@@ -106065,11 +106069,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2725090717205376968, guid: 825895b0333c443c2ba4354aa27704f3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 56
+      value: 395.16
       objectReference: {fileID: 0}
     - target: {fileID: 2725090717205376968, guid: 825895b0333c443c2ba4354aa27704f3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.2
+      value: -3.52
       objectReference: {fileID: 0}
     - target: {fileID: 2725090717205376968, guid: 825895b0333c443c2ba4354aa27704f3, type: 3}
       propertyPath: m_LocalPosition.z
