@@ -54,6 +54,7 @@ public class BoxController : MonoBehaviour
 
     [Header("Audio Settings")]
     public AudioClip audioOnClose;
+    [SerializeField] private AudioClip openSFX;
 
     [Header("UI Feedback")]
     [SerializeField] private Image damageOverlayImage;
@@ -123,6 +124,7 @@ public class BoxController : MonoBehaviour
                 if (currentCoins >= coinsRequiredToOpen)
                 {
                     Debug.Log($"Box {boxIndex} - Opening! Player has enough coins.");
+                    AudioManager.instance.Play(openSFX);
                     StartCoroutine(OpenBoxWithGlow());
                 }
                 else

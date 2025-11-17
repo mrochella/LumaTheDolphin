@@ -8,6 +8,8 @@ public class AudioManager : MonoBehaviour
     public AudioSource sfxSource;
     public AudioClip defaultBGM;
 
+    public float BGMVolume = 1.0f;
+
     private void Awake()
     {
         if (instance == null) { instance = this; DontDestroyOnLoad(gameObject); }
@@ -17,7 +19,7 @@ public class AudioManager : MonoBehaviour
 
     public void PlayBGM(AudioClip clip, float volume = 1.0f)
     {
-        musicSource.volume = volume;
+        musicSource.volume = BGMVolume;
         musicSource.clip = clip;
         musicSource.Play();
     }

@@ -7,10 +7,11 @@ public class CoinScript : MonoBehaviour
     private CoinManager coinManager;
     public ParticleSystem particles;
     public Animator animCoin;
+    public AudioClip collectCoinSFX;
     
     [Header("Tutorial Settings")]
     public bool isTutorialCoin = false;
-    
+
     private void Start()
     {
         coinManager = CoinManager.instance;
@@ -24,6 +25,7 @@ public class CoinScript : MonoBehaviour
 
             // Add coins
             coinManager.ChangeCoins(value);
+            AudioManager.instance.Play(collectCoinSFX, 0.4f);
 
             // Notify tutorial manager if this is a tutorial coin
             if (isTutorialCoin)
