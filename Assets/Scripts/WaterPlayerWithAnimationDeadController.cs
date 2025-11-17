@@ -271,7 +271,7 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
             timer += Time.deltaTime;
 
             float alpha = Mathf.PingPong(Time.time * blinkSpeed, 1f);
-            alpha = Mathf.Lerp(0.5f, 0.8f, alpha);
+            alpha = Mathf.Lerp(0.15f, 0.9f, alpha);
 
             if (playerSprite != null)
             {
