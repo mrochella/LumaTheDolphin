@@ -5,8 +5,16 @@ using UnityEngine.SceneManagement;
 
 public class MainMenuController : MonoBehaviour
 {
-    public void PlayGame()
+    public void PlayGameStage1()
     {
-        SceneManager.LoadScene("Stage 1 Sound Nessa");
+
+        SceneData.sceneToLoad = "Stage 1 Sound Nessa";
+        SceneManager.LoadScene("LoadingScreen");
+    }
+
+    public void PlayGameStage2()
+    {
+        SceneData.sceneToLoad = "Stage 2 Collectibles Megan";
+        SceneManager.LoadScene("LoadingScreen");
     }
 }
