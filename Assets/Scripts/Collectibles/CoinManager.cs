@@ -4,7 +4,7 @@ using UnityEngine;
 public class CoinManager : MonoBehaviour
 {
     public static CoinManager instance;
-    private int coins;
+    private int coins = 0;
     [SerializeField] private TMP_Text coinsDisplay;
     [SerializeField] private int totalCoins = 10;
 
