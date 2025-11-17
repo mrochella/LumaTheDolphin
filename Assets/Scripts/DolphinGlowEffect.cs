@@ -56,7 +56,7 @@ public class DolphinSpriteGlow : MonoBehaviour
         // Set sorting - try to match dolphin's layer
         // Start with order 0, adjust if needed
         glowRenderer.sortingLayerName = "Default";
-        glowRenderer.sortingOrder = 0;
+        glowRenderer.sortingOrder = -1;
 
         // Set scale
         glowObject.transform.localScale = new Vector3(glowSize * 2f, glowSize, glowSize);
