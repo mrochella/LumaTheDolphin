@@ -15,6 +15,7 @@ public class BoxController : MonoBehaviour
 
     [Header("Card Settings")]
     public GameObject cardPrefab;
+    public Sprite cardBackSprite;
     public Canvas targetCanvas;
     public float cardPopDuration = 0.5f;
     public float cardStartScale = 0.1f;
@@ -266,6 +267,50 @@ public class BoxController : MonoBehaviour
 
         overlayImage.color = targetColor;
     }
+    
+    // flip card animation just for 1 assets
+    // private IEnumerator SpawnCardUI()
+    // {
+    //     if (targetCanvas == null)
+    //     {
+    //         Debug.LogError("No Canvas assigned for card UI!");
+    //         yield break;
+    //     }
+
+    //     spawnedCard = Instantiate(cardPrefab, targetCanvas.transform);
+    //     spawnedCard.SetActive(true);
+
+    //     RectTransform cardRect = spawnedCard.GetComponent<RectTransform>();
+
+    //     cardRect.anchoredPosition = Vector2.zero;
+    //     cardRect.SetAsLastSibling();
+
+    //     cardRect.localScale = Vector3.one * cardStartScale;
+    //     cardRect.localRotation = Quaternion.Euler(0, 180, 0); 
+
+    //     float elapsed = 0f;
+
+    //     while (elapsed < cardPopDuration)
+    //     {
+    //         elapsed += Time.deltaTime;
+    //         float t = elapsed / cardPopDuration;
+    //         float curveValue = cardScaleCurve.Evaluate(t);
+
+    //         float scale = Mathf.Lerp(cardStartScale, cardEndScale, curveValue);
+    //         cardRect.localScale = Vector3.one * scale;
+
+    //         Quaternion startRotation = Quaternion.Euler(0, 180, 0);
+    //         Quaternion endRotation = Quaternion.Euler(0, 0, 0);
+    //         cardRect.localRotation = Quaternion.Slerp(startRotation, endRotation, curveValue);
+
+    //         yield return null;
+    //     }
+
+    //     cardRect.localScale = Vector3.one * cardEndScale;
+    //     cardRect.localRotation = Quaternion.Euler(0, 0, 0);
+
+    //     StartCoroutine(PulseCard());
+    // }
 
     private IEnumerator SpawnCardUI()
     {
@@ -274,17 +319,46 @@ public class BoxController : MonoBehaviour
             Debug.LogError("No Canvas assigned for card UI!");
             yield break;
         }
+        
+        if (cardBackSprite == null)
+        {
+            Debug.LogWarning("Card Back Sprite (DummyCard) is not assigned in the Inspector!");
+        }
 
         spawnedCard = Instantiate(cardPrefab, targetCanvas.transform);
         spawnedCard.SetActive(true);
 
         RectTransform cardRect = spawnedCard.GetComponent<RectTransform>();
+        
+        // 1. Ambil komponen Image dari cardPrefab
+        Image cardImage = spawnedCard.GetComponent<Image>();
+        
+        if (cardImage == null)
+        {
+            Debug.LogError("cardPrefab does not have an Image component attached!");
+            Destroy(spawnedCard);
+            yield break;
+        }
 
+        // 2. Simpan sprite asli (kartu depan)
+        Sprite frontSprite = cardImage.sprite;
+
+        // 3. Atur sprite ke gambar belakang (DummyCard) di awal
+        if (cardBackSprite != null)
+        {
+            cardImage.sprite = cardBackSprite;
+        }
+
+        // Atur posisi dan rotasi awal
         cardRect.anchoredPosition = Vector2.zero;
         cardRect.SetAsLastSibling();
         cardRect.localScale = Vector3.one * cardStartScale;
+        cardRect.localRotation = Quaternion.Euler(0, 180, 0); // Mulai dari belakang
 
         float elapsed = 0f;
+        Quaternion startRotation = Quaternion.Euler(0, 180, 0);
+        Quaternion endRotation = Quaternion.Euler(0, 0, 0);
+        bool hasFlipped = false; // Flag untuk memastikan kita hanya ganti sprite SATU KALI
 
         while (elapsed < cardPopDuration)
         {
@@ -292,13 +366,34 @@ public class BoxController : MonoBehaviour
             float t = elapsed / cardPopDuration;
             float curveValue = cardScaleCurve.Evaluate(t);
 
+            // Animasi Skala (Pop-up)
             float scale = Mathf.Lerp(cardStartScale, cardEndScale, curveValue);
             cardRect.localScale = Vector3.one * scale;
+
+            // Animasi Rotasi (Flip)
+            cardRect.localRotation = Quaternion.Slerp(startRotation, endRotation, curveValue);
+
+            // 4. LOGIKA SWAP: Ganti sprite saat melewati setengah animasi
+            // Kita gunakan curveValue > 0.5f sebagai penanda 'tengah' animasi
+            if (curveValue > 0.5f && !hasFlipped)
+            {
+                hasFlipped = true;
+                cardImage.sprite = frontSprite; // Ganti ke sprite depan
+            }
 
             yield return null;
         }
 
+        // Pastikan status akhir benar
         cardRect.localScale = Vector3.one * cardEndScale;
+        cardRect.localRotation = endRotation; // (0, 0, 0)
+        
+        // Pastikan sprite depan yang ditampilkan di akhir
+        if (cardImage.sprite != frontSprite)
+        {
+            cardImage.sprite = frontSprite;
+        }
+
         StartCoroutine(PulseCard());
     }
 
