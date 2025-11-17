@@ -11,8 +11,11 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/Stage 2 Collectibles Megan Fix.unity
     guid: 64ed898c55bb34f1e9b7a7f5d294c85f
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Stage 1 Haptics.unity
     guid: f9ff9a5c6dd9649f6999a57285d5db72
+  - enabled: 1
+    path: Assets/Scenes/Stage 1 Joystick.unity
+    guid: c812ea959bfdb4305a570f595bfaf280
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
