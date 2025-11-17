@@ -7,7 +7,7 @@ public class FollowPlayerLogic
     private readonly float _cameraY;
     private readonly float _cameraZ;
 
-    public FollowPlayerLogic(float leftXBound = -67.2f, float rightXBound = 270f, float cameraY = 0f, float cameraZ = -10f)
+    public FollowPlayerLogic(float leftXBound = -50.69f, float rightXBound = 270f, float cameraY = 0f, float cameraZ = -10f)
     {
         _leftXBound = leftXBound;
         _rightXBound = rightXBound;
