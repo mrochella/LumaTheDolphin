@@ -28734,6 +28734,10 @@ PrefabInstance:
       propertyPath: UVModule.sprites.Array.data[0].sprite
       value: 
       objectReference: {fileID: -8052599834635383858, guid: d16b4604bd4564422a447b76b829e0b8, type: 3}
+    - target: {fileID: 7116185562236938869, guid: 0d2b9e3a143b74756ad6b2db649e3ff4, type: 3}
+      propertyPath: m_SortingOrder
+      value: -31
+      objectReference: {fileID: 0}
     - target: {fileID: 7464136304552831253, guid: 0d2b9e3a143b74756ad6b2db649e3ff4, type: 3}
       propertyPath: m_Name
       value: FishParticle (4)
@@ -49635,6 +49639,10 @@ PrefabInstance:
       propertyPath: UVModule.sprites.Array.data[0].sprite
       value: 
       objectReference: {fileID: 2150071475478469025, guid: ea2fa168e7d1c40c697db69e023fd23a, type: 3}
+    - target: {fileID: 7116185562236938869, guid: 0d2b9e3a143b74756ad6b2db649e3ff4, type: 3}
+      propertyPath: m_SortingOrder
+      value: -31
+      objectReference: {fileID: 0}
     - target: {fileID: 7464136304552831253, guid: 0d2b9e3a143b74756ad6b2db649e3ff4, type: 3}
       propertyPath: m_Name
       value: FishParticle (3)
@@ -61311,6 +61319,8 @@ MonoBehaviour:
   boxIndex: 2
   coinsRequiredToOpen: 20
   audioOnClose: {fileID: 0}
+  damageOverlayImage: {fileID: 0}
+  textMeshProUGUI: {fileID: 0}
 --- !u!60 &624023719
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -115424,6 +115434,8 @@ MonoBehaviour:
   heartbeatSpeed: 2.5
   minAlpha: 0.3
   maxAlpha: 1
+  immunityDuration: 3
+  blinkSpeed: 5
   input: {x: 0, y: 0}
   inWater: 0
 --- !u!1 &1172701937
@@ -182113,6 +182125,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -91.28601
       objectReference: {fileID: 0}
+    - target: {fileID: 7116185562236938869, guid: 0d2b9e3a143b74756ad6b2db649e3ff4, type: 3}
+      propertyPath: m_SortingOrder
+      value: -31
+      objectReference: {fileID: 0}
     - target: {fileID: 7464136304552831253, guid: 0d2b9e3a143b74756ad6b2db649e3ff4, type: 3}
       propertyPath: m_Name
       value: FishParticle (5)
@@ -182380,6 +182396,8 @@ MonoBehaviour:
   boxIndex: 1
   coinsRequiredToOpen: 10
   audioOnClose: {fileID: 8300000, guid: c46ca803cae104414af5402461dcf7f6, type: 3}
+  damageOverlayImage: {fileID: 0}
+  textMeshProUGUI: {fileID: 0}
 --- !u!60 &1731694032
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -187720,6 +187738,10 @@ PrefabInstance:
       propertyPath: UVModule.sprites.Array.data[0].sprite
       value: 
       objectReference: {fileID: 1060194769756807965, guid: 1112be989570e4d499d0e9e1c248312e, type: 3}
+    - target: {fileID: 7116185562236938869, guid: 0d2b9e3a143b74756ad6b2db649e3ff4, type: 3}
+      propertyPath: m_SortingOrder
+      value: -31
+      objectReference: {fileID: 0}
     - target: {fileID: 7464136304552831253, guid: 0d2b9e3a143b74756ad6b2db649e3ff4, type: 3}
       propertyPath: m_Name
       value: FishParticle (1)
@@ -192889,6 +192911,10 @@ PrefabInstance:
       propertyPath: UVModule.sprites.Array.data[0].sprite
       value: 
       objectReference: {fileID: 1060194769756807965, guid: 1112be989570e4d499d0e9e1c248312e, type: 3}
+    - target: {fileID: 7116185562236938869, guid: 0d2b9e3a143b74756ad6b2db649e3ff4, type: 3}
+      propertyPath: m_SortingOrder
+      value: -31
+      objectReference: {fileID: 0}
     - target: {fileID: 7464136304552831253, guid: 0d2b9e3a143b74756ad6b2db649e3ff4, type: 3}
       propertyPath: m_Name
       value: FishParticle (2)
