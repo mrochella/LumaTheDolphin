@@ -35,7 +35,12 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
     [SerializeField] private float heartbeatSpeed = 2.5f;
     [SerializeField] private float minAlpha = 0.3f;
     [SerializeField] private float maxAlpha = 1f;
-    
+
+    [Header("Immunity Settings")]
+    [SerializeField] private float immunityDuration = 3f;
+    [SerializeField] private float blinkSpeed = 5f;
+
+    private SpriteRenderer playerSprite;
     private Color originalOverlayColor;
 
     Rigidbody2D rb;
@@ -49,11 +54,13 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
     private bool hasNotifiedFirstHide = false;
 
     private bool isDead = false;
+    private bool isImmune = false;
 
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         col = GetComponent<Collider2D>();
+        playerSprite = GetComponent<SpriteRenderer>();
         rb.bodyType = RigidbodyType2D.Dynamic;
         rb.collisionDetectionMode = CollisionDetectionMode2D.Continuous;
         rb.interpolation = RigidbodyInterpolation2D.Interpolate;
@@ -193,7 +200,7 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
 
     public void StartDeathSequence(string deathType)
     {
-        if (isDead) return;
+        if (isDead || isImmune) return;
         isDead = true;
 
         rb.linearVelocity = Vector2.zero;
@@ -236,6 +243,7 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
         col.enabled = true;
         anim.SetTrigger("Respawn");
         isDead = false;
+        StartCoroutine(ImmunityCoroutine());
     }
 
     IEnumerator HeartbeatEffectCoroutine()
@@ -250,5 +258,39 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
             
             yield return null; 
         }
+    }
+
+    IEnumerator ImmunityCoroutine()
+    {
+        isImmune = true;
+
+        float timer = 0f;
+
+        while (timer < immunityDuration)
+        {
+            timer += Time.deltaTime;
+
+            float alpha = Mathf.PingPong(Time.time * blinkSpeed, 1f);
+            alpha = Mathf.Lerp(0.15f, 0.9f, alpha);
+
+            if (playerSprite != null)
+            {
+                Color c = playerSprite.color;
+                c.a = alpha;
+                playerSprite.color = c;
+            }
+
+            yield return null;
+        }
+
+        // Restore opacity
+        if (playerSprite != null)
+        {
+            Color c = playerSprite.color;
+            c.a = 1f;
+            playerSprite.color = c;
+        }
+
+        isImmune = false;
     }
 }
