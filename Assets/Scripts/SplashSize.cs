@@ -7,9 +7,6 @@ public class SplashSize : MonoBehaviour
     [Tooltip("Seberapa besar keseluruhan scale dikali curve")]
     [SerializeField] private float sizeMultiplier = 1f;
 
-    [Tooltip("Waktu (0–1) kapan splash mencapai ukuran puncak")]
-    [SerializeField] private float peakTime = 0.15f;
-
     [Tooltip("Scale relatif di puncak (1 = sama dengan Start Size)")]
     [SerializeField] private float peakValue = 1.2f;
 
@@ -22,13 +19,12 @@ public class SplashSize : MonoBehaviour
         var sizeOverLifetime = ps.sizeOverLifetime;
         sizeOverLifetime.enabled = true;
 
-        // Buat curve: 0 -> peak -> 0
+        // Buat curve
         AnimationCurve curve = new AnimationCurve();
-        curve.AddKey(peakTime, peakValue); // di sekitar peakTime, membesar
-        curve.AddKey(1f, 0f);              // di akhir hidup, kembali mengecil ke 0
+        curve.AddKey(0f, peakValue); 
+        curve.AddKey(0.5f, 0f);             
 
         // Set curve ke SizeOverLifetime
-        // MinMaxCurve(multiplier, curve) => finalSize = StartSize * multiplier * curveValue
         sizeOverLifetime.size = new ParticleSystem.MinMaxCurve(sizeMultiplier, curve);
     }
 }

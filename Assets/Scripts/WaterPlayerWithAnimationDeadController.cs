@@ -174,7 +174,7 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
         {
             if(isFromAir) {
                 AudioManager.instance.Play(jumpEndSFX, 0.6f);
-                Instantiate(splashParticle, new Vector3(transform.position.x, 3, transform.position.z), other.transform.rotation);
+                StartCoroutine(SpawnSplashAndDestroy(3f)); 
             }
             inWater = true;
             rb.linearDamping = 0.1f;
@@ -312,5 +312,17 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
         }
 
         isImmune = false;
+    }
+
+    IEnumerator SpawnSplashAndDestroy(float lifetime)
+    {
+        GameObject splash = Instantiate(splashParticle, 
+                                        new Vector3(transform.position.x, 3f, transform.position.z), 
+                                        splashParticle.transform.rotation);
+
+        yield return new WaitForSeconds(lifetime);
+
+        if (splash != null)
+            Destroy(splash);
     }
 }

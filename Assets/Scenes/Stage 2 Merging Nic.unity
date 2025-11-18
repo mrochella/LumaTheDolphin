@@ -1115,7 +1115,7 @@ ParticleSystem:
       serializedVersion: 2
       minMaxState: 0
       minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 0.39021894, g: 0.58879644, b: 0.745283, a: 1}
+      maxColor: {r: 0.65281236, g: 0.7621485, b: 0.8490566, a: 1}
       maxGradient:
         serializedVersion: 2
         key0: {r: 1, g: 1, b: 1, a: 1}
@@ -1762,7 +1762,7 @@ ParticleSystem:
     rateOverTime:
       serializedVersion: 2
       minMaxState: 0
-      scalar: 30
+      scalar: 60
       minScalar: 10
       maxCurve:
         serializedVersion: 2
@@ -5677,8 +5677,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SplashSize
   sizeMultiplier: 1
-  peakTime: 0.15
-  peakValue: 1.2
+  peakValue: 1
 --- !u!4 &58721728 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1642989770535901617, guid: 4033f38d89c8c45188aff3e30d091beb, type: 3}
