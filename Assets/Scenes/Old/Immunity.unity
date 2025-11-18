@@ -115239,6 +115239,8 @@ MonoBehaviour:
   heartbeatSpeed: 2.5
   minAlpha: 0.3
   maxAlpha: 1
+  immunityDuration: 3
+  blinkSpeed: 15
   input: {x: 0, y: 0}
   inWater: 0
 --- !u!1 &1172701937
@@ -155121,9 +155123,21 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3155732261769478424, guid: 7eb5f7a9e06994ff790c7e42277e573f, type: 3}
+      propertyPath: m_Color.a
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3155732261769478424, guid: 7eb5f7a9e06994ff790c7e42277e573f, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5274220126220947916, guid: 7eb5f7a9e06994ff790c7e42277e573f, type: 3}
       propertyPath: m_SortingOrder
       value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5923644956207638280, guid: 7eb5f7a9e06994ff790c7e42277e573f, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6442913594913581872, guid: 7eb5f7a9e06994ff790c7e42277e573f, type: 3}
       propertyPath: m_LocalPosition.x

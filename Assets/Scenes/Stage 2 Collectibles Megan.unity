@@ -1082,6 +1082,37 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &71931748
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 71931749}
+  m_Layer: 0
+  m_Name: BirdEndPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &71931749
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 71931748}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 64.8, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 762523654}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &73196888
 GameObject:
   m_ObjectHideFlags: 0
@@ -1172,6 +1203,37 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &76131543
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 76131544}
+  m_Layer: 0
+  m_Name: BirdEndPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &76131544
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 76131543}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 65.22, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1908690839}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &78642368 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2703862785701206742, guid: d0713d94f37524577a1455cbb4a139e5, type: 3}
@@ -1978,6 +2040,33 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &140655786 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 511338175}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &140655787 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 511338175}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &140655788
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 140655786}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1f55592de26847f7ac56b6aecdfd01b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BirdLoopController
+  startPoint: {fileID: 944479943}
+  endPoint: {fileID: 1160606098}
+  speed: 2
+  fadeTime: 1
+  fadeStartDistance: 5
 --- !u!4 &143590915 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 863872820641297594, guid: 4e932551d1fe645918222a8ae5d89eef, type: 3}
@@ -12249,6 +12338,33 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 181746074}
   m_CullTransparentMesh: 1
+--- !u!1 &196504399 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 1526025946}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &196504400 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 1526025946}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &196504401
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 196504399}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1f55592de26847f7ac56b6aecdfd01b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BirdLoopController
+  startPoint: {fileID: 1038318563}
+  endPoint: {fileID: 1827489590}
+  speed: 2
+  fadeTime: 1
+  fadeStartDistance: 5
 --- !u!1 &199706353
 GameObject:
   m_ObjectHideFlags: 0
@@ -12969,6 +13085,66 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1001 &242528041
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1758307180}
+    m_Modifications:
+    - target: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_Name
+      value: Bird
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.600002
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.019999
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1323432297}
+  m_SourcePrefab: {fileID: 100100000, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
 --- !u!1 &242578330 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2703862785701206742, guid: d0713d94f37524577a1455cbb4a139e5, type: 3}
@@ -13774,6 +13950,37 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9e939d6cf30fe4e89b87a8a66d6883e5, type: 3}
+--- !u!1 &277099589
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 277099590}
+  m_Layer: 0
+  m_Name: BirdStartPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &277099590
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 277099589}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 20.500004, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1533379961}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &277122316 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3944321498195937006, guid: 024480dec1c2b405d8afc9a0a6efc581, type: 3}
@@ -13783,6 +13990,11 @@ GameObject:
 Transform:
   m_CorrespondingSourceObject: {fileID: 7074713819263509744, guid: f1eb2a83da076470db35c5eb06e4dfe9, type: 3}
   m_PrefabInstance: {fileID: 1587733651}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &287757405 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 1885234937}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &288887554 stripped
 GameObject:
@@ -14478,6 +14690,7 @@ MonoBehaviour:
   glowEffect: {fileID: 890329324}
   glowDuration: 0.5
   cardPrefab: {fileID: 1924666504}
+  cardBackSprite: {fileID: 0}
   targetCanvas: {fileID: 1447450854}
   cardPopDuration: 0.5
   cardStartScale: 0.1
@@ -14518,6 +14731,7 @@ MonoBehaviour:
   openParticles: {fileID: 0}
   boxIndex: 1
   coinsRequiredToOpen: 10
+  audioOnClose: {fileID: 0}
 --- !u!4 &318493209
 Transform:
   m_ObjectHideFlags: 0
@@ -14922,6 +15136,37 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 218617301}
   m_SourcePrefab: {fileID: 100100000, guid: d0713d94f37524577a1455cbb4a139e5, type: 3}
+--- !u!1 &366803448
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 366803449}
+  m_Layer: 0
+  m_Name: BirdEndPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &366803449
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 366803448}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 45.03001, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1749717096}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &367416688
 GameObject:
   m_ObjectHideFlags: 0
@@ -20284,6 +20529,37 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     vectorLabel1_3: W
+--- !u!1 &411970723
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 411970724}
+  m_Layer: 0
+  m_Name: BirdStartPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &411970724
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 411970723}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 20.500004, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1908690839}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &417935580
 GameObject:
   m_ObjectHideFlags: 0
@@ -30765,6 +31041,93 @@ MonoBehaviour:
   jumpVisual: {fileID: 1694153469}
   normalColor: {r: 1, g: 1, b: 1, a: 1}
   pressedColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+--- !u!1 &462448672 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 1075124624}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &462448673 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 1075124624}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &462448674
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 462448672}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1f55592de26847f7ac56b6aecdfd01b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BirdLoopController
+  startPoint: {fileID: 1575247740}
+  endPoint: {fileID: 783305449}
+  speed: 2
+  fadeTime: 1
+  fadeStartDistance: 5
+--- !u!1001 &465632110
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1533379961}
+    m_Modifications:
+    - target: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_Name
+      value: Bird
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.600002
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.019999
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1781514629}
+  m_SourcePrefab: {fileID: 100100000, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
 --- !u!1 &468296375
 GameObject:
   m_ObjectHideFlags: 0
@@ -40774,6 +41137,66 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     vectorLabel1_3: W
+--- !u!1001 &511338175
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 560742826}
+    m_Modifications:
+    - target: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_Name
+      value: Bird
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.600002
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.019999
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 140655788}
+  m_SourcePrefab: {fileID: 100100000, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
 --- !u!1 &519167389
 GameObject:
   m_ObjectHideFlags: 0
@@ -51304,6 +51727,40 @@ Transform:
   - {fileID: 1500304909}
   m_Father: {fileID: 1285284503}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &549937226
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 549937227}
+  m_Layer: 0
+  m_Name: BirdSpot (9)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &549937227
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 549937226}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 583.3, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1290199569}
+  - {fileID: 1181594491}
+  - {fileID: 1210412844}
+  m_Father: {fileID: 2027490398}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &553188080
 GameObject:
   m_ObjectHideFlags: 0
@@ -51489,6 +51946,40 @@ Transform:
   - {fileID: 317780153}
   - {fileID: 73196889}
   m_Father: {fileID: 1285284503}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &560742825
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 560742826}
+  m_Layer: 0
+  m_Name: BirdSpot (5)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &560742826
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 560742825}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 236.56, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 140655787}
+  - {fileID: 944479943}
+  - {fileID: 1160606098}
+  m_Father: {fileID: 2027490398}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &563239017
 GameObject:
@@ -66906,6 +67397,7 @@ MonoBehaviour:
   glowEffect: {fileID: 367416688}
   glowDuration: 0.5
   cardPrefab: {fileID: 1924666504}
+  cardBackSprite: {fileID: 5389948007866672867, guid: 9f53b518e9934422b93780c683b26627, type: 3}
   targetCanvas: {fileID: 1447450854}
   cardPopDuration: 0.5
   cardStartScale: 0.1
@@ -66946,6 +67438,7 @@ MonoBehaviour:
   openParticles: {fileID: 0}
   boxIndex: 2
   coinsRequiredToOpen: 10
+  audioOnClose: {fileID: 0}
 --- !u!4 &700266130
 Transform:
   m_ObjectHideFlags: 0
@@ -72439,6 +72932,40 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ParallaxLayer
   cam: {fileID: 0}
   parallaxStrength: 0.6
+--- !u!1 &762523653
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 762523654}
+  m_Layer: 0
+  m_Name: BirdSpot (10)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &762523654
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 762523653}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 647.6, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1257332099}
+  - {fileID: 1423535126}
+  - {fileID: 71931749}
+  m_Father: {fileID: 2027490398}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &773201074
 GameObject:
   m_ObjectHideFlags: 0
@@ -77500,6 +78027,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7074713819263509744, guid: f1eb2a83da076470db35c5eb06e4dfe9, type: 3}
   m_PrefabInstance: {fileID: 780346827}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &783305448
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 783305449}
+  m_Layer: 0
+  m_Name: BirdEndPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &783305449
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 783305448}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 45.03001, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1230776434}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &788457046
 GameObject:
   m_ObjectHideFlags: 0
@@ -77695,6 +78253,97 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3944321498195937006, guid: 024480dec1c2b405d8afc9a0a6efc581, type: 3}
   m_PrefabInstance: {fileID: 1916316338}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &806141835
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 806141836}
+  m_Layer: 0
+  m_Name: BirdStartPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &806141836
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 806141835}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 20.500004, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1349547258}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &811995864
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1749717096}
+    m_Modifications:
+    - target: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_Name
+      value: Bird
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.600002
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.019999
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1514060486}
+  m_SourcePrefab: {fileID: 100100000, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
 --- !u!1 &814966871
 GameObject:
   m_ObjectHideFlags: 0
@@ -78845,6 +79494,37 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1431508021}
   m_SourcePrefab: {fileID: 100100000, guid: d0713d94f37524577a1455cbb4a139e5, type: 3}
+--- !u!1 &944479942
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 944479943}
+  m_Layer: 0
+  m_Name: BirdStartPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &944479943
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 944479942}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 20.500004, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 560742826}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &947098115
 GameObject:
   m_ObjectHideFlags: 0
@@ -79150,6 +79830,68 @@ Transform:
   m_Children: []
   m_Father: {fileID: 318493209}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &975109154
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 975109155}
+  m_Layer: 0
+  m_Name: BirdEndPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &975109155
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 975109154}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 50, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1349547258}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &992446362
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 992446363}
+  m_Layer: 0
+  m_Name: BirdEndPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &992446363
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 992446362}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 59.72, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1758307180}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &993109286
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -79368,6 +80110,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7074713819263509744, guid: f1eb2a83da076470db35c5eb06e4dfe9, type: 3}
   m_PrefabInstance: {fileID: 1850339414}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1038318562
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1038318563}
+  m_Layer: 0
+  m_Name: BirdStartPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1038318563
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1038318562}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 20.500004, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1447570323}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1046773543 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 158311851454052374, guid: 43aed251ed4f94cea9645e5009c3ea70, type: 3}
@@ -79588,6 +80361,66 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NetAnimationTiming
   animationSpeed: 1
   animationOffset: 0.8
+--- !u!1001 &1065186568
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1630117762}
+    m_Modifications:
+    - target: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_Name
+      value: Bird
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.600002
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.019999
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1146618958}
+  m_SourcePrefab: {fileID: 100100000, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
 --- !u!1 &1068869730
 GameObject:
   m_ObjectHideFlags: 0
@@ -89467,6 +90300,66 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 99a6ae38e96174adaa8584e121ea63bd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckPoint
+--- !u!1001 &1075124624
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1230776434}
+    m_Modifications:
+    - target: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_Name
+      value: Bird
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.600002
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.019999
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 462448674}
+  m_SourcePrefab: {fileID: 100100000, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
 --- !u!4 &1083057718 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7074713819263509744, guid: f1eb2a83da076470db35c5eb06e4dfe9, type: 3}
@@ -104884,6 +105777,37 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f1eb2a83da076470db35c5eb06e4dfe9, type: 3}
+--- !u!1 &1121909282
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1121909283}
+  m_Layer: 0
+  m_Name: BirdStartPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1121909283
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1121909282}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 20.500004, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1749717096}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1123036942
 GameObject:
   m_ObjectHideFlags: 0
@@ -105245,6 +106169,66 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 79986918}
   m_SourcePrefab: {fileID: 100100000, guid: d0713d94f37524577a1455cbb4a139e5, type: 3}
+--- !u!1001 &1140221558
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 549937227}
+    m_Modifications:
+    - target: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_Name
+      value: Bird
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.600002
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.019999
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1290199570}
+  m_SourcePrefab: {fileID: 100100000, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
 --- !u!1 &1144303736
 GameObject:
   m_ObjectHideFlags: 0
@@ -105425,6 +106409,33 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &1146618956 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 1065186568}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1146618957 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 1065186568}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1146618958
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1146618956}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1f55592de26847f7ac56b6aecdfd01b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BirdLoopController
+  startPoint: {fileID: 2024627160}
+  endPoint: {fileID: 1386078756}
+  speed: 2
+  fadeTime: 1
+  fadeStartDistance: 5
 --- !u!1 &1147667900
 GameObject:
   m_ObjectHideFlags: 0
@@ -105585,6 +106596,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3265888840671579110, guid: 885bb31ce86f140e3a6dac7c8a0c9c24, type: 3}
   m_PrefabInstance: {fileID: 1551542919}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1160606097
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1160606098}
+  m_Layer: 0
+  m_Name: BirdEndPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1160606098
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1160606097}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 66.39, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 560742826}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1163669351 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7074713819263509744, guid: f1eb2a83da076470db35c5eb06e4dfe9, type: 3}
@@ -105887,6 +106929,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 158311851454052374, guid: 43aed251ed4f94cea9645e5009c3ea70, type: 3}
   m_PrefabInstance: {fileID: 7165925597338561935}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1181594490
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1181594491}
+  m_Layer: 0
+  m_Name: BirdStartPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1181594491
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1181594490}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 20.500004, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 549937227}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1182041937
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -106065,11 +107138,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2725090717205376968, guid: 825895b0333c443c2ba4354aa27704f3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 56
+      value: -3.3
       objectReference: {fileID: 0}
     - target: {fileID: 2725090717205376968, guid: 825895b0333c443c2ba4354aa27704f3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.2
+      value: -1.7
       objectReference: {fileID: 0}
     - target: {fileID: 2725090717205376968, guid: 825895b0333c443c2ba4354aa27704f3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -111184,6 +112257,37 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     vectorLabel1_3: W
+--- !u!1 &1210412843
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1210412844}
+  m_Layer: 0
+  m_Name: BirdEndPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1210412844
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1210412843}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 59.72, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 549937227}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1214690361
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -111504,6 +112608,40 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NetAnimationTiming
   animationSpeed: 1
   animationOffset: 0.51
+--- !u!1 &1230776433
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1230776434}
+  m_Layer: 0
+  m_Name: BirdSpot (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1230776434
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1230776433}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -123.5, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 462448673}
+  - {fileID: 1575247740}
+  - {fileID: 783305449}
+  m_Father: {fileID: 2027490398}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1242962708
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -111895,6 +113033,33 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &1257332098 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 1954068789}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1257332099 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 1954068789}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1257332100
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1257332098}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1f55592de26847f7ac56b6aecdfd01b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BirdLoopController
+  startPoint: {fileID: 1423535126}
+  endPoint: {fileID: 71931749}
+  speed: 2
+  fadeTime: 1
+  fadeStartDistance: 5
 --- !u!1001 &1269241959
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -117302,6 +118467,33 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &1290199568 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 1140221558}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1290199569 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 1140221558}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1290199570
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1290199568}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1f55592de26847f7ac56b6aecdfd01b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BirdLoopController
+  startPoint: {fileID: 1181594491}
+  endPoint: {fileID: 1210412844}
+  speed: 2
+  fadeTime: 1
+  fadeStartDistance: 5
 --- !u!4 &1297278063 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6062859752811996839, guid: 9e939d6cf30fe4e89b87a8a66d6883e5, type: 3}
@@ -122721,6 +123913,33 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 723634214362624005, guid: c6496fda88231407ea32b530af6f1330, type: 3}
   m_PrefabInstance: {fileID: 2013674260}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1323432295 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 242528041}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1323432296 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 242528041}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1323432297
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1323432295}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1f55592de26847f7ac56b6aecdfd01b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BirdLoopController
+  startPoint: {fileID: 1892209611}
+  endPoint: {fileID: 992446363}
+  speed: 2
+  fadeTime: 1
+  fadeStartDistance: 5
 --- !u!1 &1325680683
 GameObject:
   m_ObjectHideFlags: 0
@@ -123233,6 +124452,40 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &1349547257
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1349547258}
+  m_Layer: 0
+  m_Name: BirdSpot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1349547258
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1349547257}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 287757405}
+  - {fileID: 806141836}
+  - {fileID: 975109155}
+  m_Father: {fileID: 2027490398}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1351760240 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7825794203756164932, guid: 024480dec1c2b405d8afc9a0a6efc581, type: 3}
@@ -123571,6 +124824,66 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NetAnimationTiming
   animationSpeed: 1
   animationOffset: 0.3
+--- !u!1001 &1367136436
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1908690839}
+    m_Modifications:
+    - target: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_Name
+      value: Bird
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.600002
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.019999
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1410877586}
+  m_SourcePrefab: {fileID: 100100000, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
 --- !u!1 &1374410995 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2703862785701206742, guid: d0713d94f37524577a1455cbb4a139e5, type: 3}
@@ -123603,6 +124916,37 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &1378415936
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1378415937}
+  m_Layer: 0
+  m_Name: BirdEndPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1378415937
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1378415936}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 59.72, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1497193110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1382826473
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -123738,6 +125082,37 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 78642370}
   m_SourcePrefab: {fileID: 100100000, guid: d0713d94f37524577a1455cbb4a139e5, type: 3}
+--- !u!1 &1386078755
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1386078756}
+  m_Layer: 0
+  m_Name: BirdEndPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1386078756
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1386078755}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 64.8, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1630117762}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1387433857
 GameObject:
   m_ObjectHideFlags: 0
@@ -124954,6 +126329,33 @@ Transform:
   - {fileID: 1840236925}
   m_Father: {fileID: 1650531585}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1410877584 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 1367136436}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1410877585 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 1367136436}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1410877586
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1410877584}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1f55592de26847f7ac56b6aecdfd01b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BirdLoopController
+  startPoint: {fileID: 411970724}
+  endPoint: {fileID: 76131544}
+  speed: 2
+  fadeTime: 1
+  fadeStartDistance: 5
 --- !u!1 &1413123707
 GameObject:
   m_ObjectHideFlags: 0
@@ -129928,6 +131330,37 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     vectorLabel1_3: W
+--- !u!1 &1423535125
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1423535126}
+  m_Layer: 0
+  m_Name: BirdStartPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1423535126
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1423535125}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 20.500004, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 762523654}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1425260235
 GameObject:
   m_ObjectHideFlags: 0
@@ -130082,6 +131515,40 @@ Canvas:
   m_CorrespondingSourceObject: {fileID: 764317298300580212, guid: 360fdbd10f3df4329b0785e22ebef40f, type: 3}
   m_PrefabInstance: {fileID: 4936248324837340709}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1447570322
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1447570323}
+  m_Layer: 0
+  m_Name: BirdSpot (7)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1447570323
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1447570322}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 421.6, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 196504400}
+  - {fileID: 1038318563}
+  - {fileID: 1827489590}
+  m_Father: {fileID: 2027490398}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1453082395
 GameObject:
   m_ObjectHideFlags: 0
@@ -130804,6 +132271,40 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9e939d6cf30fe4e89b87a8a66d6883e5, type: 3}
+--- !u!1 &1497193109
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1497193110}
+  m_Layer: 0
+  m_Name: BirdSpot (6)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1497193110
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1497193109}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 320.8, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1877305714}
+  - {fileID: 1796905652}
+  - {fileID: 1378415937}
+  m_Father: {fileID: 2027490398}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1497374129
 GameObject:
   m_ObjectHideFlags: 0
@@ -130838,6 +132339,7 @@ Transform:
   - {fileID: 876160318}
   - {fileID: 244515076}
   - {fileID: 70108225}
+  - {fileID: 2027490398}
   m_Father: {fileID: 1285284503}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1497500504
@@ -131468,6 +132970,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 99a6ae38e96174adaa8584e121ea63bd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckPoint
+--- !u!1 &1514060484 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 811995864}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1514060485 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 811995864}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1514060486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1514060484}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1f55592de26847f7ac56b6aecdfd01b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BirdLoopController
+  startPoint: {fileID: 1121909283}
+  endPoint: {fileID: 366803449}
+  speed: 2
+  fadeTime: 1
+  fadeStartDistance: 5
 --- !u!1 &1523289900
 GameObject:
   m_ObjectHideFlags: 0
@@ -131558,6 +133087,100 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1001 &1526025946
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1447570323}
+    m_Modifications:
+    - target: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_Name
+      value: Bird
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.600002
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.019999
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 196504401}
+  m_SourcePrefab: {fileID: 100100000, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+--- !u!1 &1533379960
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1533379961}
+  m_Layer: 0
+  m_Name: BirdSpot (4)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1533379961
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1533379960}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 188.5, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1781514628}
+  - {fileID: 277099590}
+  - {fileID: 1756724056}
+  m_Father: {fileID: 2027490398}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1536396086 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6062859752811996839, guid: 9e939d6cf30fe4e89b87a8a66d6883e5, type: 3}
@@ -132039,6 +133662,37 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1572547454}
   m_CullTransparentMesh: 1
+--- !u!1 &1575247739
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1575247740}
+  m_Layer: 0
+  m_Name: BirdStartPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1575247740
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1575247739}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 20.500004, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1230776434}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1587733651
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -137339,6 +138993,40 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NetAnimationTiming
   animationSpeed: 1
   animationOffset: 0.5
+--- !u!1 &1630117761
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1630117762}
+  m_Layer: 0
+  m_Name: BirdSpot (11)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1630117762
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1630117761}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 716.4, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1146618957}
+  - {fileID: 2024627160}
+  - {fileID: 1386078756}
+  m_Father: {fileID: 2027490398}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1638093075
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -138621,11 +140309,76 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &1749717095
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1749717096}
+  m_Layer: 0
+  m_Name: BirdSpot (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1749717096
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1749717095}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 70.7, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1514060485}
+  - {fileID: 1121909283}
+  - {fileID: 366803449}
+  m_Father: {fileID: 2027490398}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1750662888 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7074713819263509744, guid: f1eb2a83da076470db35c5eb06e4dfe9, type: 3}
   m_PrefabInstance: {fileID: 122528360}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1756724055
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1756724056}
+  m_Layer: 0
+  m_Name: BirdEndPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1756724056
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1756724055}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 45.03001, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1533379961}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1758024988 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2703862785701206742, guid: d0713d94f37524577a1455cbb4a139e5, type: 3}
@@ -138658,6 +140411,40 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &1758307179
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1758307180}
+  m_Layer: 0
+  m_Name: BirdSpot (8)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1758307180
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1758307179}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 498.5, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1323432296}
+  - {fileID: 1892209611}
+  - {fileID: 992446363}
+  m_Father: {fileID: 2027490398}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1762750766
 GameObject:
   m_ObjectHideFlags: 0
@@ -138810,6 +140597,64 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 024480dec1c2b405d8afc9a0a6efc581, type: 3}
+--- !u!1 &1781514627 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 465632110}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1781514628 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 465632110}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1781514629
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1781514627}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1f55592de26847f7ac56b6aecdfd01b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BirdLoopController
+  startPoint: {fileID: 277099590}
+  endPoint: {fileID: 1756724056}
+  speed: 2
+  fadeTime: 1
+  fadeStartDistance: 5
+--- !u!1 &1796905651
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1796905652}
+  m_Layer: 0
+  m_Name: BirdStartPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1796905652
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1796905651}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 20.500004, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1497193110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1798428455
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -138945,6 +140790,66 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1988896870}
   m_SourcePrefab: {fileID: 100100000, guid: d0713d94f37524577a1455cbb4a139e5, type: 3}
+--- !u!1001 &1802888608
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1497193110}
+    m_Modifications:
+    - target: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_Name
+      value: Bird
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.600002
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.019999
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1877305715}
+  m_SourcePrefab: {fileID: 100100000, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
 --- !u!1 &1805942956
 GameObject:
   m_ObjectHideFlags: 0
@@ -139110,6 +141015,37 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1826578841}
   m_CullTransparentMesh: 1
+--- !u!1 &1827489589
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1827489590}
+  m_Layer: 0
+  m_Name: BirdEndPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1827489590
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1827489589}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 59.72, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1447570323}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1836904487
 GameObject:
   m_ObjectHideFlags: 0
@@ -149340,11 +151276,98 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &1877305713 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 1802888608}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1877305714 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 1802888608}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1877305715
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1877305713}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1f55592de26847f7ac56b6aecdfd01b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BirdLoopController
+  startPoint: {fileID: 1796905652}
+  endPoint: {fileID: 1378415937}
+  speed: 2
+  fadeTime: 1
+  fadeStartDistance: 5
 --- !u!4 &1883909658 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 863872820641297594, guid: 4e932551d1fe645918222a8ae5d89eef, type: 3}
   m_PrefabInstance: {fileID: 1329843000}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1885234937
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1349547258}
+    m_Modifications:
+    - target: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_Name
+      value: Bird
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.600002
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.019999
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1918977191}
+  m_SourcePrefab: {fileID: 100100000, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
 --- !u!1 &1891959039
 GameObject:
   m_ObjectHideFlags: 0
@@ -154239,6 +156262,37 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     vectorLabel1_3: W
+--- !u!1 &1892209610
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1892209611}
+  m_Layer: 0
+  m_Name: BirdStartPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1892209611
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1892209610}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 20.500004, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1758307180}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1894393397
 GameObject:
   m_ObjectHideFlags: 0
@@ -154555,6 +156609,40 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &1908690838
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1908690839}
+  m_Layer: 0
+  m_Name: BirdSpot (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1908690839
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1908690838}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 126.1, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1410877585}
+  - {fileID: 411970724}
+  - {fileID: 76131544}
+  m_Father: {fileID: 2027490398}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1916316338
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -154635,6 +156723,28 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NetAnimationTiming
   animationSpeed: 1
   animationOffset: 0
+--- !u!1 &1918977187 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+  m_PrefabInstance: {fileID: 1885234937}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1918977191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1918977187}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1f55592de26847f7ac56b6aecdfd01b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BirdLoopController
+  startPoint: {fileID: 806141836}
+  endPoint: {fileID: 975109155}
+  speed: 2
+  fadeTime: 1
+  fadeStartDistance: 5
 --- !u!1 &1920009707
 GameObject:
   m_ObjectHideFlags: 0
@@ -155248,6 +157358,66 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b3436658c36b34cefb5c540b861249a1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ParticleKill
+--- !u!1001 &1954068789
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 762523654}
+    m_Modifications:
+    - target: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_Name
+      value: Bird
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 21.600002
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 15.019999
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7973524482531321526, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1837358795920254147, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1257332100}
+  m_SourcePrefab: {fileID: 100100000, guid: e197a245e54e14ddf8e43fccf5865825, type: 3}
 --- !u!1001 &1969074316
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -155781,6 +157951,80 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1767320910}
   m_SourcePrefab: {fileID: 100100000, guid: c6496fda88231407ea32b530af6f1330, type: 3}
+--- !u!1 &2024627159
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2024627160}
+  m_Layer: 0
+  m_Name: BirdStartPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2024627160
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2024627159}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 20.500004, y: 15.089998, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1630117762}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2027490397
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2027490398}
+  m_Layer: 0
+  m_Name: Bird NPC
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2027490398
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2027490397}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1349547258}
+  - {fileID: 1230776434}
+  - {fileID: 1749717096}
+  - {fileID: 1533379961}
+  - {fileID: 1497193110}
+  - {fileID: 1447570323}
+  - {fileID: 1758307180}
+  - {fileID: 549937227}
+  - {fileID: 762523654}
+  - {fileID: 1630117762}
+  - {fileID: 560742826}
+  - {fileID: 1908690839}
+  m_Father: {fileID: 1497374130}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2032981499
 GameObject:
   m_ObjectHideFlags: 0
