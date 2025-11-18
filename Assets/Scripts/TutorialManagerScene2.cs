@@ -15,7 +15,7 @@ public class TutorialManagerScene2 : MonoBehaviour
     [Header("Tapping Animation")]
     public float tapMoveDistance = 30f;
     public float tapAnimationSpeed = 5f; 
-        public float maxScale = 1.3f;
+    public float maxScale = 1.3f;
     public float scaleAnimationSpeed = 4f;
 
     [Header("Tutorial Messages")]

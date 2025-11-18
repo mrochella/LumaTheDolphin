@@ -201,6 +201,10 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
     public void StartDeathSequence(string deathType)
     {
         if (isDead || isImmune) return;
+
+        // HapticManager.HeavyImpact(); 
+        HapticManager.Error();
+
         isDead = true;
 
         rb.linearVelocity = Vector2.zero;
@@ -232,13 +236,18 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
         if (damageOverlayImage != null)
         {
             StopCoroutine(HeartbeatEffectCoroutine());
-            
             damageOverlayImage.color = originalOverlayColor; 
-            
             damageOverlayImage.gameObject.SetActive(false);
         }
 
         RespawnNewManager.Instance.RespawnPlayer(transform);
+
+        // --- HAPTIC FEEDBACK (RESPAWN) ---
+        // A "Success" haptic is a quick double-tap. 
+        // It subconsciously tells the player "System Ready / You are back".
+        HapticManager.Success();
+        // --------------------------------------
+
         rb.isKinematic = false;
         col.enabled = true;
         anim.SetTrigger("Respawn");
