@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using System.Collections;
+using System;
 
 public class BoxController : MonoBehaviour
 {
@@ -59,6 +60,10 @@ public class BoxController : MonoBehaviour
     [Header("UI Feedback")]
     [SerializeField] private Image damageOverlayImage;
     [SerializeField] private TextMeshProUGUI textMeshProUGUI;
+
+    [Header("Disabled Input System (on Card Open)")]
+    [SerializeField] private GameObject joystickBackground;
+    [SerializeField] private GameObject joystickHandle;    
 
     void Awake()
     {
@@ -155,6 +160,9 @@ public class BoxController : MonoBehaviour
         isOpened = true;
         boxCollider.enabled = false;
 
+        joystickBackground.SetActive(false);
+        joystickHandle.SetActive(false);
+
         // Notify TutorialManager that box is opened
         TutorialManager tutorialManager = FindObjectOfType<TutorialManager>();
         if (tutorialManager != null)
@@ -204,7 +212,7 @@ public class BoxController : MonoBehaviour
             openParticles.Play();
 
         // Disable player controller and UI
-        WaterPlayerController player = FindObjectOfType<WaterPlayerController>();
+        WaterPlayerWithAnimationDeadController player = FindObjectOfType<WaterPlayerWithAnimationDeadController>();
         if (player != null)
         {
             player.enabled = false;
@@ -217,6 +225,7 @@ public class BoxController : MonoBehaviour
             if (player.joystick != null)
             {
                 player.joystick.gameObject.SetActive(false);
+                player.joystick.GetComponent<VirtualJoystick>().ResetInputDirection();
             }
 
             if (player.jumpButton != null)
@@ -533,7 +542,7 @@ public class BoxController : MonoBehaviour
         if (overlayObject != null) Destroy(overlayObject);
         if (tapTextObject != null) Destroy(tapTextObject);
 
-        WaterPlayerController player = FindObjectOfType<WaterPlayerController>();
+        WaterPlayerWithAnimationDeadController player = FindObjectOfType<WaterPlayerWithAnimationDeadController>();
 
         if (player != null)
         {

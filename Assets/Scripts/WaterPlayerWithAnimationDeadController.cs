@@ -8,8 +8,8 @@ using UnityEngine.UI;
 public class WaterPlayerWithAnimationDeadController : MonoBehaviour
 {
     [Header("Virtual Controls")]
-    [SerializeField] VirtualJoystick joystick;
-    [SerializeField] JumpArea jumpButton;
+    [SerializeField] public VirtualJoystick joystick;
+    [SerializeField] public JumpArea jumpButton;
 
     [Header("Layers")]
     [SerializeField] LayerMask waterMask;
