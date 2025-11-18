@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using UnityEngine;
+using UnityEngine.AI;
 using UnityEngine.UI; 
 
 [RequireComponent(typeof(Rigidbody2D), typeof(Collider2D))]
@@ -40,6 +41,15 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
     [SerializeField] private float immunityDuration = 3f;
     [SerializeField] private float blinkSpeed = 5f;
 
+    [Header("SFX")]
+    [SerializeField] private AudioClip collisionSFX;
+    [SerializeField] private AudioClip heartCollisionSFX;
+    [SerializeField] private AudioClip respawnSFX;
+    [SerializeField] private AudioClip jumpStartSFX;
+    [SerializeField] private AudioClip jumpEndSFX;
+
+    public GameObject splashParticle;
+
     private SpriteRenderer playerSprite;
     private Color originalOverlayColor;
 
@@ -55,6 +65,7 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
 
     private bool isDead = false;
     private bool isImmune = false;
+    private bool isFromAir = false;
 
     void Awake()
     {
@@ -161,6 +172,10 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
         if (isDead) return;
         if (((1 << other.gameObject.layer) & waterMask) != 0)
         {
+            if(isFromAir) {
+                AudioManager.instance.Play(jumpEndSFX, 0.6f);
+                StartCoroutine(SpawnSplashAndDestroy(3f)); 
+            }
             inWater = true;
             rb.linearDamping = 0.1f;
             nextJumpTime -= jumpCoolDown;
@@ -195,6 +210,8 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
         if (((1 << other.gameObject.layer) & waterMask) != 0)
         {
             inWater = false;
+            AudioManager.instance.Play(jumpStartSFX, 0.6f);
+            isFromAir = true;
         }
     }
 
@@ -206,6 +223,8 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
         HapticManager.Error();
 
         isDead = true;
+        AudioManager.instance.Play(collisionSFX, 0.9f);
+        // AudioManager.instance.Play(heartCollisionSFX, 3f);
 
         rb.linearVelocity = Vector2.zero;
         rb.isKinematic = true;
@@ -232,6 +251,7 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
     {
         yield return null;
         yield return new WaitForSeconds(2f); 
+        AudioManager.instance.Play(respawnSFX, 0.4f);
 
         if (damageOverlayImage != null)
         {
@@ -301,5 +321,17 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
         }
 
         isImmune = false;
+    }
+
+    IEnumerator SpawnSplashAndDestroy(float lifetime)
+    {
+        GameObject splash = Instantiate(splashParticle, 
+                                        new Vector3(transform.position.x, 3f, transform.position.z), 
+                                        splashParticle.transform.rotation);
+
+        yield return new WaitForSeconds(lifetime);
+
+        if (splash != null)
+            Destroy(splash);
     }
 }
