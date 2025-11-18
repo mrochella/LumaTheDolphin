@@ -67,6 +67,7 @@ public class VirtualJoystick : MonoBehaviour, IDragHandler, IPointerUpHandler, I
         // 2. Hide the joystick elements
         joystickBackground.gameObject.SetActive(false);
         joystickHandle.gameObject.SetActive(false);
+        joystickHandle.rectTransform.anchoredPosition = Vector3.zero;
     }
 
     /// <summary>
@@ -76,6 +77,11 @@ public class VirtualJoystick : MonoBehaviour, IDragHandler, IPointerUpHandler, I
     public Vector2 GetInputDirection()
     {
         return inputDirection;
+    }
+
+    public void ResetInputDirection()
+    {
+        inputDirection = Vector2.zero;
     }
 }
 
