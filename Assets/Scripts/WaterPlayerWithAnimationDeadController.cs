@@ -104,6 +104,8 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
             jumpPressed = jumpPressed || jumpButton.GetJumpPressed();
         if (jumpPressed && Time.time >= nextJumpTime)
         {
+            HapticManager.LightImpact();
+
             anim.SetTrigger("isJumping");
 
             rb.linearVelocity += (Vector2)transform.right * jumpForwardBoost;
@@ -166,20 +168,28 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
         
         transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, rotationSpeed * Time.fixedDeltaTime);
     }
-    
     void OnTriggerEnter2D(Collider2D other)
     {
         if (isDead) return;
+        
+        // 1. Check if we hit the water layer
         if (((1 << other.gameObject.layer) & waterMask) != 0)
         {
             if(isFromAir) {
+                HapticManager.MediumImpact(); 
+
                 AudioManager.instance.Play(jumpEndSFX, 0.6f);
                 StartCoroutine(SpawnSplashAndDestroy(3f)); 
+                
+                isFromAir = false; 
             }
+
             inWater = true;
             rb.linearDamping = 0.1f;
             nextJumpTime -= jumpCoolDown;
         }
+
+        // 2. Check for Tutorials
         if (other.CompareTag("HidingSpot"))
         {
             if (!hasNotifiedFirstHide)
@@ -192,6 +202,8 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
                 }
             }
         }
+
+        // 3. Check for Death
         if (other.CompareTag("Net"))
         {
             StartDeathSequence("Net");
@@ -262,11 +274,7 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
 
         RespawnNewManager.Instance.RespawnPlayer(transform);
 
-        // --- HAPTIC FEEDBACK (RESPAWN) ---
-        // A "Success" haptic is a quick double-tap. 
-        // It subconsciously tells the player "System Ready / You are back".
         HapticManager.Success();
-        // --------------------------------------
 
         rb.isKinematic = false;
         col.enabled = true;
@@ -326,8 +334,8 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
     IEnumerator SpawnSplashAndDestroy(float lifetime)
     {
         GameObject splash = Instantiate(splashParticle, 
-                                        new Vector3(transform.position.x, 3f, transform.position.z), 
-                                        splashParticle.transform.rotation);
+        new Vector3(transform.position.x, 3f, transform.position.z), 
+        splashParticle.transform.rotation);
 
         yield return new WaitForSeconds(lifetime);
 
