@@ -204781,7 +204781,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneTransition
   transitionAnim: {fileID: 927530422}
-  sceneName: Stage 2 Merging Nic
+  sceneName: Scene 1 End
   box1: {fileID: 1731694031}
   box2: {fileID: 624023718}
 --- !u!4 &1953231095
