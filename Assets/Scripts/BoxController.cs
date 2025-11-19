@@ -39,7 +39,7 @@ public class BoxController : MonoBehaviour
     [Header("Settings")]
     public ParticleSystem openParticles;
     private bool isInteractable = false;
-    private bool isOpened = false;
+    public bool isOpened = false;
     private Collider2D boxCollider;
     private GameObject spawnedCard;
     private GameObject overlayObject;
@@ -100,6 +100,7 @@ public class BoxController : MonoBehaviour
             {
                 damageOverlayImage.gameObject.SetActive(true);
                 StartCoroutine(HeartbeatEffectCoroutine());
+                HapticManager.Error();
             }
             if (textMeshProUGUI != null)
             {

@@ -12,7 +12,7 @@ public class AudioManager : MonoBehaviour
 
     private void Awake()
     {
-        if (instance == null) { instance = this; DontDestroyOnLoad(gameObject); }
+        if (instance == null) { instance = this; }
         else { Destroy(gameObject); }
         PlayBGM(defaultBGM);
     }
