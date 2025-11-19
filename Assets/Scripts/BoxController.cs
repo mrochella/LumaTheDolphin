@@ -100,6 +100,7 @@ public class BoxController : MonoBehaviour
             {
                 damageOverlayImage.gameObject.SetActive(true);
                 StartCoroutine(HeartbeatEffectCoroutine());
+                HapticManager.Error();
             }
             if (textMeshProUGUI != null)
             {
