@@ -5,32 +5,44 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/Menu/MenuTest.unity
     guid: db099ad4fcac345a3aa0bb6227f9db72
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/Old/Stage 1 Sound.unity
     guid: 3499117bbee3d4b1c80a956df3315b75
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/Old/Stage 1 Sound Nessa.unity
     guid: 94d918e0413b14529b384bc7acda97fc
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/Old/Stage 2 Collectibles Megan.unity
     guid: d1639ac9d62db4a26a3cdbffb5a99fbb
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/Menu/LoadingScreen.unity
     guid: 3f7c2bcd8d29d44048ed126769d67907
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/Stage 1 Merging Nic.unity
     guid: 060c4d5a99c764fd8832df053e21ad56
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/Stage 2 Merging Nic.unity
     guid: 255a7c2554fdb416292604d84652160f
   - enabled: 0
     path: Assets/Scenes/Stage 2 Merging Nic 1.unity
     guid: 01637c225e8df492cb243d39d4ae772a
   - enabled: 1
-    path: Assets/Scenes/Stage 1 Merging Nic 1.unity
-    guid: 91b87ad4a10754968bb514ff6531db65
+    path: Assets/Scenes/Video/Try Cut Scene.unity
+    guid: 958410740679a44f38f29c92ba7f9c44
+  - enabled: 1
+    path: Assets/Scenes/Video/Scene 2 Start.unity
+    guid: bb8a4aee902ce4a51b136a22e875892e
+  - enabled: 1
+    path: Assets/Scenes/Video/Scene 1 End.unity
+    guid: a752d7716f1ce4ddab6985230498fec2
+  - enabled: 1
+    path: Assets/Scenes/Video/Scene 1 Start.unity
+    guid: 518ef771273404a84a44d96c4ecadc52
+  - enabled: 1
+    path: Assets/Scenes/Video/Scene 2 End.unity
+    guid: 82080d0a80fd040feb0459c13e18ed54
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0

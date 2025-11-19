@@ -8,13 +8,13 @@ public class MainMenuController : MonoBehaviour
     public void PlayGameStage1()
     {
 
-        SceneData.sceneToLoad = "Stage 1 Merging Nic";
+        SceneData.sceneToLoad = "Scene 1 Start";
         SceneManager.LoadScene("LoadingScreen");
     }
 
     public void PlayGameStage2()
     {
-        SceneData.sceneToLoad = "Stage 2 Merging Nic";
+        SceneData.sceneToLoad = "Scene 2 Start";
         SceneManager.LoadScene("LoadingScreen");
     }
 }
