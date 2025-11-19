@@ -11,10 +11,11 @@ public class PauseManager : MonoBehaviour
 
     void Start()
     {
-        // Ensure the game starts unpaused and the menu is hidden
         Time.timeScale = 1f;
-        pauseMenuPanel.SetActive(false);
-        pauseButton.SetActive(true);
+        
+        // Safety checks to prevent errors if you forgot to assign them
+        if (pauseMenuPanel != null) pauseMenuPanel.SetActive(false);
+        if (pauseButton != null) pauseButton.SetActive(true);
     }
 
     public void PauseGame()
@@ -25,8 +26,8 @@ public class PauseManager : MonoBehaviour
         Time.timeScale = 0f;
         
         // 2. Show the menu, hide the pause button
-        pauseMenuPanel.SetActive(true);
-        pauseButton.SetActive(false);
+        if (pauseMenuPanel != null) pauseMenuPanel.SetActive(true);
+        if (pauseButton != null) pauseButton.SetActive(false);
     }
 
     public void ResumeGame()
@@ -37,16 +38,26 @@ public class PauseManager : MonoBehaviour
         Time.timeScale = 1f;
 
         // 2. Hide the menu, show the pause button
-        pauseMenuPanel.SetActive(false);
-        pauseButton.SetActive(true);
+        if (pauseMenuPanel != null) pauseMenuPanel.SetActive(false);
+        if (pauseButton != null) pauseButton.SetActive(true);
     }
+
     public void RestartLevel()
     {
-        // 1. Important: Unfreeze time before reloading, or the next scene starts frozen!
+        // 1. Unfreeze time before reloading, or the next scene starts frozen!
         Time.timeScale = 1f; 
         
         // 2. Reload the currently active scene
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    }
+
+    public void GoToMainMenu()
+    {
+        Time.timeScale = 1f; // Always unfreeze before leaving
+        
+        // Leave this empty until you make your Main Menu scene.
+        // Later, change to: SceneManager.LoadScene("MainMenu");
+        Debug.Log("Main Menu Button Clicked");
     }
 
     public void QuitGame()
