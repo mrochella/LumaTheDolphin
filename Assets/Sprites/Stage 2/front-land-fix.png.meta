@@ -1,0 +1,5317 @@
+fileFormatVersion: 2
+guid: 0bfd086d0667345b5a1b06afb5bf426d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7633619425379394705
+    second: front-land-fix_0
+  - first:
+      213: 6508096402339457168
+    second: front-land-fix_1
+  - first:
+      213: 7535813534457115856
+    second: front-land-fix_2
+  - first:
+      213: -636909187181438475
+    second: front-land-fix_3
+  - first:
+      213: 2341680628924235753
+    second: front-land-fix_4
+  - first:
+      213: 5576714296092041521
+    second: front-land-fix_5
+  - first:
+      213: -9201311565123031811
+    second: front-land-fix_6
+  - first:
+      213: 1152347161695588016
+    second: front-land-fix_7
+  - first:
+      213: 5002150472063073657
+    second: front-land-fix_8
+  - first:
+      213: -1060724949976139471
+    second: front-land-fix_9
+  - first:
+      213: 4952302086206548446
+    second: front-land-fix_10
+  - first:
+      213: 6249247048205955210
+    second: front-land-fix_11
+  - first:
+      213: 3611647080641034908
+    second: front-land-fix_12
+  - first:
+      213: -4315115723876997875
+    second: front-land-fix_13
+  - first:
+      213: -2825137676809716715
+    second: front-land-fix_14
+  - first:
+      213: -2788671594480372841
+    second: front-land-fix_15
+  - first:
+      213: 4652163072048229200
+    second: front-land-fix_16
+  - first:
+      213: -5760320239820633865
+    second: front-land-fix_17
+  - first:
+      213: 5779812339182563502
+    second: front-land-fix_18
+  - first:
+      213: 6337600422601479080
+    second: front-land-fix_19
+  - first:
+      213: -3059884311169906235
+    second: front-land-fix_20
+  - first:
+      213: 1680480014755420832
+    second: front-land-fix_21
+  - first:
+      213: -967649836393795071
+    second: front-land-fix_22
+  - first:
+      213: 5590411976900746132
+    second: front-land-fix_23
+  - first:
+      213: 3607325444302379513
+    second: front-land-fix_24
+  - first:
+      213: -7343843188140936188
+    second: front-land-fix_25
+  - first:
+      213: 4561115221459538531
+    second: front-land-fix_26
+  - first:
+      213: 1226967775778588662
+    second: front-land-fix_27
+  - first:
+      213: 1891764125878991429
+    second: front-land-fix_28
+  - first:
+      213: -9003421093309723478
+    second: front-land-fix_29
+  - first:
+      213: 5436797439162454814
+    second: front-land-fix_30
+  - first:
+      213: 9177795018944063298
+    second: front-land-fix_31
+  - first:
+      213: 1565941613996616020
+    second: front-land-fix_32
+  - first:
+      213: -5956675709679053529
+    second: front-land-fix_33
+  - first:
+      213: 7640793980118727395
+    second: front-land-fix_34
+  - first:
+      213: -6104147523690260926
+    second: front-land-fix_35
+  - first:
+      213: 347613090193051351
+    second: front-land-fix_36
+  - first:
+      213: -5134332523497088062
+    second: front-land-fix_37
+  - first:
+      213: -3175822537642897139
+    second: front-land-fix_38
+  - first:
+      213: -793157945296585084
+    second: front-land-fix_39
+  - first:
+      213: 2188298974953838308
+    second: front-land-fix_40
+  - first:
+      213: -7035952308630745254
+    second: front-land-fix_41
+  - first:
+      213: -3902587045095779981
+    second: front-land-fix_42
+  - first:
+      213: -7871586768833519765
+    second: front-land-fix_43
+  - first:
+      213: 1114194649654563466
+    second: front-land-fix_44
+  - first:
+      213: -7581682521226459279
+    second: front-land-fix_45
+  - first:
+      213: -6352956596467870142
+    second: front-land-fix_46
+  - first:
+      213: 6748299998218518229
+    second: front-land-fix_47
+  - first:
+      213: 2090738471434443278
+    second: front-land-fix_48
+  - first:
+      213: -4005596873023315961
+    second: front-land-fix_49
+  - first:
+      213: -1923436013426526253
+    second: front-land-fix_50
+  - first:
+      213: -795622958818403929
+    second: front-land-fix_51
+  - first:
+      213: -4200738170847614976
+    second: front-land-fix_52
+  - first:
+      213: 2972849342709844510
+    second: front-land-fix_53
+  - first:
+      213: -5774793560773472832
+    second: front-land-fix_54
+  - first:
+      213: -4719705026771441492
+    second: front-land-fix_55
+  - first:
+      213: 5091968218715380857
+    second: front-land-fix_56
+  - first:
+      213: -5544816708572502748
+    second: front-land-fix_57
+  - first:
+      213: -1045980733109632179
+    second: front-land-fix_58
+  - first:
+      213: 8849012524898059188
+    second: front-land-fix_59
+  - first:
+      213: 5626825943882743976
+    second: front-land-fix_60
+  - first:
+      213: 7973717342410470433
+    second: front-land-fix_61
+  - first:
+      213: -7562303341040849368
+    second: front-land-fix_62
+  - first:
+      213: -3116335437712606370
+    second: front-land-fix_63
+  - first:
+      213: -4394450413374531297
+    second: front-land-fix_64
+  - first:
+      213: 8396011919756439375
+    second: front-land-fix_65
+  - first:
+      213: -1959166422076596385
+    second: front-land-fix_66
+  - first:
+      213: -4247445565173980114
+    second: front-land-fix_67
+  - first:
+      213: -408427072449196712
+    second: front-land-fix_68
+  - first:
+      213: 7376732109774453309
+    second: front-land-fix_69
+  - first:
+      213: 1814114292787166716
+    second: front-land-fix_70
+  - first:
+      213: -6228831114087123647
+    second: front-land-fix_71
+  - first:
+      213: -8598639430251282929
+    second: front-land-fix_72
+  - first:
+      213: -4696930387973018043
+    second: front-land-fix_73
+  - first:
+      213: 5786111072524258969
+    second: front-land-fix_74
+  - first:
+      213: -2301008343153672385
+    second: front-land-fix_75
+  - first:
+      213: -1136704831880400049
+    second: front-land-fix_76
+  - first:
+      213: -4070372942027048837
+    second: front-land-fix_77
+  - first:
+      213: -6736096138560427980
+    second: front-land-fix_78
+  - first:
+      213: 8781671415728794290
+    second: front-land-fix_79
+  - first:
+      213: 8815809109628841526
+    second: front-land-fix_80
+  - first:
+      213: -7437006328168131897
+    second: front-land-fix_81
+  - first:
+      213: -5198055751118630549
+    second: front-land-fix_82
+  - first:
+      213: -3764167823505368168
+    second: front-land-fix_83
+  - first:
+      213: -8661658851312341260
+    second: front-land-fix_84
+  - first:
+      213: -5571099303482630741
+    second: front-land-fix_85
+  - first:
+      213: 2374081206036781729
+    second: front-land-fix_86
+  - first:
+      213: -1196944229765267983
+    second: front-land-fix_87
+  - first:
+      213: 1096633856498963875
+    second: front-land-fix_88
+  - first:
+      213: -2772028490914744737
+    second: front-land-fix_89
+  - first:
+      213: -379155820059046464
+    second: front-land-fix_90
+  - first:
+      213: -3380171069451665851
+    second: front-land-fix_91
+  - first:
+      213: -855062535272349889
+    second: front-land-fix_92
+  - first:
+      213: 8659686143121400054
+    second: front-land-fix_93
+  - first:
+      213: -1266125442940336377
+    second: front-land-fix_94
+  - first:
+      213: -7688360667941851143
+    second: front-land-fix_95
+  - first:
+      213: 7230827467983469415
+    second: front-land-fix_96
+  - first:
+      213: -9177180634973896489
+    second: front-land-fix_97
+  - first:
+      213: -4339004166266000371
+    second: front-land-fix_98
+  - first:
+      213: -4334985200779709469
+    second: front-land-fix_99
+  - first:
+      213: 4643997467115806461
+    second: front-land-fix_100
+  - first:
+      213: 577293798640726924
+    second: front-land-fix_101
+  - first:
+      213: 6608375377792307828
+    second: front-land-fix_102
+  - first:
+      213: -5319422125187630311
+    second: front-land-fix_103
+  - first:
+      213: -1445652328594288959
+    second: front-land-fix_104
+  - first:
+      213: 7624332448805223772
+    second: front-land-fix_105
+  - first:
+      213: 2683691336366392622
+    second: front-land-fix_106
+  - first:
+      213: -9062327834529710988
+    second: front-land-fix_107
+  - first:
+      213: -1299183450726453032
+    second: front-land-fix_108
+  - first:
+      213: 8481561469647077667
+    second: front-land-fix_109
+  - first:
+      213: 5133836196531546766
+    second: front-land-fix_110
+  - first:
+      213: 3501430128697548435
+    second: front-land-fix_111
+  - first:
+      213: 690587628083473692
+    second: front-land-fix_112
+  - first:
+      213: 4456214700245110916
+    second: front-land-fix_113
+  - first:
+      213: -3223620344568084387
+    second: front-land-fix_114
+  - first:
+      213: -7341068323625638934
+    second: front-land-fix_115
+  - first:
+      213: 74187056665801817
+    second: front-land-fix_116
+  - first:
+      213: -3854360991542607267
+    second: front-land-fix_117
+  - first:
+      213: 1291748888812541444
+    second: front-land-fix_118
+  - first:
+      213: 8811759374840482728
+    second: front-land-fix_119
+  - first:
+      213: 6047235749373167421
+    second: front-land-fix_120
+  - first:
+      213: -364061655135126470
+    second: front-land-fix_121
+  - first:
+      213: 7866802190907264175
+    second: front-land-fix_122
+  - first:
+      213: -5646631329726826124
+    second: front-land-fix_123
+  - first:
+      213: -6544102452085291089
+    second: front-land-fix_124
+  - first:
+      213: -4597508701147462710
+    second: front-land-fix_125
+  - first:
+      213: 965475524031322886
+    second: front-land-fix_126
+  - first:
+      213: 6360037765659348376
+    second: front-land-fix_127
+  - first:
+      213: 3346661773489253404
+    second: front-land-fix_128
+  - first:
+      213: 4281824988809048352
+    second: front-land-fix_129
+  - first:
+      213: -247488729916918865
+    second: front-land-fix_130
+  - first:
+      213: -1846319340041068941
+    second: front-land-fix_131
+  - first:
+      213: 3381483547348025379
+    second: front-land-fix_132
+  - first:
+      213: 2698683368787295382
+    second: front-land-fix_133
+  - first:
+      213: -5459698741289628046
+    second: front-land-fix_134
+  - first:
+      213: 5414370714876982205
+    second: front-land-fix_135
+  - first:
+      213: 3108092570906419459
+    second: front-land-fix_136
+  - first:
+      213: -8663143305575035304
+    second: front-land-fix_137
+  - first:
+      213: 33250314464731938
+    second: front-land-fix_138
+  - first:
+      213: -8495750639408404410
+    second: front-land-fix_139
+  - first:
+      213: 2446342618818991552
+    second: front-land-fix_140
+  - first:
+      213: -3374279295839423428
+    second: front-land-fix_141
+  - first:
+      213: -8730145544497276199
+    second: front-land-fix_142
+  - first:
+      213: -3684360058904842213
+    second: front-land-fix_143
+  - first:
+      213: 8791159737918203786
+    second: front-land-fix_144
+  - first:
+      213: -4260251162025275436
+    second: front-land-fix_145
+  - first:
+      213: -5755565759420086902
+    second: front-land-fix_146
+  - first:
+      213: 6508708946794915129
+    second: front-land-fix_147
+  - first:
+      213: 7125594703456184735
+    second: front-land-fix_148
+  - first:
+      213: 4055626177840275807
+    second: front-land-fix_149
+  - first:
+      213: -6588678777981406305
+    second: front-land-fix_150
+  - first:
+      213: 1519094322291870499
+    second: front-land-fix_151
+  - first:
+      213: 9221671707375088196
+    second: front-land-fix_152
+  - first:
+      213: -9048093577737272250
+    second: front-land-fix_153
+  - first:
+      213: -4642613716675818609
+    second: front-land-fix_154
+  - first:
+      213: 406302585262101297
+    second: front-land-fix_155
+  - first:
+      213: 6455867312420163895
+    second: front-land-fix_156
+  - first:
+      213: 6032169050343352642
+    second: front-land-fix_157
+  - first:
+      213: -9017106049094517631
+    second: front-land-fix_158
+  - first:
+      213: 946350579058630028
+    second: front-land-fix_159
+  - first:
+      213: -61806377848015994
+    second: front-land-fix_160
+  - first:
+      213: 4310420445005673541
+    second: front-land-fix_161
+  - first:
+      213: -4429508566886849533
+    second: front-land-fix_162
+  - first:
+      213: -85576165841650009
+    second: front-land-fix_163
+  - first:
+      213: -3701293773497012655
+    second: front-land-fix_164
+  - first:
+      213: 5101255888709352081
+    second: front-land-fix_165
+  - first:
+      213: 587769560556401080
+    second: front-land-fix_166
+  - first:
+      213: -7143194340507295569
+    second: front-land-fix_167
+  - first:
+      213: -7777086681779399031
+    second: front-land-fix_168
+  - first:
+      213: 3099245708340885735
+    second: front-land-fix_169
+  - first:
+      213: -1877460910532624660
+    second: front-land-fix_170
+  - first:
+      213: 1898973191907167805
+    second: front-land-fix_171
+  - first:
+      213: 9006434985134032537
+    second: front-land-fix_172
+  - first:
+      213: -3895178557303272884
+    second: front-land-fix_173
+  - first:
+      213: -8621989604279647351
+    second: front-land-fix_174
+  - first:
+      213: 1661742203636488765
+    second: front-land-fix_175
+  - first:
+      213: -8548048781017115669
+    second: front-land-fix_176
+  - first:
+      213: 2005401712025027417
+    second: front-land-fix_177
+  - first:
+      213: -7834835401685473986
+    second: front-land-fix_178
+  - first:
+      213: 5279120453199511302
+    second: front-land-fix_179
+  - first:
+      213: -7785037063518761835
+    second: front-land-fix_180
+  - first:
+      213: -2882156053993356532
+    second: front-land-fix_181
+  - first:
+      213: -5993040130871582857
+    second: front-land-fix_182
+  - first:
+      213: 3295637468376579522
+    second: front-land-fix_183
+  - first:
+      213: 2690718238171526561
+    second: front-land-fix_184
+  - first:
+      213: -3324824311465888252
+    second: front-land-fix_185
+  - first:
+      213: 715997793502337006
+    second: front-land-fix_186
+  - first:
+      213: -5749136373105246444
+    second: front-land-fix_187
+  - first:
+      213: -6511649261473941864
+    second: front-land-fix_188
+  - first:
+      213: -3115820190055438878
+    second: front-land-fix_189
+  - first:
+      213: -8762980152807436836
+    second: front-land-fix_190
+  - first:
+      213: -536779778138785797
+    second: front-land-fix_191
+  - first:
+      213: 5069982173392082284
+    second: front-land-fix_192
+  - first:
+      213: 2814190544961630667
+    second: front-land-fix_193
+  - first:
+      213: -7444378571996301788
+    second: front-land-fix_194
+  - first:
+      213: -6593480501561925979
+    second: front-land-fix_195
+  - first:
+      213: 6838726394700834035
+    second: front-land-fix_196
+  - first:
+      213: 7571801040916367649
+    second: front-land-fix_197
+  - first:
+      213: -8481335955110908636
+    second: front-land-fix_198
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: front-land-fix_0
+      rect:
+        serializedVersion: 2
+        x: 10103
+        y: 0
+        width: 3756
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b5db7c39fef0690800000000000000
+      internalID: -7633619425379394705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_1
+      rect:
+        serializedVersion: 2
+        x: 11914
+        y: 319
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098e0715237615a50800000000000000
+      internalID: 6508096402339457168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_2
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 0
+        width: 1205
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4b5eeab76949860800000000000000
+      internalID: 7535813534457115856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_3
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 306
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f91edff77e3927f0800000000000000
+      internalID: -636909187181438475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_4
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 288
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef317010225f7020800000000000000
+      internalID: 2341680628924235753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_5
+      rect:
+        serializedVersion: 2
+        x: 4296
+        y: 0
+        width: 1188
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131a8680b18746d40800000000000000
+      internalID: 5576714296092041521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_6
+      rect:
+        serializedVersion: 2
+        x: 6096
+        y: 0
+        width: 3635
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfce525d1ef5e4080800000000000000
+      internalID: -9201311565123031811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_7
+      rect:
+        serializedVersion: 2
+        x: 14058
+        y: 0
+        width: 2290
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be8bce53a5fdff00800000000000000
+      internalID: 1152347161695588016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_8
+      rect:
+        serializedVersion: 2
+        x: 16132
+        y: 229
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d3f501a553b6540800000000000000
+      internalID: 5002150472063073657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_9
+      rect:
+        serializedVersion: 2
+        x: 16209
+        y: 146
+        width: 139
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1393748274c8741f0800000000000000
+      internalID: -1060724949976139471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_10
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 0
+        width: 2421
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed964cc428c1ab440800000000000000
+      internalID: 4952302086206548446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_11
+      rect:
+        serializedVersion: 2
+        x: 9692
+        y: 0
+        width: 53
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8079f59419c9b650800000000000000
+      internalID: 6249247048205955210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_12
+      rect:
+        serializedVersion: 2
+        x: 9697
+        y: 88
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a7faf62e52f1230800000000000000
+      internalID: 3611647080641034908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_13
+      rect:
+        serializedVersion: 2
+        x: 9698
+        y: 64
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05eb919c11ad14c0800000000000000
+      internalID: -4315115723876997875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_14
+      rect:
+        serializedVersion: 2
+        x: 9700
+        y: 29
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c3f2c40481bc8d0800000000000000
+      internalID: -2825137676809716715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_15
+      rect:
+        serializedVersion: 2
+        x: 9703
+        y: 112
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79376c7b5f5ac49d0800000000000000
+      internalID: -2788671594480372841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_16
+      rect:
+        serializedVersion: 2
+        x: 9704
+        y: 48
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05bef927aadcf8040800000000000000
+      internalID: 4652163072048229200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_17
+      rect:
+        serializedVersion: 2
+        x: 9706
+        y: 25
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f88ff8e24b3f00b0800000000000000
+      internalID: -5760320239820633865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_18
+      rect:
+        serializedVersion: 2
+        x: 9707
+        y: 77
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0756123b4063050800000000000000
+      internalID: 5779812339182563502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_19
+      rect:
+        serializedVersion: 2
+        x: 9707
+        y: 20
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3d68d910ea3f750800000000000000
+      internalID: 6337600422601479080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_20
+      rect:
+        serializedVersion: 2
+        x: 9710
+        y: 118
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c94de25e6b1985d0800000000000000
+      internalID: -3059884311169906235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_21
+      rect:
+        serializedVersion: 2
+        x: 9712
+        y: 50
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aad3ab7ba3425710800000000000000
+      internalID: 1680480014755420832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_22
+      rect:
+        serializedVersion: 2
+        x: 9713
+        y: 39
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10278c2c9973292f0800000000000000
+      internalID: -967649836393795071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_23
+      rect:
+        serializedVersion: 2
+        x: 9717
+        y: 28
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b124fd212259d40800000000000000
+      internalID: 5590411976900746132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_24
+      rect:
+        serializedVersion: 2
+        x: 9718
+        y: 30
+        width: 41
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f91fd0116bcf0230800000000000000
+      internalID: 3607325444302379513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_25
+      rect:
+        serializedVersion: 2
+        x: 9722
+        y: 104
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404ffac978d651a90800000000000000
+      internalID: -7343843188140936188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_26
+      rect:
+        serializedVersion: 2
+        x: 9722
+        y: 80
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36219bac0265c4f30800000000000000
+      internalID: 4561115221459538531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_27
+      rect:
+        serializedVersion: 2
+        x: 9723
+        y: 66
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7422af0b0170110800000000000000
+      internalID: 1226967775778588662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_28
+      rect:
+        serializedVersion: 2
+        x: 9728
+        y: 49
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a38d11375e04a10800000000000000
+      internalID: 1891764125878991429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_29
+      rect:
+        serializedVersion: 2
+        x: 9731
+        y: 21
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aacc302c73c6d0380800000000000000
+      internalID: -9003421093309723478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_30
+      rect:
+        serializedVersion: 2
+        x: 9741
+        y: 26
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13180d2772637b40800000000000000
+      internalID: 5436797439162454814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_31
+      rect:
+        serializedVersion: 2
+        x: 9741
+        y: 13
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247a28591f31e5f70800000000000000
+      internalID: 9177795018944063298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_32
+      rect:
+        serializedVersion: 2
+        x: 9744
+        y: 69
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4592549e9975bb510800000000000000
+      internalID: 1565941613996616020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_33
+      rect:
+        serializedVersion: 2
+        x: 9744
+        y: 3
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725d16a7003a55da0800000000000000
+      internalID: -5956675709679053529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_34
+      rect:
+        serializedVersion: 2
+        x: 9746
+        y: 9
+        width: 26
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea7bea64ad890a60800000000000000
+      internalID: 7640793980118727395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_35
+      rect:
+        serializedVersion: 2
+        x: 9755
+        y: 17
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2469cd91b26b94ba0800000000000000
+      internalID: -6104147523690260926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_36
+      rect:
+        serializedVersion: 2
+        x: 9757
+        y: 53
+        width: 26
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de8b388348f2d400800000000000000
+      internalID: 347613090193051351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_37
+      rect:
+        serializedVersion: 2
+        x: 9766
+        y: 20
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb9832d5cf2fb8b0800000000000000
+      internalID: -5134332523497088062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_38
+      rect:
+        serializedVersion: 2
+        x: 9770
+        y: 49
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d019d1e6a363de3d0800000000000000
+      internalID: -3175822537642897139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_39
+      rect:
+        serializedVersion: 2
+        x: 9771
+        y: 33
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e71d31d032ef4f0800000000000000
+      internalID: -793157945296585084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_40
+      rect:
+        serializedVersion: 2
+        x: 9771
+        y: 10
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e69978d2566e5e10800000000000000
+      internalID: 2188298974953838308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_41
+      rect:
+        serializedVersion: 2
+        x: 9773
+        y: 18
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f897347a64b5e90800000000000000
+      internalID: -7035952308630745254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_42
+      rect:
+        serializedVersion: 2
+        x: 9779
+        y: 10
+        width: 78
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371560062c937d9c0800000000000000
+      internalID: -3902587045095779981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_43
+      rect:
+        serializedVersion: 2
+        x: 9780
+        y: 25
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f53090a8182c290800000000000000
+      internalID: -7871586768833519765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_44
+      rect:
+        serializedVersion: 2
+        x: 9780
+        y: 0
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a821d4f612a667f00800000000000000
+      internalID: 1114194649654563466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_45
+      rect:
+        serializedVersion: 2
+        x: 9788
+        y: 61
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177428a9ae378c690800000000000000
+      internalID: -7581682521226459279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_46
+      rect:
+        serializedVersion: 2
+        x: 9791
+        y: 16
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246de0a82a3c5d7a0800000000000000
+      internalID: -6352956596467870142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_47
+      rect:
+        serializedVersion: 2
+        x: 9795
+        y: 0
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de75972817c6ad50800000000000000
+      internalID: 6748299998218518229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_48
+      rect:
+        serializedVersion: 2
+        x: 9799
+        y: 15
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ad714009bc30d10800000000000000
+      internalID: 2090738471434443278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_49
+      rect:
+        serializedVersion: 2
+        x: 9810
+        y: 0
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700a706ddd24968c0800000000000000
+      internalID: -4005596873023315961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_50
+      rect:
+        serializedVersion: 2
+        x: 9810
+        y: 10
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7b487f2259e45e0800000000000000
+      internalID: -1923436013426526253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_51
+      rect:
+        serializedVersion: 2
+        x: 9813
+        y: 73
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9db74622165f4f0800000000000000
+      internalID: -795622958818403929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_52
+      rect:
+        serializedVersion: 2
+        x: 9819
+        y: 68
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008243cd3eaf3b5c0800000000000000
+      internalID: -4200738170847614976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_53
+      rect:
+        serializedVersion: 2
+        x: 9822
+        y: 20
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a49f2f9bea14920800000000000000
+      internalID: 2972849342709844510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_54
+      rect:
+        serializedVersion: 2
+        x: 9826
+        y: 62
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd42e64adfcbdfa0800000000000000
+      internalID: -5774793560773472832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_55
+      rect:
+        serializedVersion: 2
+        x: 9829
+        y: 97
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8a9a2c84d308eb0800000000000000
+      internalID: -4719705026771441492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_56
+      rect:
+        serializedVersion: 2
+        x: 9830
+        y: 11
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97cdb14dd1e4aa640800000000000000
+      internalID: 5091968218715380857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_57
+      rect:
+        serializedVersion: 2
+        x: 9831
+        y: 24
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425a2ecc49adc03b0800000000000000
+      internalID: -5544816708572502748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_58
+      rect:
+        serializedVersion: 2
+        x: 9834
+        y: 14
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d430919a01eeb71f0800000000000000
+      internalID: -1045980733109632179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_59
+      rect:
+        serializedVersion: 2
+        x: 9837
+        y: 108
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3088fd1020eca70800000000000000
+      internalID: 8849012524898059188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_60
+      rect:
+        serializedVersion: 2
+        x: 9837
+        y: 0
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0451e3260861e40800000000000000
+      internalID: 5626825943882743976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_61
+      rect:
+        serializedVersion: 2
+        x: 9840
+        y: 18
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1247fb52da558ae60800000000000000
+      internalID: 7973717342410470433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_62
+      rect:
+        serializedVersion: 2
+        x: 9843
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ea2899d2d4d0790800000000000000
+      internalID: -7562303341040849368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_63
+      rect:
+        serializedVersion: 2
+        x: 9844
+        y: 60
+        width: 74
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bbd223e6d80c4d0800000000000000
+      internalID: -3116335437712606370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_64
+      rect:
+        serializedVersion: 2
+        x: 9849
+        y: 92
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f191ebfb1a6c303c0800000000000000
+      internalID: -4394450413374531297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_65
+      rect:
+        serializedVersion: 2
+        x: 9850
+        y: 7
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f27076b50a48470800000000000000
+      internalID: 8396011919756439375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_66
+      rect:
+        serializedVersion: 2
+        x: 9852
+        y: 13
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f504ce484afc4e0800000000000000
+      internalID: -1959166422076596385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_67
+      rect:
+        serializedVersion: 2
+        x: 9853
+        y: 73
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e242ffc23ca0e05c0800000000000000
+      internalID: -4247445565173980114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_68
+      rect:
+        serializedVersion: 2
+        x: 9856
+        y: 0
+        width: 165
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d4306ddb9f45af0800000000000000
+      internalID: -408427072449196712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_69
+      rect:
+        serializedVersion: 2
+        x: 9859
+        y: 37
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3af25e25ca6f5660800000000000000
+      internalID: 7376732109774453309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_70
+      rect:
+        serializedVersion: 2
+        x: 9860
+        y: 0
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdb98376570d2910800000000000000
+      internalID: 1814114292787166716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_71
+      rect:
+        serializedVersion: 2
+        x: 9865
+        y: 70
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145bfee7a1fbe89a0800000000000000
+      internalID: -6228831114087123647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_72
+      rect:
+        serializedVersion: 2
+        x: 9878
+        y: 70
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e7438eefe7ba880800000000000000
+      internalID: -8598639430251282929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_73
+      rect:
+        serializedVersion: 2
+        x: 9882
+        y: 6
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e612292b621deb0800000000000000
+      internalID: -4696930387973018043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_74
+      rect:
+        serializedVersion: 2
+        x: 9887
+        y: 71
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e43c44d556c4050800000000000000
+      internalID: 5786111072524258969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_75
+      rect:
+        serializedVersion: 2
+        x: 9887
+        y: 10
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f7d196a1d2110e0800000000000000
+      internalID: -2301008343153672385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_76
+      rect:
+        serializedVersion: 2
+        x: 9891
+        y: 8
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f437c495afc9930f0800000000000000
+      internalID: -1136704831880400049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_77
+      rect:
+        serializedVersion: 2
+        x: 9897
+        y: 10
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78bd1fff512387c0800000000000000
+      internalID: -4070372942027048837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_78
+      rect:
+        serializedVersion: 2
+        x: 9900
+        y: 66
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438a93850449482a0800000000000000
+      internalID: -6736096138560427980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_79
+      rect:
+        serializedVersion: 2
+        x: 9902
+        y: 59
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba67b410a3ced970800000000000000
+      internalID: 8781671415728794290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_80
+      rect:
+        serializedVersion: 2
+        x: 9905
+        y: 75
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e64135dab085a70800000000000000
+      internalID: 8815809109628841526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_81
+      rect:
+        serializedVersion: 2
+        x: 9908
+        y: 11
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2d431c5227ac890800000000000000
+      internalID: -7437006328168131897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_82
+      rect:
+        serializedVersion: 2
+        x: 9910
+        y: 107
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61d5e7b5dbccd7b0800000000000000
+      internalID: -5198055751118630549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_83
+      rect:
+        serializedVersion: 2
+        x: 9914
+        y: 64
+        width: 55
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89bd105de4df2cbc0800000000000000
+      internalID: -3764167823505368168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_84
+      rect:
+        serializedVersion: 2
+        x: 9916
+        y: 9
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fee8e98a2b9bc780800000000000000
+      internalID: -8661658851312341260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_85
+      rect:
+        serializedVersion: 2
+        x: 9923
+        y: 81
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baddd7f43ba7fa2b0800000000000000
+      internalID: -5571099303482630741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_86
+      rect:
+        serializedVersion: 2
+        x: 9934
+        y: 5
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aad0c9474e62f020800000000000000
+      internalID: 2374081206036781729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_87
+      rect:
+        serializedVersion: 2
+        x: 9946
+        y: 97
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd33e09099936fe0800000000000000
+      internalID: -1196944229765267983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_88
+      rect:
+        serializedVersion: 2
+        x: 9953
+        y: 62
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a59949aea6083f00800000000000000
+      internalID: 1096633856498963875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_89
+      rect:
+        serializedVersion: 2
+        x: 9954
+        y: 2
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56b3cb36c6c789d0800000000000000
+      internalID: -2772028490914744737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_90
+      rect:
+        serializedVersion: 2
+        x: 9959
+        y: 78
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cdcbde5ac7fcbaf0800000000000000
+      internalID: -379155820059046464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_91
+      rect:
+        serializedVersion: 2
+        x: 9961
+        y: 70
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ef74d32583711d0800000000000000
+      internalID: -3380171069451665851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_92
+      rect:
+        serializedVersion: 2
+        x: 9962
+        y: 18
+        width: 89
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3fb85c87253224f0800000000000000
+      internalID: -855062535272349889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_93
+      rect:
+        serializedVersion: 2
+        x: 9964
+        y: 90
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0af1b8aa26d2870800000000000000
+      internalID: 8659686143121400054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_94
+      rect:
+        serializedVersion: 2
+        x: 9980
+        y: 111
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 707057c2e91dd6ee0800000000000000
+      internalID: -1266125442940336377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_95
+      rect:
+        serializedVersion: 2
+        x: 9981
+        y: 5
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffad3a05b47d4590800000000000000
+      internalID: -7688360667941851143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_96
+      rect:
+        serializedVersion: 2
+        x: 9984
+        y: 92
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76bba45854f095460800000000000000
+      internalID: 7230827467983469415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_97
+      rect:
+        serializedVersion: 2
+        x: 9997
+        y: 117
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d089c4d5da14a080800000000000000
+      internalID: -9177180634973896489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_98
+      rect:
+        serializedVersion: 2
+        x: 10002
+        y: 67
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c66c623b2c8c3c0800000000000000
+      internalID: -4339004166266000371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_99
+      rect:
+        serializedVersion: 2
+        x: 10004
+        y: 62
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e333f87de907d3c0800000000000000
+      internalID: -4334985200779709469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_100
+      rect:
+        serializedVersion: 2
+        x: 10005
+        y: 108
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe5045671bc27040800000000000000
+      internalID: 4643997467115806461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_101
+      rect:
+        serializedVersion: 2
+        x: 10007
+        y: 60
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c833407b6a5f20800800000000000000
+      internalID: 577293798640726924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_102
+      rect:
+        serializedVersion: 2
+        x: 10007
+        y: 8
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4729fb7b46aa5bb50800000000000000
+      internalID: 6608375377792307828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_103
+      rect:
+        serializedVersion: 2
+        x: 10010
+        y: 113
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b76d9b2cd9d26b0800000000000000
+      internalID: -5319422125187630311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_104
+      rect:
+        serializedVersion: 2
+        x: 10010
+        y: 74
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cecb65ddd200fbe0800000000000000
+      internalID: -1445652328594288959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_105
+      rect:
+        serializedVersion: 2
+        x: 10010
+        y: 16
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5df48c77f11fc960800000000000000
+      internalID: 7624332448805223772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_106
+      rect:
+        serializedVersion: 2
+        x: 10011
+        y: 33
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2589e63d036e3520800000000000000
+      internalID: 2683691336366392622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_107
+      rect:
+        serializedVersion: 2
+        x: 10013
+        y: 46
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47cb8b849d42c3280800000000000000
+      internalID: -9062327834529710988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_108
+      rect:
+        serializedVersion: 2
+        x: 10016
+        y: 117
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d03261f88f58fde0800000000000000
+      internalID: -1299183450726453032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_109
+      rect:
+        serializedVersion: 2
+        x: 10017
+        y: 79
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32144fa283f84b570800000000000000
+      internalID: 8481561469647077667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_110
+      rect:
+        serializedVersion: 2
+        x: 10017
+        y: 7
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a2e4d02dc0f3740800000000000000
+      internalID: 5133836196531546766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_111
+      rect:
+        serializedVersion: 2
+        x: 10021
+        y: 110
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e1ed29624979030800000000000000
+      internalID: 3501430128697548435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_112
+      rect:
+        serializedVersion: 2
+        x: 10023
+        y: 99
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1de132f9c5759900800000000000000
+      internalID: 690587628083473692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_113
+      rect:
+        serializedVersion: 2
+        x: 10025
+        y: 9
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480dbfae8a7a7dd30800000000000000
+      internalID: 4456214700245110916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_114
+      rect:
+        serializedVersion: 2
+        x: 10027
+        y: 120
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d580c4740666343d0800000000000000
+      internalID: -3223620344568084387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_115
+      rect:
+        serializedVersion: 2
+        x: 10032
+        y: 122
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3eb6a11494f1a90800000000000000
+      internalID: -7341068323625638934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_116
+      rect:
+        serializedVersion: 2
+        x: 10036
+        y: 37
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9543f772cb0970100800000000000000
+      internalID: 74187056665801817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_117
+      rect:
+        serializedVersion: 2
+        x: 10036
+        y: 10
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d520bf6791f828ac0800000000000000
+      internalID: -3854360991542607267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_118
+      rect:
+        serializedVersion: 2
+        x: 10039
+        y: 94
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4065da835c63de110800000000000000
+      internalID: 1291748888812541444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_119
+      rect:
+        serializedVersion: 2
+        x: 10041
+        y: 123
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8abc597f678a94a70800000000000000
+      internalID: 8811759374840482728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_120
+      rect:
+        serializedVersion: 2
+        x: 10041
+        y: 118
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d374e6adfd81ce350800000000000000
+      internalID: 6047235749373167421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_121
+      rect:
+        serializedVersion: 2
+        x: 10042
+        y: 86
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c74518ad792faf0800000000000000
+      internalID: -364061655135126470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_122
+      rect:
+        serializedVersion: 2
+        x: 10042
+        y: 38
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: facca4b99ee7c2d60800000000000000
+      internalID: 7866802190907264175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_123
+      rect:
+        serializedVersion: 2
+        x: 10042
+        y: 32
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4797a0609b223a1b0800000000000000
+      internalID: -5646631329726826124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_124
+      rect:
+        serializedVersion: 2
+        x: 10044
+        y: 73
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa781b1fd7dae25a0800000000000000
+      internalID: -6544102452085291089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_125
+      rect:
+        serializedVersion: 2
+        x: 10046
+        y: 106
+        width: 34
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac38658e13e5230c0800000000000000
+      internalID: -4597508701147462710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_126
+      rect:
+        serializedVersion: 2
+        x: 10047
+        y: 133
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b9831bfde066d00800000000000000
+      internalID: 965475524031322886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_127
+      rect:
+        serializedVersion: 2
+        x: 10049
+        y: 3
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89dc134a6a4634850800000000000000
+      internalID: 6360037765659348376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_128
+      rect:
+        serializedVersion: 2
+        x: 10050
+        y: 96
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ca430d62bb17e20800000000000000
+      internalID: 3346661773489253404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_129
+      rect:
+        serializedVersion: 2
+        x: 10053
+        y: 79
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021ba5824291c6b30800000000000000
+      internalID: 4281824988809048352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_130
+      rect:
+        serializedVersion: 2
+        x: 10059
+        y: 138
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3b367bf4eb09cf0800000000000000
+      internalID: -247488729916918865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_131
+      rect:
+        serializedVersion: 2
+        x: 10060
+        y: 55
+        width: 19
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e1beaa75e8066e0800000000000000
+      internalID: -1846319340041068941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_132
+      rect:
+        serializedVersion: 2
+        x: 10060
+        y: 32
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320c185de517dee20800000000000000
+      internalID: 3381483547348025379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_133
+      rect:
+        serializedVersion: 2
+        x: 10060
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69c32d5c936a37520800000000000000
+      internalID: 2698683368787295382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_134
+      rect:
+        serializedVersion: 2
+        x: 10064
+        y: 113
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ec8c8ebe04b34b0800000000000000
+      internalID: -5459698741289628046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_135
+      rect:
+        serializedVersion: 2
+        x: 10064
+        y: 0
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db335868a75b32b40800000000000000
+      internalID: 5414370714876982205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_136
+      rect:
+        serializedVersion: 2
+        x: 10065
+        y: 13
+        width: 49
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30168e1d9b9222b20800000000000000
+      internalID: 3108092570906419459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_137
+      rect:
+        serializedVersion: 2
+        x: 10067
+        y: 26
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e85e8101556c780800000000000000
+      internalID: -8663143305575035304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_138
+      rect:
+        serializedVersion: 2
+        x: 10070
+        y: 16
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223275e1cf0267000800000000000000
+      internalID: 33250314464731938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_139
+      rect:
+        serializedVersion: 2
+        x: 10072
+        y: 5
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648a3cd4ec7091a80800000000000000
+      internalID: -8495750639408404410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_140
+      rect:
+        serializedVersion: 2
+        x: 10074
+        y: 30
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5da9986a723f120800000000000000
+      internalID: 2446342618818991552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_141
+      rect:
+        serializedVersion: 2
+        x: 10077
+        y: 67
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34398eabd62c21d0800000000000000
+      internalID: -3374279295839423428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_142
+      rect:
+        serializedVersion: 2
+        x: 10077
+        y: 50
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dad7cea1ea48d680800000000000000
+      internalID: -8730145544497276199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_143
+      rect:
+        serializedVersion: 2
+        x: 10077
+        y: 3
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10f6580c068edcc0800000000000000
+      internalID: -3684360058904842213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_144
+      rect:
+        serializedVersion: 2
+        x: 10079
+        y: 114
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87a45e3439700a70800000000000000
+      internalID: 8791159737918203786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_145
+      rect:
+        serializedVersion: 2
+        x: 10081
+        y: 78
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfc981d32c80e4c0800000000000000
+      internalID: -4260251162025275436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_146
+      rect:
+        serializedVersion: 2
+        x: 10086
+        y: 5
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a854d54af6f1020b0800000000000000
+      internalID: -5755565759420086902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_147
+      rect:
+        serializedVersion: 2
+        x: 10093
+        y: 15
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9352e107d44935a50800000000000000
+      internalID: 6508708946794915129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_148
+      rect:
+        serializedVersion: 2
+        x: 10099
+        y: 7
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9929e831a233e260800000000000000
+      internalID: 7125594703456184735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_149
+      rect:
+        serializedVersion: 2
+        x: 10101
+        y: 100
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51e1f7658a784830800000000000000
+      internalID: 4055626177840275807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_150
+      rect:
+        serializedVersion: 2
+        x: 10101
+        y: 49
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f93734b4f8f4094a0800000000000000
+      internalID: -6588678777981406305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_151
+      rect:
+        serializedVersion: 2
+        x: 10102
+        y: 4
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b0584dc38e41510800000000000000
+      internalID: 1519094322291870499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_152
+      rect:
+        serializedVersion: 2
+        x: 10103
+        y: 18
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442bc513f85f9ff70800000000000000
+      internalID: 9221671707375088196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_153
+      rect:
+        serializedVersion: 2
+        x: 10108
+        y: 129
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6440a7474d6be6280800000000000000
+      internalID: -9048093577737272250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_154
+      rect:
+        serializedVersion: 2
+        x: 10108
+        y: 99
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b8e2c1c6f129fb0800000000000000
+      internalID: -4642613716675818609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_155
+      rect:
+        serializedVersion: 2
+        x: 10109
+        y: 43
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133ded17c0a73a500800000000000000
+      internalID: 406302585262101297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_156
+      rect:
+        serializedVersion: 2
+        x: 10109
+        y: 5
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7311cd1bd19d79950800000000000000
+      internalID: 6455867312420163895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_157
+      rect:
+        serializedVersion: 2
+        x: 10112
+        y: 16
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24922de9ac196b350800000000000000
+      internalID: 6032169050343352642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_158
+      rect:
+        serializedVersion: 2
+        x: 10113
+        y: 135
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18cf1b1b2ddccd280800000000000000
+      internalID: -9017106049094517631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_159
+      rect:
+        serializedVersion: 2
+        x: 10118
+        y: 72
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d56c176dc122d00800000000000000
+      internalID: 946350579058630028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_160
+      rect:
+        serializedVersion: 2
+        x: 10120
+        y: 68
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683f3834d6b642ff0800000000000000
+      internalID: -61806377848015994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_161
+      rect:
+        serializedVersion: 2
+        x: 10121
+        y: 18
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544f421ae80b1db30800000000000000
+      internalID: 4310420445005673541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_162
+      rect:
+        serializedVersion: 2
+        x: 10122
+        y: 37
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304e82d4d693782c0800000000000000
+      internalID: -4429508566886849533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_163
+      rect:
+        serializedVersion: 2
+        x: 10122
+        y: 0
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aeb4c93ee8ffcef0800000000000000
+      internalID: -85576165841650009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_164
+      rect:
+        serializedVersion: 2
+        x: 10123
+        y: 57
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e685d5cec52acc0800000000000000
+      internalID: -3701293773497012655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_165
+      rect:
+        serializedVersion: 2
+        x: 10124
+        y: 32
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19af3e2043d4bc640800000000000000
+      internalID: 5101255888709352081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_166
+      rect:
+        serializedVersion: 2
+        x: 10126
+        y: 11
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b170ca1d4d282800800000000000000
+      internalID: 587769560556401080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_167
+      rect:
+        serializedVersion: 2
+        x: 10128
+        y: 6
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa06b74f7964edc90800000000000000
+      internalID: -7143194340507295569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_168
+      rect:
+        serializedVersion: 2
+        x: 10132
+        y: 28
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9861e112edc321490800000000000000
+      internalID: -7777086681779399031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_169
+      rect:
+        serializedVersion: 2
+        x: 10136
+        y: 105
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8ff4d1d8bb20b20800000000000000
+      internalID: 3099245708340885735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_170
+      rect:
+        serializedVersion: 2
+        x: 10137
+        y: 73
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee7504cf3be1f5e0800000000000000
+      internalID: -1877460910532624660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_171
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 0
+        width: 12
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ecd9d8e028a5a10800000000000000
+      internalID: 1898973191907167805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_172
+      rect:
+        serializedVersion: 2
+        x: 6072
+        y: 0
+        width: 27
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996809d96e84dfc70800000000000000
+      internalID: 9006434985134032537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_173
+      rect:
+        serializedVersion: 2
+        x: 9739
+        y: 0
+        width: 37
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a483b5dbb81f9c0800000000000000
+      internalID: -3895178557303272884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_174
+      rect:
+        serializedVersion: 2
+        x: 9774
+        y: 1
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9830dcbd22a885880800000000000000
+      internalID: -8621989604279647351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_175
+      rect:
+        serializedVersion: 2
+        x: 9794
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a170cdab1bf0710800000000000000
+      internalID: 1661742203636488765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_176
+      rect:
+        serializedVersion: 2
+        x: 9835
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be393c45cea3f5980800000000000000
+      internalID: -8548048781017115669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_177
+      rect:
+        serializedVersion: 2
+        x: 9852
+        y: 0
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95346356b3e94db10800000000000000
+      internalID: 2005401712025027417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_178
+      rect:
+        serializedVersion: 2
+        x: 9857
+        y: 2
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35e1e086b2154390800000000000000
+      internalID: -7834835401685473986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_179
+      rect:
+        serializedVersion: 2
+        x: 9890
+        y: 0
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fb47b0514334940800000000000000
+      internalID: 5279120453199511302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_180
+      rect:
+        serializedVersion: 2
+        x: 9899
+        y: 0
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59cc6b1a90ef5f390800000000000000
+      internalID: -7785037063518761835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_181
+      rect:
+        serializedVersion: 2
+        x: 9911
+        y: 0
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c030c76d6568008d0800000000000000
+      internalID: -2882156053993356532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_182
+      rect:
+        serializedVersion: 2
+        x: 9931
+        y: 0
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f1db2e0c174dca0800000000000000
+      internalID: -5993040130871582857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_183
+      rect:
+        serializedVersion: 2
+        x: 9937
+        y: 0
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdbd0301d47cbd20800000000000000
+      internalID: 3295637468376579522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_184
+      rect:
+        serializedVersion: 2
+        x: 9947
+        y: 0
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5f0e84bf9575520800000000000000
+      internalID: 2690718238171526561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_185
+      rect:
+        serializedVersion: 2
+        x: 9966
+        y: 0
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4063e7687e9dbd1d0800000000000000
+      internalID: -3324824311465888252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_186
+      rect:
+        serializedVersion: 2
+        x: 9977
+        y: 0
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee79bad133cbfe900800000000000000
+      internalID: 715997793502337006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_187
+      rect:
+        serializedVersion: 2
+        x: 9988
+        y: 1
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fb8cbcde6f630b0800000000000000
+      internalID: -5749136373105246444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_188
+      rect:
+        serializedVersion: 2
+        x: 10002
+        y: 0
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89639e33f79f1a5a0800000000000000
+      internalID: -6511649261473941864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_189
+      rect:
+        serializedVersion: 2
+        x: 10020
+        y: 0
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e561c3ab0262c4d0800000000000000
+      internalID: -3115820190055438878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_190
+      rect:
+        serializedVersion: 2
+        x: 10028
+        y: 0
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd4d12baf3a36680800000000000000
+      internalID: -8762980152807436836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_191
+      rect:
+        serializedVersion: 2
+        x: 10040
+        y: 5
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7bc61c2a9fc88f0800000000000000
+      internalID: -536779778138785797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_192
+      rect:
+        serializedVersion: 2
+        x: 10040
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65199ebce13c5640800000000000000
+      internalID: 5069982173392082284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_193
+      rect:
+        serializedVersion: 2
+        x: 10047
+        y: 0
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc173b2f3630e0720800000000000000
+      internalID: 2814190544961630667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_194
+      rect:
+        serializedVersion: 2
+        x: 10054
+        y: 2
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42671aa712140b890800000000000000
+      internalID: -7444378571996301788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_195
+      rect:
+        serializedVersion: 2
+        x: 10075
+        y: 0
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aedfe6ea604f74a0800000000000000
+      internalID: -6593480501561925979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_196
+      rect:
+        serializedVersion: 2
+        x: 10095
+        y: 0
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f42b304c6908ee50800000000000000
+      internalID: 6838726394700834035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_197
+      rect:
+        serializedVersion: 2
+        x: 10107
+        y: 0
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129c0c9fde0741960800000000000000
+      internalID: 7571801040916367649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: front-land-fix_198
+      rect:
+        serializedVersion: 2
+        x: 10121
+        y: 3
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42dadd682ed3c4a80800000000000000
+      internalID: -8481335955110908636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      front-land-fix_0: -7633619425379394705
+      front-land-fix_1: 6508096402339457168
+      front-land-fix_10: 4952302086206548446
+      front-land-fix_100: 4643997467115806461
+      front-land-fix_101: 577293798640726924
+      front-land-fix_102: 6608375377792307828
+      front-land-fix_103: -5319422125187630311
+      front-land-fix_104: -1445652328594288959
+      front-land-fix_105: 7624332448805223772
+      front-land-fix_106: 2683691336366392622
+      front-land-fix_107: -9062327834529710988
+      front-land-fix_108: -1299183450726453032
+      front-land-fix_109: 8481561469647077667
+      front-land-fix_11: 6249247048205955210
+      front-land-fix_110: 5133836196531546766
+      front-land-fix_111: 3501430128697548435
+      front-land-fix_112: 690587628083473692
+      front-land-fix_113: 4456214700245110916
+      front-land-fix_114: -3223620344568084387
+      front-land-fix_115: -7341068323625638934
+      front-land-fix_116: 74187056665801817
+      front-land-fix_117: -3854360991542607267
+      front-land-fix_118: 1291748888812541444
+      front-land-fix_119: 8811759374840482728
+      front-land-fix_12: 3611647080641034908
+      front-land-fix_120: 6047235749373167421
+      front-land-fix_121: -364061655135126470
+      front-land-fix_122: 7866802190907264175
+      front-land-fix_123: -5646631329726826124
+      front-land-fix_124: -6544102452085291089
+      front-land-fix_125: -4597508701147462710
+      front-land-fix_126: 965475524031322886
+      front-land-fix_127: 6360037765659348376
+      front-land-fix_128: 3346661773489253404
+      front-land-fix_129: 4281824988809048352
+      front-land-fix_13: -4315115723876997875
+      front-land-fix_130: -247488729916918865
+      front-land-fix_131: -1846319340041068941
+      front-land-fix_132: 3381483547348025379
+      front-land-fix_133: 2698683368787295382
+      front-land-fix_134: -5459698741289628046
+      front-land-fix_135: 5414370714876982205
+      front-land-fix_136: 3108092570906419459
+      front-land-fix_137: -8663143305575035304
+      front-land-fix_138: 33250314464731938
+      front-land-fix_139: -8495750639408404410
+      front-land-fix_14: -2825137676809716715
+      front-land-fix_140: 2446342618818991552
+      front-land-fix_141: -3374279295839423428
+      front-land-fix_142: -8730145544497276199
+      front-land-fix_143: -3684360058904842213
+      front-land-fix_144: 8791159737918203786
+      front-land-fix_145: -4260251162025275436
+      front-land-fix_146: -5755565759420086902
+      front-land-fix_147: 6508708946794915129
+      front-land-fix_148: 7125594703456184735
+      front-land-fix_149: 4055626177840275807
+      front-land-fix_15: -2788671594480372841
+      front-land-fix_150: -6588678777981406305
+      front-land-fix_151: 1519094322291870499
+      front-land-fix_152: 9221671707375088196
+      front-land-fix_153: -9048093577737272250
+      front-land-fix_154: -4642613716675818609
+      front-land-fix_155: 406302585262101297
+      front-land-fix_156: 6455867312420163895
+      front-land-fix_157: 6032169050343352642
+      front-land-fix_158: -9017106049094517631
+      front-land-fix_159: 946350579058630028
+      front-land-fix_16: 4652163072048229200
+      front-land-fix_160: -61806377848015994
+      front-land-fix_161: 4310420445005673541
+      front-land-fix_162: -4429508566886849533
+      front-land-fix_163: -85576165841650009
+      front-land-fix_164: -3701293773497012655
+      front-land-fix_165: 5101255888709352081
+      front-land-fix_166: 587769560556401080
+      front-land-fix_167: -7143194340507295569
+      front-land-fix_168: -7777086681779399031
+      front-land-fix_169: 3099245708340885735
+      front-land-fix_17: -5760320239820633865
+      front-land-fix_170: -1877460910532624660
+      front-land-fix_171: 1898973191907167805
+      front-land-fix_172: 9006434985134032537
+      front-land-fix_173: -3895178557303272884
+      front-land-fix_174: -8621989604279647351
+      front-land-fix_175: 1661742203636488765
+      front-land-fix_176: -8548048781017115669
+      front-land-fix_177: 2005401712025027417
+      front-land-fix_178: -7834835401685473986
+      front-land-fix_179: 5279120453199511302
+      front-land-fix_18: 5779812339182563502
+      front-land-fix_180: -7785037063518761835
+      front-land-fix_181: -2882156053993356532
+      front-land-fix_182: -5993040130871582857
+      front-land-fix_183: 3295637468376579522
+      front-land-fix_184: 2690718238171526561
+      front-land-fix_185: -3324824311465888252
+      front-land-fix_186: 715997793502337006
+      front-land-fix_187: -5749136373105246444
+      front-land-fix_188: -6511649261473941864
+      front-land-fix_189: -3115820190055438878
+      front-land-fix_19: 6337600422601479080
+      front-land-fix_190: -8762980152807436836
+      front-land-fix_191: -536779778138785797
+      front-land-fix_192: 5069982173392082284
+      front-land-fix_193: 2814190544961630667
+      front-land-fix_194: -7444378571996301788
+      front-land-fix_195: -6593480501561925979
+      front-land-fix_196: 6838726394700834035
+      front-land-fix_197: 7571801040916367649
+      front-land-fix_198: -8481335955110908636
+      front-land-fix_2: 7535813534457115856
+      front-land-fix_20: -3059884311169906235
+      front-land-fix_21: 1680480014755420832
+      front-land-fix_22: -967649836393795071
+      front-land-fix_23: 5590411976900746132
+      front-land-fix_24: 3607325444302379513
+      front-land-fix_25: -7343843188140936188
+      front-land-fix_26: 4561115221459538531
+      front-land-fix_27: 1226967775778588662
+      front-land-fix_28: 1891764125878991429
+      front-land-fix_29: -9003421093309723478
+      front-land-fix_3: -636909187181438475
+      front-land-fix_30: 5436797439162454814
+      front-land-fix_31: 9177795018944063298
+      front-land-fix_32: 1565941613996616020
+      front-land-fix_33: -5956675709679053529
+      front-land-fix_34: 7640793980118727395
+      front-land-fix_35: -6104147523690260926
+      front-land-fix_36: 347613090193051351
+      front-land-fix_37: -5134332523497088062
+      front-land-fix_38: -3175822537642897139
+      front-land-fix_39: -793157945296585084
+      front-land-fix_4: 2341680628924235753
+      front-land-fix_40: 2188298974953838308
+      front-land-fix_41: -7035952308630745254
+      front-land-fix_42: -3902587045095779981
+      front-land-fix_43: -7871586768833519765
+      front-land-fix_44: 1114194649654563466
+      front-land-fix_45: -7581682521226459279
+      front-land-fix_46: -6352956596467870142
+      front-land-fix_47: 6748299998218518229
+      front-land-fix_48: 2090738471434443278
+      front-land-fix_49: -4005596873023315961
+      front-land-fix_5: 5576714296092041521
+      front-land-fix_50: -1923436013426526253
+      front-land-fix_51: -795622958818403929
+      front-land-fix_52: -4200738170847614976
+      front-land-fix_53: 2972849342709844510
+      front-land-fix_54: -5774793560773472832
+      front-land-fix_55: -4719705026771441492
+      front-land-fix_56: 5091968218715380857
+      front-land-fix_57: -5544816708572502748
+      front-land-fix_58: -1045980733109632179
+      front-land-fix_59: 8849012524898059188
+      front-land-fix_6: -9201311565123031811
+      front-land-fix_60: 5626825943882743976
+      front-land-fix_61: 7973717342410470433
+      front-land-fix_62: -7562303341040849368
+      front-land-fix_63: -3116335437712606370
+      front-land-fix_64: -4394450413374531297
+      front-land-fix_65: 8396011919756439375
+      front-land-fix_66: -1959166422076596385
+      front-land-fix_67: -4247445565173980114
+      front-land-fix_68: -408427072449196712
+      front-land-fix_69: 7376732109774453309
+      front-land-fix_7: 1152347161695588016
+      front-land-fix_70: 1814114292787166716
+      front-land-fix_71: -6228831114087123647
+      front-land-fix_72: -8598639430251282929
+      front-land-fix_73: -4696930387973018043
+      front-land-fix_74: 5786111072524258969
+      front-land-fix_75: -2301008343153672385
+      front-land-fix_76: -1136704831880400049
+      front-land-fix_77: -4070372942027048837
+      front-land-fix_78: -6736096138560427980
+      front-land-fix_79: 8781671415728794290
+      front-land-fix_8: 5002150472063073657
+      front-land-fix_80: 8815809109628841526
+      front-land-fix_81: -7437006328168131897
+      front-land-fix_82: -5198055751118630549
+      front-land-fix_83: -3764167823505368168
+      front-land-fix_84: -8661658851312341260
+      front-land-fix_85: -5571099303482630741
+      front-land-fix_86: 2374081206036781729
+      front-land-fix_87: -1196944229765267983
+      front-land-fix_88: 1096633856498963875
+      front-land-fix_89: -2772028490914744737
+      front-land-fix_9: -1060724949976139471
+      front-land-fix_90: -379155820059046464
+      front-land-fix_91: -3380171069451665851
+      front-land-fix_92: -855062535272349889
+      front-land-fix_93: 8659686143121400054
+      front-land-fix_94: -1266125442940336377
+      front-land-fix_95: -7688360667941851143
+      front-land-fix_96: 7230827467983469415
+      front-land-fix_97: -9177180634973896489
+      front-land-fix_98: -4339004166266000371
+      front-land-fix_99: -4334985200779709469
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
