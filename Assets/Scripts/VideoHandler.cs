@@ -12,8 +12,8 @@ public class VideoHandler : MonoBehaviour
 
     private void Awake()
     {
-        if (nextButton != null)
-            nextButton.SetActive(false);
+        // if (nextButton != null)
+            // nextButton.SetActive(false);
     }
 
     private void OnEnable()
