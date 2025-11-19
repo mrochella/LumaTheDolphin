@@ -27,7 +27,7 @@ public class ChapterController : MonoBehaviour
             Time.deltaTime * lerpSpeed
         );
 
-        UpdateChapterScales();
+        UpdateChapterScalesAndGlow();
     }
 
     void UpdateChapterPositions()
@@ -37,18 +37,27 @@ public class ChapterController : MonoBehaviour
             container.anchoredPosition.y
         );
     }
-
-    void UpdateChapterScales()
+    
+    void UpdateChapterScalesAndGlow()
     {
         for (int i = 0; i < chapterItems.Count; i++)
         {
-            float targetScale = (i == currentChapterIndex) ? centerScale : sideScale;
+            bool isSelected = (i == currentChapterIndex);
+
+            float targetScale = isSelected ? centerScale : sideScale;
             
             chapterItems[i].localScale = Vector3.Lerp(
                 chapterItems[i].localScale,
                 new Vector3(targetScale, targetScale, 1f),
                 Time.deltaTime * lerpSpeed
             );
+            
+            ChapterMenuGlowEffect glowEffect = chapterItems[i].GetComponentInChildren<ChapterMenuGlowEffect>();
+            
+            if (glowEffect != null)
+            {
+                glowEffect.SetActiveState(isSelected);
+            }
         }
     }
 
