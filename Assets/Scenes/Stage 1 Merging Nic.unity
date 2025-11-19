@@ -204070,7 +204070,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ParallaxLayer
   cam: {fileID: 0}
-  parallaxStrength: 0.25
+  parallaxStrength: 0.26
 --- !u!212 &1897302030
 SpriteRenderer:
   m_ObjectHideFlags: 0
