@@ -119,6 +119,104 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &79327450
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 79327451}
+  - component: {fileID: 79327454}
+  - component: {fileID: 79327453}
+  - component: {fileID: 79327452}
+  m_Layer: 5
+  m_Name: Transition
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &79327451
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 79327450}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1007169204}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 2556, y: 1179}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!95 &79327452
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 79327450}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 26d64d2bbdc504951a6b30a25371b3e6, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &79327453
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 79327450}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 0, g: 0, b: 0, a: 0}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 7482667652216324306, guid: 48e93eef0688c4a259cb0eddcd8661f7, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &79327454
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 79327450}
+  m_CullTransparentMesh: 1
 --- !u!1 &138325603
 GameObject:
   m_ObjectHideFlags: 0
@@ -315,13 +413,14 @@ MonoBehaviour:
   - {fileID: 1984300352}
   container: {fileID: 1209715207}
   sceneNames:
-  - Stage 1 Merging Nic
-  - Stage 2 Merging Nic
+  - Scene 1 Start
+  - Scene 2 Start
   itemSpacing: 750
   centerScale: 1.2
   sideScale: 0.7
   lerpSpeed: 5
   swipeThreshold: 100
+  transitionAnim: {fileID: 79327452}
 --- !u!114 &168601915
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -335,8 +434,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StageSelectManager
   gameScenes:
-  - Stage 1 Merging Nic
-  - Stage 2 Merging Nic
+  - Scene 1 Start
+  - Scene 2 Start
   currentStageIndex: 0
 --- !u!1 &233238392
 GameObject:
@@ -1059,6 +1158,7 @@ RectTransform:
   - {fileID: 480001055}
   - {fileID: 1521106740}
   - {fileID: 328250135}
+  - {fileID: 79327451}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1143,7 +1243,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: -99, y: 91}
-  m_SizeDelta: {x: 350, y: 350}
+  m_SizeDelta: {x: 130, y: 130}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1327727460
 MonoBehaviour:
@@ -1165,7 +1265,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 8711f9caf87324d339c684d55891af50, type: 3}
+  m_Sprite: {fileID: -1651787586079466922, guid: e3b87bc2a1a8d4ef9a4ea7076aff9f90, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1218,7 +1318,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 192, y: -208}
-  m_SizeDelta: {x: 130, y: 130}
+  m_SizeDelta: {x: 350, y: 350}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1487062547
 MonoBehaviour:
@@ -1240,7 +1340,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 2762015745282228273, guid: efff5cd91604c4e8abb3d756ea7bd467, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 8711f9caf87324d339c684d55891af50, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1409,7 +1509,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 8711f9caf87324d339c684d55891af50, type: 3}
+  m_Sprite: {fileID: 21300000, guid: c9deb4d6f43a14325a6351b8629424b0, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2039,7 +2139,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1177013141072273011, guid: 47be2cbf6a61d495fa57c207d38f3147, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 16
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 1177013141072273011, guid: 47be2cbf6a61d495fa57c207d38f3147, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -2171,7 +2271,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8338801757098729414, guid: 47be2cbf6a61d495fa57c207d38f3147, type: 3}
       propertyPath: m_text
-      value: '"The Guiding Orbs"'
+      value: "\"The \nGuiding Orbs\""
       objectReference: {fileID: 0}
     - target: {fileID: 8338801757098729414, guid: 47be2cbf6a61d495fa57c207d38f3147, type: 3}
       propertyPath: m_fontSize
@@ -2189,6 +2289,10 @@ PrefabInstance:
       propertyPath: m_sharedMaterial
       value: 
       objectReference: {fileID: -4695370165242693093, guid: 6cdd9265f2fa4421d8d1d68e6eb5b39a, type: 2}
+    - target: {fileID: 8338801757098729414, guid: 47be2cbf6a61d495fa57c207d38f3147, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8338801757098729414, guid: 47be2cbf6a61d495fa57c207d38f3147, type: 3}
       propertyPath: m_hasFontAssetChanged
       value: 0

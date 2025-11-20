@@ -18,13 +18,15 @@ public class MainMenuController : MonoBehaviour
     public CanvasGroup fadePanel;
     public float fadeDuration = 1f;
 
+    [SerializeField] Animator transitionAnim;
+
     public void OnPlayClicked()
     {
-        fadePanel.blocksRaycasts = true; 
+        fadePanel.blocksRaycasts = true;
         StartCoroutine(PlaySequence());
     }
 
-IEnumerator PlaySequence()
+    IEnumerator PlaySequence()
     {
         // 1. Jalankan Animasi Swimming
         dolphinAnimator.SetTrigger("Swim");
@@ -38,9 +40,9 @@ IEnumerator PlaySequence()
             // RUMUS BARU:
             // Kita kalikan dengan 100 atau 200 agar gerakannya terasa di layar Pixel
             // Vector2(x, y) -> x bergerak sesuai speed
-            
+
             float realSpeed = moveSpeed * 100f; // Pengali agar tidak perlu ubah angka 5 di inspector
-            
+
             dolphinRect.anchoredPosition += new Vector2(realSpeed * Time.deltaTime, 0);
 
             timer += Time.deltaTime;
@@ -48,14 +50,16 @@ IEnumerator PlaySequence()
         }
 
         // 2. Mulai Fade Out
-        float fadeTimer = 0;
-        while (fadeTimer < fadeDuration)
-        {
-            fadeTimer += Time.deltaTime;
-            fadePanel.alpha = fadeTimer / fadeDuration;
-            yield return null;
-        }
-        fadePanel.alpha = 1;
+        // float fadeTimer = 0;
+        // while (fadeTimer < fadeDuration)
+        // {
+        //     fadeTimer += Time.deltaTime;
+        //     fadePanel.alpha = fadeTimer / fadeDuration;
+        //     yield return null;
+        // }
+        // fadePanel.alpha = 1;
+        transitionAnim.SetTrigger("End");
+        yield return new WaitForSeconds(1);
 
         // 3. Pindah Scene
         SceneManager.LoadScene(nextSceneName);
