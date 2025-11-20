@@ -98,9 +98,9 @@ public class BoxController : MonoBehaviour
             if (audioOnClose != null) AudioManager.instance.Play(audioOnClose);
             if (damageOverlayImage != null)
             {
+                StartCoroutine(CloseCardHaptic());
                 damageOverlayImage.gameObject.SetActive(true);
                 StartCoroutine(HeartbeatEffectCoroutine());
-                HapticManager.Error();
             }
             if (textMeshProUGUI != null)
             {
@@ -559,6 +559,17 @@ public class BoxController : MonoBehaviour
                 player.jumpButton.gameObject.SetActive(true);
             }
         }
+    }
+
+    IEnumerator CloseCardHaptic()
+    {
+        HapticManager.Error();
+        yield return new WaitForSeconds(0.5f);
+        HapticManager.Error();
+        yield return new WaitForSeconds(0.5f);
+        HapticManager.Error();
+        yield return new WaitForSeconds(0.5f);
+        HapticManager.Error();
     }
 
     IEnumerator HeartbeatEffectCoroutine()
