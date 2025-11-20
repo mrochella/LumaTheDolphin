@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using System.Collections.Generic;
 using UnityEngine.SceneManagement;
+using System.Collections;
 
 public class ChapterController : MonoBehaviour
 {
@@ -18,6 +19,8 @@ public class ChapterController : MonoBehaviour
     public float sideScale = 0.7f;
     public float lerpSpeed = 5f;
     public float swipeThreshold = 100f;
+
+    [SerializeField] Animator transitionAnim;
 
     private int currentChapterIndex = 0;
     private Vector2 targetContainerPosition;
@@ -111,12 +114,19 @@ public class ChapterController : MonoBehaviour
 
     public void PlaySelectedChapter()
     {
+        StartCoroutine(StartPlaySelectedChapter());
+    }
+
+    IEnumerator StartPlaySelectedChapter()
+    {
+        transitionAnim.SetTrigger("End");
+        yield return new WaitForSeconds(1);
         if (sceneNames.Length > currentChapterIndex)
         {
             string targetScene = sceneNames[currentChapterIndex];
             
             SceneData.sceneToLoad = targetScene;
-            SceneManager.LoadScene("LoadingScreen");
+            SceneManager.LoadScene("Loading Screen New");
             
             Debug.Log("Membuka Scene: " + targetScene);
         }

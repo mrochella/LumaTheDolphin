@@ -6,10 +6,13 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Menu/MainMenu.unity
+    guid: 832d48d48a1264959984731df30e7ebc
+  - enabled: 1
     path: Assets/Scenes/Menu/StageMenu.unity
     guid: 5ec19415d90034f4392f1adb78438be2
-  - enabled: 1
-    path: Assets/Scenes/Menu/MenuTest.unity
+  - enabled: 0
+    path: Assets/Scenes/Old/MenuTest.unity
     guid: db099ad4fcac345a3aa0bb6227f9db72
   - enabled: 1
     path: Assets/Scenes/Old/Stage 1 Sound.unity
@@ -21,7 +24,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Old/Stage 2 Collectibles Megan.unity
     guid: d1639ac9d62db4a26a3cdbffb5a99fbb
   - enabled: 1
-    path: Assets/Scenes/Menu/LoadingScreen.unity
+    path: Assets/Scenes/Old/LoadingScreen.unity
     guid: 3f7c2bcd8d29d44048ed126769d67907
   - enabled: 1
     path: Assets/Scenes/Stage 1 Merging Nic.unity
