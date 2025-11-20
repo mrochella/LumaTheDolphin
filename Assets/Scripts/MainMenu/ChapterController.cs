@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 using System.Collections.Generic;
+using UnityEngine.SceneManagement;
 
 public class ChapterController : MonoBehaviour
 {
@@ -8,7 +9,10 @@ public class ChapterController : MonoBehaviour
     public List<RectTransform> chapterItems;
     public RectTransform container;
     
-    [Header("Pengaturan")]
+    [Header("Pengaturan Scene")]
+    public string[] sceneNames; 
+
+    [Header("Pengaturan Visual")]
     public float itemSpacing = 500f;
     public float centerScale = 1.2f;
     public float sideScale = 0.7f;
@@ -102,6 +106,23 @@ public class ChapterController : MonoBehaviour
             {
                 SelectPrevious();
             }
+        }
+    }
+
+    public void PlaySelectedChapter()
+    {
+        if (sceneNames.Length > currentChapterIndex)
+        {
+            string targetScene = sceneNames[currentChapterIndex];
+            
+            SceneData.sceneToLoad = targetScene;
+            SceneManager.LoadScene("LoadingScreen");
+            
+            Debug.Log("Membuka Scene: " + targetScene);
+        }
+        else
+        {
+            Debug.LogError("Nama Scene belum diisi di Inspector untuk index: " + currentChapterIndex);
         }
     }
 }

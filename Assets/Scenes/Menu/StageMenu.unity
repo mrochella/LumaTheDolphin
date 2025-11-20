@@ -270,6 +270,7 @@ GameObject:
   m_Component:
   - component: {fileID: 168601913}
   - component: {fileID: 168601914}
+  - component: {fileID: 168601915}
   m_Layer: 5
   m_Name: ChapterController
   m_TagString: Untagged
@@ -313,11 +314,30 @@ MonoBehaviour:
   - {fileID: 475831678}
   - {fileID: 1984300352}
   container: {fileID: 1209715207}
+  sceneNames:
+  - Stage 1 Merging Nic
+  - Stage 2 Merging Nic
   itemSpacing: 750
   centerScale: 1.2
   sideScale: 0.7
   lerpSpeed: 5
   swipeThreshold: 100
+--- !u!114 &168601915
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 168601912}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13a4d03d9d23e4844aa9cd73d023dd9f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StageSelectManager
+  gameScenes:
+  - Stage 1 Merging Nic
+  - Stage 2 Merging Nic
+  currentStageIndex: 0
 --- !u!1 &233238392
 GameObject:
   m_ObjectHideFlags: 0
@@ -1571,7 +1591,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1753433776}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 168601914}
+        m_TargetAssemblyTypeName: ChapterController, Assembly-CSharp
+        m_MethodName: PlaySelectedChapter
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &1854125719
 GameObject:
   m_ObjectHideFlags: 0
