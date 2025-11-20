@@ -9,12 +9,12 @@ public class MainMenuController : MonoBehaviour
     {
 
         SceneData.sceneToLoad = "Scene 1 Start";
-        SceneManager.LoadScene("LoadingScreen");
+        SceneManager.LoadScene("Loading Screen New");
     }
 
     public void PlayGameStage2()
     {
         SceneData.sceneToLoad = "Scene 2 Start";
-        SceneManager.LoadScene("LoadingScreen");
+        SceneManager.LoadScene("Loading Screen New");
     }
 }
