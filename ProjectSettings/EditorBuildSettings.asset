@@ -47,5 +47,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Video/Scene 2 End.unity
     guid: 82080d0a80fd040feb0459c13e18ed54
+  - enabled: 1
+    path: Assets/Scenes/Menu/Loading Screen New.unity
+    guid: d10ae49622c72444ea6d1117f5d1572a
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
