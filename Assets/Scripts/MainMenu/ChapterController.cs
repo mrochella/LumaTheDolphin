@@ -12,6 +12,7 @@ public class ChapterController : MonoBehaviour
     
     [Header("Pengaturan Scene")]
     public string[] sceneNames; 
+    public string mainMenuSceneName = "MainMenu";
 
     [Header("Pengaturan Visual")]
     public float itemSpacing = 500f;
@@ -115,6 +116,19 @@ public class ChapterController : MonoBehaviour
     public void PlaySelectedChapter()
     {
         StartCoroutine(StartPlaySelectedChapter());
+    }
+
+    public void BackToMainMenu()
+    {
+        StartCoroutine(StartBackToMainMenu());
+    }
+
+    IEnumerator StartBackToMainMenu()
+    {
+        transitionAnim.SetTrigger("End");
+        
+        yield return new WaitForSeconds(1f);
+        SceneManager.LoadScene(mainMenuSceneName);
     }
 
     IEnumerator StartPlaySelectedChapter()
