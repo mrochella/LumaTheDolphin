@@ -14,16 +14,16 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/Old/MenuTest.unity
     guid: db099ad4fcac345a3aa0bb6227f9db72
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Old/Stage 1 Sound.unity
     guid: 3499117bbee3d4b1c80a956df3315b75
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Old/Stage 1 Sound Nessa.unity
     guid: 94d918e0413b14529b384bc7acda97fc
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Old/Stage 2 Collectibles Megan.unity
     guid: d1639ac9d62db4a26a3cdbffb5a99fbb
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Old/LoadingScreen.unity
     guid: 3f7c2bcd8d29d44048ed126769d67907
   - enabled: 1
@@ -35,7 +35,7 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/Stage 2 Merging Nic 1.unity
     guid: 01637c225e8df492cb243d39d4ae772a
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Video/Try Cut Scene.unity
     guid: 958410740679a44f38f29c92ba7f9c44
   - enabled: 1
