@@ -57,6 +57,7 @@ public class PauseManager : MonoBehaviour
         
         // Leave this empty until you make your Main Menu scene.
         // Later, change to: SceneManager.LoadScene("MainMenu");
+        SceneManager.LoadScene("MainMenu");
         Debug.Log("Main Menu Button Clicked");
     }
 
