@@ -3,12 +3,14 @@ using UnityEngine.EventSystems;
 using System.Collections.Generic;
 using UnityEngine.SceneManagement;
 using System.Collections;
+using UnityEngine.UI;
 
 public class ChapterController : MonoBehaviour
 {
     [Header("Item Chapters")]
     public List<RectTransform> chapterItems;
     public RectTransform container;
+    public Button selectButton;
     
     [Header("Pengaturan Scene")]
     public string[] sceneNames; 
@@ -67,6 +69,12 @@ public class ChapterController : MonoBehaviour
                 glowEffect.SetActiveState(isSelected);
             }
         }
+
+        if (selectButton != null)
+        {
+            bool isChapterAvailable = currentChapterIndex < sceneNames.Length && !string.IsNullOrEmpty(sceneNames[currentChapterIndex]);
+            selectButton.interactable = isChapterAvailable;
+        }
     }
 
     public void SelectNext()
@@ -115,7 +123,14 @@ public class ChapterController : MonoBehaviour
 
     public void PlaySelectedChapter()
     {
-        StartCoroutine(StartPlaySelectedChapter());
+        if (currentChapterIndex < sceneNames.Length && !string.IsNullOrEmpty(sceneNames[currentChapterIndex]))
+        {
+            StartCoroutine(StartPlaySelectedChapter());
+        }
+        else
+        {
+            Debug.Log("This chapter is not yet available.");
+        }
     }
 
     public void BackToMainMenu()
