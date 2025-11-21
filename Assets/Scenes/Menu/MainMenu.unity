@@ -1168,11 +1168,10 @@ MonoBehaviour:
   dolphinAnimator: {fileID: 552330609}
   dolphinTransform: {fileID: 552330604}
   moveSpeed: 35
-  moveDuration: 1.4
+  moveDuration: 1.5
   fadePanel: {fileID: 85478411}
   fadeDuration: 2
   transitionAnim: {fileID: 51252398}
-  playButton: {fileID: 343002427}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
