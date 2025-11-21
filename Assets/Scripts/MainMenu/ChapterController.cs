@@ -2,15 +2,19 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using System.Collections.Generic;
 using UnityEngine.SceneManagement;
+using System.Collections;
+using UnityEngine.UI;
 
 public class ChapterController : MonoBehaviour
 {
     [Header("Item Chapters")]
     public List<RectTransform> chapterItems;
     public RectTransform container;
+    public Button selectButton;
     
     [Header("Pengaturan Scene")]
     public string[] sceneNames; 
+    public string mainMenuSceneName = "MainMenu";
 
     [Header("Pengaturan Visual")]
     public float itemSpacing = 500f;
@@ -18,6 +22,8 @@ public class ChapterController : MonoBehaviour
     public float sideScale = 0.7f;
     public float lerpSpeed = 5f;
     public float swipeThreshold = 100f;
+
+    [SerializeField] Animator transitionAnim;
 
     private int currentChapterIndex = 0;
     private Vector2 targetContainerPosition;
@@ -62,6 +68,12 @@ public class ChapterController : MonoBehaviour
             {
                 glowEffect.SetActiveState(isSelected);
             }
+        }
+
+        if (selectButton != null)
+        {
+            bool isChapterAvailable = currentChapterIndex < sceneNames.Length && !string.IsNullOrEmpty(sceneNames[currentChapterIndex]);
+            selectButton.interactable = isChapterAvailable;
         }
     }
 
@@ -111,12 +123,39 @@ public class ChapterController : MonoBehaviour
 
     public void PlaySelectedChapter()
     {
+        if (currentChapterIndex < sceneNames.Length && !string.IsNullOrEmpty(sceneNames[currentChapterIndex]))
+        {
+            StartCoroutine(StartPlaySelectedChapter());
+        }
+        else
+        {
+            Debug.Log("This chapter is not yet available.");
+        }
+    }
+
+    public void BackToMainMenu()
+    {
+        StartCoroutine(StartBackToMainMenu());
+    }
+
+    IEnumerator StartBackToMainMenu()
+    {
+        transitionAnim.SetTrigger("End");
+        
+        yield return new WaitForSeconds(1f);
+        SceneManager.LoadScene(mainMenuSceneName);
+    }
+
+    IEnumerator StartPlaySelectedChapter()
+    {
+        transitionAnim.SetTrigger("End");
+        yield return new WaitForSeconds(1);
         if (sceneNames.Length > currentChapterIndex)
         {
             string targetScene = sceneNames[currentChapterIndex];
             
             SceneData.sceneToLoad = targetScene;
-            SceneManager.LoadScene("LoadingScreen");
+            SceneManager.LoadScene("Loading Screen New");
             
             Debug.Log("Membuka Scene: " + targetScene);
         }

@@ -61996,6 +61996,7 @@ MonoBehaviour:
   tapTextOutlineColor: {r: 0, g: 0, b: 0, a: 1}
   tapTextOutlineWidth: 0.2
   openParticles: {fileID: 0}
+  isOpened: 0
   boxIndex: 2
   coinsRequiredToOpen: 20
   audioOnClose: {fileID: 0}
@@ -184273,6 +184274,7 @@ MonoBehaviour:
   tapTextOutlineColor: {r: 0, g: 0, b: 0, a: 1}
   tapTextOutlineWidth: 0
   openParticles: {fileID: 0}
+  isOpened: 0
   boxIndex: 1
   coinsRequiredToOpen: 10
   audioOnClose: {fileID: 8300000, guid: c46ca803cae104414af5402461dcf7f6, type: 3}
@@ -205259,7 +205261,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 0.6666667}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.8235294}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1

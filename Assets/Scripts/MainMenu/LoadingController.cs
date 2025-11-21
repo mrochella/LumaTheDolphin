@@ -6,6 +6,7 @@ using UnityEngine.UI;
 public class LoadingController : MonoBehaviour
 {
     public Slider progressBar;
+    [SerializeField] private Animator transitionAnim;
 
     public float loadingSpeed = 0.5f;
 
@@ -40,11 +41,17 @@ public class LoadingController : MonoBehaviour
 
             if (targetProgress >= 1f && Mathf.Approximately(progressBar.value, 1f))
             {
+                transitionAnim.SetTrigger("End");
                 yield return new WaitForSeconds(1f);
                 operation.allowSceneActivation = true;
             }
-
+            
             yield return null;
         }
     }
+
+    // void Update()
+    // {
+    //     progressBar.value = Mathf.MoveTowards(progressBar.value, 1, 0.1f * Time.deltaTime);
+    // }
 }
