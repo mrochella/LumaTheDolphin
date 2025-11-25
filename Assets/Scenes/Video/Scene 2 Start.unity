@@ -443,8 +443,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4287648097
+  m_fontColor: {r: 0.38039216, g: 0.31764707, b: 0.5647059, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -642,7 +642,7 @@ VideoPlayer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1117272573}
   m_Enabled: 1
-  m_VideoClip: {fileID: 32900000, guid: f1180175c7dff47cf9cc7dc3e60af3cf, type: 3}
+  m_VideoClip: {fileID: 32900000, guid: 772dcb96a727b44a990249d1067be2a4, type: 3}
   m_TargetCameraAlpha: 1
   m_TargetCamera3DLayout: 0
   m_TargetCamera: {fileID: 1819351976}
