@@ -226015,6 +226015,18 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -372
       objectReference: {fileID: 0}
+    - target: {fileID: 4767562454440191634, guid: 360fdbd10f3df4329b0785e22ebef40f, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4767562454440191634, guid: 360fdbd10f3df4329b0785e22ebef40f, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 2556
+      objectReference: {fileID: 0}
+    - target: {fileID: 4767562454440191634, guid: 360fdbd10f3df4329b0785e22ebef40f, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1179
+      objectReference: {fileID: 0}
     - target: {fileID: 8953039623676445170, guid: 360fdbd10f3df4329b0785e22ebef40f, type: 3}
       propertyPath: m_IsActive
       value: 0
