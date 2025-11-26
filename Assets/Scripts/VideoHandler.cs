@@ -46,8 +46,10 @@ public class VideoHandler : MonoBehaviour
 
     private void OnVideoFinished(VideoPlayer vp)
     {
-        if (nextButton != null)
-            nextButton.SetActive(true);
+        // if (nextButton != null)
+        //     nextButton.SetActive(true);
+
+        GoToNextScene();
     }
 
     public void GoToNextScene()
