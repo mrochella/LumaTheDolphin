@@ -44,7 +44,6 @@ public class SmokePattern : MonoBehaviour
             return;
         }
 
-        // Pastikan semua collider nonaktif di awal
         foreach (Collider2D col in smokeColliders)
         {
             if (col != null)
@@ -58,7 +57,6 @@ public class SmokePattern : MonoBehaviour
 
     void Update()
     {
-        // Bagian ini (fade out partikel) tidak perlu diubah, bisa tetap ada.
         if (smokeSystem == null) return;
 
         ParticleSystem.Particle[] particles = new ParticleSystem.Particle[smokeSystem.main.maxParticles];
@@ -79,15 +77,11 @@ public class SmokePattern : MonoBehaviour
     {
         while (true)
         {
-            // --- FASE AKTIVASI ---
-            smokeEmission.rateOverTime = 40f; // Mulai semburkan asap
-            yield return StartCoroutine(ActivateColliders()); // Aktifkan collider satu per satu
+            smokeEmission.rateOverTime = 40f; 
+            yield return StartCoroutine(ActivateColliders()); 
 
-            // --- FASE DEAKTIVASI ---
-            smokeEmission.rateOverTime = 0f; // Berhenti semburkan asap
-            yield return StartCoroutine(DeactivateColliders()); // Nonaktifkan collider satu per satu
+            smokeEmission.rateOverTime = 0f; 
 
-            // --- FASE JEDA ---
             yield return new WaitForSeconds(timeBetweenCycles);
         }
     }
@@ -96,7 +90,6 @@ public class SmokePattern : MonoBehaviour
     {
         if (smokeColliders.Length == 0) yield break;
 
-        // Hitung waktu jeda antar aktivasi collider
         float timePerCollider = smokeDuration / smokeColliders.Length;
 
         for (int i = 0; i < smokeColliders.Length; i++)
@@ -113,7 +106,6 @@ public class SmokePattern : MonoBehaviour
     {
         if (smokeColliders.Length == 0) yield break;
 
-        // Hitung waktu jeda antar penonaktifan collider
         float timePerCollider = dissipationDuration / smokeColliders.Length;
 
         for (int i = 0; i < smokeColliders.Length; i++)

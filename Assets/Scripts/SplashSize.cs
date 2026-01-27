@@ -12,19 +12,15 @@ public class SplashSize : MonoBehaviour
 
     private void Awake()
     {
-        // Ambil ParticleSystem di object ini
         ParticleSystem ps = GetComponent<ParticleSystem>();
 
-        // Ambil module SizeOverLifetime
         var sizeOverLifetime = ps.sizeOverLifetime;
         sizeOverLifetime.enabled = true;
 
-        // Buat curve
         AnimationCurve curve = new AnimationCurve();
         curve.AddKey(0f, peakValue); 
         curve.AddKey(0.5f, 0f);             
 
-        // Set curve ke SizeOverLifetime
         sizeOverLifetime.size = new ParticleSystem.MinMaxCurve(sizeMultiplier, curve);
     }
 }

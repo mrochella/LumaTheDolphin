@@ -49,9 +49,4 @@ public class LoadingController : MonoBehaviour
             yield return null;
         }
     }
-
-    // void Update()
-    // {
-    //     progressBar.value = Mathf.MoveTowards(progressBar.value, 1, 0.1f * Time.deltaTime);
-    // }
 }

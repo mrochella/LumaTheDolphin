@@ -6,10 +6,10 @@ using UnityEngine.Rendering.Universal;
 public class CatcherLightEffect : MonoBehaviour
 {
     [Header("Blink Settings")]
-    [SerializeField] private Color caughtColor = Color.red; // Warna saat menangkap
-    [SerializeField] private float blinkIntensity = 5f;     // Intensitas saat berkedip
-    [SerializeField] private int blinkCount = 3;            // Jumlah kedipan
-    [SerializeField] private float blinkDuration = 0.1f;    // Durasi satu kedipan (on/off)
+    [SerializeField] private Color caughtColor = Color.red; 
+    [SerializeField] private float blinkIntensity = 5f;    
+    [SerializeField] private int blinkCount = 3;          
+    [SerializeField] private float blinkDuration = 0.1f;    
 
     private Light2D spotLight;
     private Color originalColor;

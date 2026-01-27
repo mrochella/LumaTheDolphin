@@ -3,19 +3,16 @@ using System.Runtime.InteropServices;
 
 public static class HapticManager
 {
-    // --- iOS INTERFACE ---
 #if UNITY_IOS && !UNITY_EDITOR
     [DllImport("__Internal")]
-    private static extern void _PlayTapticImpact(int style); // 0=Light, 1=Medium, 2=Heavy
+    private static extern void _PlayTapticImpact(int style);
 
     [DllImport("__Internal")]
-    private static extern void _PlayTapticNotification(int type); // 0=Success, 1=Warning, 2=Error
+    private static extern void _PlayTapticNotification(int type);
 
     [DllImport("__Internal")]
     private static extern void _PlayTapticSelection();
 #endif
-
-    // --- PUBLIC METHODS ---
 
     public static void LightImpact()
     {
@@ -83,16 +80,12 @@ public static class HapticManager
 #if UNITY_IOS && !UNITY_EDITOR
         _PlayTapticSelection();
 #else
-        // Using Log specifically for selection can spam the console, uncomment if needed
-        // Debug.Log("[Haptic] Selection Tick");
 #endif
     }
 
     // --- HELPER ---
     private static bool CanVibrate()
     {
-        // You can hook this up to your PlayerPrefs later to allow users to toggle haptics off
-        // Example: return PlayerPrefs.GetInt("HapticsEnabled", 1) == 1;
         return true; 
     }
 }

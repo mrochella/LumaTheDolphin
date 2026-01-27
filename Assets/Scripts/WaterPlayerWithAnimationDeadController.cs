@@ -172,7 +172,6 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
     {
         if (isDead) return;
         
-        // 1. Check if we hit the water layer
         if (((1 << other.gameObject.layer) & waterMask) != 0)
         {
             if(isFromAir) {
@@ -189,7 +188,6 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
             nextJumpTime -= jumpCoolDown;
         }
 
-        // 2. Check for Tutorials
         if (other.CompareTag("HidingSpot"))
         {
             if (!hasNotifiedFirstHide)
@@ -203,7 +201,6 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
             }
         }
 
-        // 3. Check for Death
         if (other.CompareTag("Net"))
         {
             StartDeathSequence("Net");
@@ -231,12 +228,10 @@ public class WaterPlayerWithAnimationDeadController : MonoBehaviour
     {
         if (isDead || isImmune) return;
 
-        // HapticManager.HeavyImpact(); 
         HapticManager.Error();
 
         isDead = true;
         AudioManager.instance.Play(collisionSFX, 0.9f);
-        // AudioManager.instance.Play(heartCollisionSFX, 3f);
 
         rb.linearVelocity = Vector2.zero;
         rb.isKinematic = true;

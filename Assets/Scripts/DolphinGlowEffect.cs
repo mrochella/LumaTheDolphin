@@ -5,7 +5,6 @@ public class DolphinSpriteGlow : MonoBehaviour
     [Header("Glow Sprite Settings")]
     [SerializeField] private Sprite glowSprite;
     [SerializeField] private Color glowColor = new Color(0f, 1f, 1f, 0.5f);
-    // [SerializeField] private Color glowColor = new Color(0f, 1f, 1f, 0.25f);
     [SerializeField] private float glowSize = 3f;
     [SerializeField] private bool enablePulse = true;
     [SerializeField] private float pulseSpeed = 2f;
@@ -28,44 +27,35 @@ public class DolphinSpriteGlow : MonoBehaviour
 
     void CreateGlowSprite()
     {
-        // Create glow object
         glowObject = new GameObject("DolphinGlow");
         glowObject.transform.SetParent(transform);
         glowObject.transform.localPosition = Vector3.zero;
         glowObject.transform.localRotation = Quaternion.identity;
         
-        // Add sprite renderer
         glowRenderer = glowObject.AddComponent<SpriteRenderer>();
         
-        // If no sprite assigned, create a simple circle
         if (glowSprite != null)
         {
             glowRenderer.sprite = glowSprite;
         }
         else
         {
-            // Try to find a circle sprite in resources
             glowRenderer.sprite = CreateCircleSprite();
         }
         
-        // Setup material with additive blending
         Material glowMat = new Material(Shader.Find("Sprites/Default"));
         glowMat.color = glowColor;
         glowRenderer.material = glowMat;
         
-        // Set sorting - try to match dolphin's layer
-        // Start with order 0, adjust if needed
         glowRenderer.sortingLayerName = "Default";
         glowRenderer.sortingOrder = -1;
 
-        // Set scale
         glowObject.transform.localScale = new Vector3(glowSize * 2f, glowSize, glowSize);
         baseScale = glowObject.transform.localScale;
     }
 
     Sprite CreateCircleSprite()
     {
-        // Create a simple circle texture
         int size = 40;
         Texture2D tex = new Texture2D(size, size);
         Color[] pixels = new Color[size * size];
@@ -111,14 +101,12 @@ public class DolphinSpriteGlow : MonoBehaviour
             float pulse = 1f + Mathf.Sin(Time.time * pulseSpeed) * pulseAmount;
             glowObject.transform.localScale = baseScale * pulse;
             
-            // Also pulse the alpha
             Color currentColor = glowColor;
             currentColor.a = glowColor.a * (0.7f + pulse * 0.3f);
             glowRenderer.color = currentColor;
         }
     }
 
-    // Public control methods
     public void SetGlowColor(Color color)
     {
         glowColor = color;

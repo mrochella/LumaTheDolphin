@@ -5,12 +5,12 @@ using UnityEngine.EventSystems;
 public class JumpArea : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
 {
     [Header("Floating Jump Visual")]
-    [SerializeField] private RectTransform jumpVisual;          // Ikon yang nongol di jempol
+    [SerializeField] private RectTransform jumpVisual; 
     [SerializeField] private Color normalColor = Color.white;
     [SerializeField] private Color pressedColor = new Color(0.8f, 0.8f, 0.8f, 1f);
 
-    private RectTransform areaRect;     // RectTransform area klik (this)
-    private Image visualImage;          // Image di jumpVisual
+    private RectTransform areaRect;     
+    private Image visualImage;        
     private bool isPressed = false;
     private bool jumpTriggered = false;
 
@@ -18,21 +18,19 @@ public class JumpArea : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
     {
         areaRect = transform as RectTransform;
 
-        // Pastikan area bisa nangkep tap: butuh Image + raycastTarget
         var areaImage = GetComponent<Image>();
         if (areaImage == null)
             areaImage = gameObject.AddComponent<Image>();
 
         var c = areaImage.color;
-        c.a = 0f; // transparan tapi tetap ada komponen Image
+        c.a = 0f; 
         areaImage.color = c;
         areaImage.raycastTarget = true;
 
-        // Setup visual
         if (jumpVisual != null)
         {
             visualImage = jumpVisual.GetComponent<Image>();
-            jumpVisual.gameObject.SetActive(false);    // sembunyikan di awal
+            jumpVisual.gameObject.SetActive(false); 
 
             if (visualImage != null)
                 visualImage.color = normalColor;
@@ -43,7 +41,6 @@ public class JumpArea : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
     {
         if (jumpVisual != null && areaRect != null)
         {
-            // Konversi posisi tap (screen) ke lokal di dalam areaRect
             Vector2 localPoint;
             if (RectTransformUtility.ScreenPointToLocalPointInRectangle(
                     areaRect,
@@ -51,7 +48,6 @@ public class JumpArea : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
                     eventData.pressEventCamera,
                     out localPoint))
             {
-                // Taruh ikon tepat di posisi tap
                 jumpVisual.anchoredPosition = localPoint;
             }
 
@@ -62,7 +58,7 @@ public class JumpArea : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
         }
 
         isPressed = true;
-        jumpTriggered = true;  // Kayak GetKeyDown
+        jumpTriggered = true; 
     }
 
     public void OnPointerUp(PointerEventData eventData)
@@ -77,10 +73,6 @@ public class JumpArea : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
                 visualImage.color = normalColor;
         }
     }
-
-    /// <summary>
-    /// Sekali per tap (kayak Input.GetKeyDown)
-    /// </summary>
     public bool GetJumpPressed()
     {
         if (jumpTriggered)
@@ -90,10 +82,6 @@ public class JumpArea : MonoBehaviour, IPointerDownHandler, IPointerUpHandler
         }
         return false;
     }
-
-    /// <summary>
-    /// True selama tombol ditahan (kayak Input.GetKey)
-    /// </summary>
     public bool IsPressed()
     {
         return isPressed;

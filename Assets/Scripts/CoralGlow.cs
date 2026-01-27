@@ -37,20 +37,6 @@ public class CoralGlow : MonoBehaviour
         SetGlowActive(false);
     }
 
-    // public void SetGlowActive(bool active)
-    // {
-    //     if (spriteGlowComponent == null)
-    //     {
-    //         Debug.LogWarning("CoralGlow: Cannot set glow - component is null");
-    //         return;
-    //     }
-
-    //     isGlowing = active;
-    //     spriteGlowComponent.enabled = active;
-
-    //     Debug.Log($"[{Time.time:F2}] CoralGlow: Glow set to {active} on {gameObject.name}, enabled: {spriteGlowComponent.enabled}");
-    // }
-
     public void SetGlowActive(bool active)
     {
         if (spriteGlowComponent == null)
@@ -61,12 +47,10 @@ public class CoralGlow : MonoBehaviour
 
         isGlowing = active;
 
-        // Force shader refresh by changing key properties
         spriteGlowComponent.GlowBrightness = active ? 1f : 0f;
         spriteGlowComponent.OutlineWidth = (int)(active ? 1f : 0f);
         spriteGlowComponent.enabled = active;
 
-        // Force material property block update (extra safety for Metal/iOS)
         var renderer = spriteGlowComponent.Renderer;
         if (renderer != null)
         {
@@ -89,14 +73,12 @@ public class CoralGlow : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            // 🔎 Find the tutorial manager in the scene
             TutorialManager tutorial = FindFirstObjectByType<TutorialManager>();
             if (tutorial != null)
             {
                 tutorial.OnPlayerHidden(gameObject);
             }
 
-            // Immediately stop glowing
             SetGlowActive(false);
 
             Debug.Log($"Player hid in {gameObject.name} - notified TutorialManager");

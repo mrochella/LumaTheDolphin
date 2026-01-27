@@ -24,21 +24,17 @@ public class NetAnimationTiming : MonoBehaviour
             return;
         }
 
-        // Ambil state aktif layer 0 (biasanya default idle/run dsb)
         AnimatorStateInfo state = anim.GetCurrentAnimatorStateInfo(0);
         currentStateHash = state.fullPathHash;
 
-        // Mulai dari posisi offset yang ditentukan
         anim.Play(currentStateHash, 0, animationOffset);
         anim.speed = animationSpeed;
 
-        // Terapkan langsung perubahan pada frame pertama
         anim.Update(0);
     }
 
     void Update()
     {
-        // Kalau clip tidak di-loop, paksa ulang saat selesai
         AnimatorStateInfo state = anim.GetCurrentAnimatorStateInfo(0);
         if (state.normalizedTime > 1f && !state.loop)
         {
@@ -46,7 +42,6 @@ public class NetAnimationTiming : MonoBehaviour
         }
     }
 
-    // Fungsi publik supaya bisa diatur dari script lain
     public void SetTiming(float offset, float speed)
     {
         animationOffset = Mathf.Repeat(offset, 1f);

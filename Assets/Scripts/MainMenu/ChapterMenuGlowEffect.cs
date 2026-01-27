@@ -112,7 +112,6 @@ public class ChapterMenuGlowEffect : MonoBehaviour
         }
     }
 
-    // --- MODIFIED METHODS ---
 
     public void SetActiveState(bool isActive)
     {
@@ -122,10 +121,8 @@ public class ChapterMenuGlowEffect : MonoBehaviour
 
     public void EnableGlow()
     {
-        // Nyalakan Glow
         if (glowObject != null) glowObject.SetActive(true);
         
-        // Nyalakan Teks/Konten lain
         foreach(var obj in contentsToToggle)
         {
             if(obj != null) obj.SetActive(true);
@@ -134,17 +131,14 @@ public class ChapterMenuGlowEffect : MonoBehaviour
 
     public void DisableGlow()
     {
-        // Matikan Glow
         if (glowObject != null) glowObject.SetActive(false);
 
-        // Matikan Teks/Konten lain
         foreach(var obj in contentsToToggle)
         {
             if(obj != null) obj.SetActive(false);
         }
     }
 
-    // Helper methods sisa
     public void SetGlowColor(Color color)
     {
         glowColor = color;

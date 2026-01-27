@@ -27,7 +27,6 @@ public class CoinScript : MonoBehaviour
             coinManager.ChangeCoins(value);
             AudioManager.instance.Play(collectCoinSFX, 0.4f);
 
-            // Notify tutorial manager if this is a tutorial coin
             if (isTutorialCoin)
             {
                 TutorialManager tutorialManager = FindObjectOfType<TutorialManager>();

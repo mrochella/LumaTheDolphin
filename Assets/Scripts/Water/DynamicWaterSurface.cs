@@ -7,7 +7,7 @@ public class DynamicWaterSurface : MonoBehaviour
     [Header("Water Dimensions")]
     [SerializeField] private float width = 10f;
     [SerializeField] private float height = 5f;
-    [SerializeField] private int segments = 50; // Higher = smoother waves
+    [SerializeField] private int segments = 50; 
 
     [Header("Wave Settings")]
     [SerializeField] private float waveSpeed = 1f;
@@ -31,19 +31,8 @@ public class DynamicWaterSurface : MonoBehaviour
         SetupMaterial();
     }
 
-    // void OnEnable()
-    // {
-    //     // Regenerate mesh when component is enabled (including in Edit Mode)
-    //     if (meshFilter == null)
-    //     {
-    //         GenerateWaterMesh();
-    //         SetupMaterial();
-    //     }
-    // }
-
     void Update()
     {
-        // Update shader parameters each frame (works in Edit Mode too)
         if (waterMaterial != null)
         {
             float currentTime;
@@ -120,11 +109,9 @@ public class DynamicWaterSurface : MonoBehaviour
     {
         meshRenderer = GetComponent<MeshRenderer>();
 
-        // Create material with the water shader
         Shader waterShader = Shader.Find("Custom/DynamicWater");
         if (waterShader != null)
         {
-            // In Edit Mode, reuse existing material if available
             if (!Application.isPlaying && meshRenderer.sharedMaterial != null
                 && meshRenderer.sharedMaterial.shader == waterShader)
             {

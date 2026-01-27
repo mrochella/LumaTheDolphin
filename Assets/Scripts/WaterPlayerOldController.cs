@@ -135,7 +135,6 @@ public class WaterPlayerOldController : MonoBehaviour
         float target = Mathf.Atan2(v.y, v.x) * Mathf.Rad2Deg;
         var targetQ = Quaternion.Euler(0, 0, target);
 
-        // Kecepatan rotasi konstan (linear), enak untuk timing
         transform.rotation = Quaternion.RotateTowards(
             transform.rotation,
             targetQ,
@@ -145,7 +144,6 @@ public class WaterPlayerOldController : MonoBehaviour
 
     void UpdateSpriteDirection()
     {
-        // Right jika cos(z) >= 0  → kuadran I & IV
         bool right = Mathf.Cos(transform.eulerAngles.z * Mathf.Deg2Rad) >= 0f;
         if (right != facingRight)
         {

@@ -26,7 +26,6 @@ public class WaterWave : MonoBehaviour
     {
         meshFilter = GetComponent<MeshFilter>();
         
-        // Cek jika mesh sudah ada, gunakan lagi
         waterMesh = meshFilter.sharedMesh;
         if (waterMesh == null)
         {
@@ -35,7 +34,6 @@ public class WaterWave : MonoBehaviour
             meshFilter.mesh = waterMesh;
         }
 
-        // Create vertices
         Vector3[] vertices = new Vector3[(segments + 1) * 2];
         Vector2[] uvs = new Vector2[vertices.Length];
 
@@ -53,7 +51,6 @@ public class WaterWave : MonoBehaviour
             uvs[i * 2 + 1] = new Vector2(t, 0); // UV.y = 0
         }
 
-        // Create triangles
         int[] triangles = new int[segments * 6];
         for (int i = 0; i < segments; i++)
         {
@@ -69,7 +66,7 @@ public class WaterWave : MonoBehaviour
             triangles[triIndex + 5] = baseIndex + 3;
         }
 
-        waterMesh.Clear(); // Hapus data lama sebelum assign baru
+        waterMesh.Clear();
         waterMesh.vertices = vertices;
         waterMesh.uv = uvs;
         waterMesh.triangles = triangles;

@@ -72,7 +72,6 @@ public class DetectCatcherOld : MonoBehaviour
             Vector2 localPointWithOffset = point + offset;
             Vector2 worldPoint = transform.TransformPoint(localPointWithOffset);
             
-            // Cek apakah point ini di dalam hiding spot
             bool pointIsHidden = false;
             foreach (HidingSpot spot in currentHidingSpots)
             {
@@ -83,18 +82,17 @@ public class DetectCatcherOld : MonoBehaviour
                 }
             }
             
-            // Jika point TIDAK hidden, cek apakah di dalam catcher
             if (!pointIsHidden)
             {
                 if (catcherCollider.OverlapPoint(worldPoint))
                 {
                     Debug.Log("Found exposed vertex in catcher area!");
-                    return true; // TERTANGKAP! Ada vertex yang exposed dan di dalam catcher
+                    return true;
                 }
             }
         }
         
-        return false; // Semua vertex yang di dalam catcher area sudah hidden
+        return false; 
     }
     
     void CheckIfFullyHidden()
@@ -105,7 +103,6 @@ public class DetectCatcherOld : MonoBehaviour
             return;
         }
         
-        // Cek apakah SEMUA vertex player ada di dalam SALAH SATU hiding spot
         Vector2[] points = playerCollider.points;
         Vector2 offset = playerCollider.offset;
 
@@ -116,7 +113,6 @@ public class DetectCatcherOld : MonoBehaviour
 
             bool pointIsInAnySpot = false;
 
-            // Cek apakah point ini ada di SALAH SATU hiding spot
             foreach (HidingSpot spot in currentHidingSpots)
             {
                 if (spot.ContainsPoint(worldPoint))
@@ -126,7 +122,6 @@ public class DetectCatcherOld : MonoBehaviour
                 }
             }
 
-            // Kalau ada 1 point yang tidak di dalam semua hiding spot, berarti tidak bersembunyi
             if (!pointIsInAnySpot)
             {
                 isHiding = false;
@@ -144,7 +139,7 @@ public class DetectCatcherOld : MonoBehaviour
                 TutorialManager tutManager = FindObjectOfType<TutorialManager>();
                 if (tutManager != null)
                 {
-                    tutManager.OnPlayerHidden(spot.gameObject); // pass the actual coral
+                    tutManager.OnPlayerHidden(spot.gameObject); 
                 }
             }
         }

@@ -19,11 +19,9 @@ public class GlowPulse : MonoBehaviour
     
     void Update()
     {
-        // Pulse scale
         float scale = Mathf.Lerp(minScale, maxScale, (Mathf.Sin(Time.time * pulseSpeed) + 1f) / 2f);
         transform.localScale = originalScale * scale;
         
-        // Pulse alpha
         Color color = spriteRenderer.color;
         color.a = Mathf.Lerp(minAlpha, maxAlpha, (Mathf.Sin(Time.time * pulseSpeed) + 1f) / 2f);
         spriteRenderer.color = color;
@@ -31,7 +29,6 @@ public class GlowPulse : MonoBehaviour
     
     void OnDisable()
     {
-        // Reset when disabled
         if (spriteRenderer != null)
         {
             Color color = spriteRenderer.color;

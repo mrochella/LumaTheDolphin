@@ -6,15 +6,15 @@ public class FollowPlayerXY : MonoBehaviour
     public Transform playerTransform;
 
     [Header("Follow Settings")]
-    public float moveSpeed = 1000f; // Seberapa cepat kamera mengejar target
+    public float moveSpeed = 1000f; 
 
     [Header("X Clamp")]
-    public float minX = 0f;       // Batas paling kiri kamera
-    public float maxX = 300f;     // Batas paling kanan kamera
+    public float minX = 0f;   
+    public float maxX = 300f;     
 
     [Header("Y Clamp")]
-    public float minY = 0f;       // Batas paling bawah kamera
-    public float maxY = 50f;      // Batas paling atas kamera
+    public float minY = 0f;       
+    public float maxY = 50f;      
 
     [Header("Z / Depth Lock")]
     public float cameraZPosition = -10f;
@@ -23,13 +23,11 @@ public class FollowPlayerXY : MonoBehaviour
 
     private void Awake()
     {
-        // Inisialisasi logic helper untuk clamping
         logic = new FollowPlayerXYLogic();
     }
 
     private void Start()
     {
-        // Set posisi awal kamera berdasarkan posisi player yang sudah di-clamp
         transform.position = logic.CalculateClampedPosition(
             playerTransform.position,
             minX, maxX,
@@ -40,7 +38,6 @@ public class FollowPlayerXY : MonoBehaviour
 
     private void LateUpdate()
     {
-        // Hitung posisi target kamera (dengan clamp)
         Vector3 targetPosition = logic.CalculateClampedPosition(
             playerTransform.position,
             minX, maxX,
@@ -48,7 +45,6 @@ public class FollowPlayerXY : MonoBehaviour
             cameraZPosition
         );
 
-        // Gerakkan kamera mendekati target posisi
         transform.position = Vector3.MoveTowards(
             transform.position,
             targetPosition,

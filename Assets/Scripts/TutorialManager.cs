@@ -76,7 +76,6 @@ public class TutorialManager : MonoBehaviour
     private Coroutine currentTextCoroutine;
     void Start()
     {
-        // Get RectTransform if not assigned
         if (tutorialText != null && tutorialTextRect == null)
         {
             tutorialTextRect = tutorialText.GetComponent<RectTransform>();
@@ -86,7 +85,6 @@ public class TutorialManager : MonoBehaviour
         checkpointReached = false;
         checkpoint2Reached = false;
 
-        // Initialize arrays
         boxMarkersGlowing = new bool[targetBoxIndices.Length];
         glowPulseCoroutines = new Coroutine[targetBoxIndices.Length];
 
@@ -112,82 +110,65 @@ public class TutorialManager : MonoBehaviour
         }
 
         SetupCheckpoints();
-        // Start the main, single coroutine that controls the flow
+
         StartCoroutine(TutorialFlow());
     }
 
-    // --- MAIN TUTORIAL FLOW COROUTINE ---
     IEnumerator TutorialFlow()
     {
         currentState = TutorialState.DelayStart;
         yield return new WaitForSeconds(1f);
         Debug.Log(">>> TUTORIAL DELAY COMPLETE, STARTING FLOW <<<");
 
-        // === STEP 1: AVOID THE LIGHT ===
         currentState = TutorialState.Step1_AvoidLight;
         Debug.Log("▶▶▶ STARTING STEP 1: Avoid Light ◀◀◀");
         
-        // Start showing text
         currentTextCoroutine = StartCoroutine(ShowText(message1, step1Anchor, step1Offset));
         
-        // WAIT for Checkpoint 1 to be reached
         yield return new WaitUntil(() => checkpointReached);
         
-        // Clean up current step (hide text)
         HideText(); 
         Debug.Log("Step 1 complete, transitioning to Step 2.");
 
-        // === STEP 2: USE HIDING SPOT ===
         currentState = TutorialState.Step2_UseHidingSpot;
         Debug.Log("▶▶▶ STARTING STEP 2: Use Hiding Spot ◀◀◀");
 
-        // Start effects for this step
         StartCoralBlinking(); 
         currentTextCoroutine = StartCoroutine(ShowText(message2, step2Anchor, step2Offset));
 
-        // WAIT for Checkpoint 2 to be reached
         yield return new WaitUntil(() => checkpoint2Reached);
         
-        // Clean up current step (stop effects and hide text)
         StopCoralBlinking();
         HideText();
         Debug.Log("Step 2 complete, transitioning to Step 3.");
 
-
-        // === STEP 3: COLLECT COINS ===
         currentState = TutorialState.Step3_CollectCoins;
         Debug.Log("▶▶▶ STARTING STEP 3: Collect Coins ◀◀◀");
         
         StartCoinCollection();
         currentTextCoroutine = StartCoroutine(ShowText(message3, step3Anchor, step3Offset));
         
-        // WAIT for all coins to be collected
         yield return new WaitUntil(() => coinsCollected >= totalTutorialCoins);
         
-        // Clean up current step (stop effects and hide text)
         StopCoinCollection();
         HideText();
         Debug.Log("Step 3 complete, transitioning to Step 4.");
 
 
-        // === STEP 4: FINAL MESSAGE ===
         currentState = TutorialState.Step4_FinalMessage;
         Debug.Log("▶▶▶ STARTING STEP 4: Final Message ◀◀◀");
 
         StartAllBoxMarkersGlow();
         
-        // This is the one step with a fixed duration
         yield return StartCoroutine(ShowTextForDuration(message4, message4DisplayTime, step4Anchor, step4Offset));
         
         StopAllBoxMarkersGlow();
 
-        // === TUTORIAL COMPLETE ===
         currentState = TutorialState.Complete;
         Debug.Log("TUTORIAL COMPLETE!");
         NotifyTutorialComplete();
     }
     
-    // --- TEXT UTILITIES ---
     IEnumerator ShowText(string message, TextAnchorPreset anchor, Vector2 offset)
     {
         if (tutorialText != null)
@@ -196,10 +177,9 @@ public class TutorialManager : MonoBehaviour
             tutorialText.text = message;
             tutorialText.gameObject.SetActive(true);
         }
-        yield return null; // Coroutine finishes immediately after displaying text
+        yield return null; 
     }
 
-    // Used only for the final, timed message
     IEnumerator ShowTextForDuration(string message, float duration, TextAnchorPreset anchor, Vector2 offset)
     {
         if (tutorialText != null)
@@ -212,7 +192,6 @@ public class TutorialManager : MonoBehaviour
         }
     }
     
-    // Cleanly hides the current text message
     private void HideText()
     {
         if (currentTextCoroutine != null)
@@ -223,9 +202,7 @@ public class TutorialManager : MonoBehaviour
         if (tutorialText != null)
             tutorialText.gameObject.SetActive(false);
     }
-    
-    // --- STEP 2 LOGIC ---
-    
+        
     private void StartCoralBlinking()
     {
         CoralGlow coralBottom = hidingSpot_bottom2?.GetComponent<CoralGlow>();
@@ -267,7 +244,6 @@ public class TutorialManager : MonoBehaviour
 
     IEnumerator BlinkCoralGlow(CoralGlow coralGlow)
     {
-        // Loop while we are in the correct state
         while (currentState == TutorialState.Step2_UseHidingSpot)
         {
             coralGlow.SetGlowActive(true);
@@ -277,8 +253,6 @@ public class TutorialManager : MonoBehaviour
         }
     }
     
-    // --- STEP 3 LOGIC ---
-
     private void StartCoinCollection()
     {
         if (tutorialCoins == null) return;
@@ -334,12 +308,10 @@ public class TutorialManager : MonoBehaviour
         if (checkpointNumber == 1 && currentState == TutorialState.Step1_AvoidLight && !checkpointReached)
         {
             checkpointReached = true;
-            // The main TutorialFlow will handle the transition and cleanup
         }
         else if (checkpointNumber == 2 && currentState == TutorialState.Step2_UseHidingSpot && !checkpoint2Reached)
         {
             checkpoint2Reached = true;
-            // The main TutorialFlow will handle the transition and cleanup
         }
     }
 
@@ -347,12 +319,10 @@ public class TutorialManager : MonoBehaviour
     {
         if (currentState != TutorialState.Step2_UseHidingSpot) return;
 
-        // Clean up the glow for the specific coral that was used
         var coralGlow = hiddenCoral.GetComponent<CoralGlow>();
         if (coralGlow != null)
             coralGlow.SetGlowActive(false);
 
-        // Stop the coroutine for the specific coral that was used
         if (hiddenCoral == hidingSpot_bottom2)
         {
             coral1Hidden = true;
@@ -382,7 +352,6 @@ public class TutorialManager : MonoBehaviour
     {
         if (currentState != TutorialState.Step3_CollectCoins) return;
 
-        // Stop the blink coroutine for the collected coin
         if (collectedCoin != null && tutorialCoins != null)
         {
             for (int i = 0; i < tutorialCoins.Length; i++)
@@ -406,8 +375,6 @@ public class TutorialManager : MonoBehaviour
 
         coinsCollected++;
         Debug.Log($"Tutorial coin collected! ({coinsCollected}/{totalTutorialCoins})");
-
-        // The main TutorialFlow will handle the transition when coinsCollected is >= totalTutorialCoins
     }
 
     private void SetTextPositionWithAnchor(TextAnchorPreset preset, Vector2 offset)
@@ -608,7 +575,7 @@ public class TutorialManager : MonoBehaviour
 
     private void NotifyTutorialComplete()
     {
-        // Add your game manager notification here
+        
     }
 
     public bool IsTutorialComplete()

@@ -41,14 +41,10 @@ public class VideoHandler : MonoBehaviour
     {
         blackScreen.SetActive(false);
         videoPlayer.Play();
-        // StartAfterDelay();
     }
 
     private void OnVideoFinished(VideoPlayer vp)
     {
-        // if (nextButton != null)
-        //     nextButton.SetActive(true);
-
         GoToNextScene();
     }
 

@@ -32,7 +32,6 @@ public class InfiniteLightMovement : MonoBehaviour
             return;
         }
 
-        // Always snap to first waypoint
         Vector2 startPos = waypoints[0].position;
         if (rb) rb.position = startPos;
         else transform.position = startPos;

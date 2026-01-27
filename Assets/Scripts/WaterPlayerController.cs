@@ -60,8 +60,6 @@ public class WaterPlayerController : MonoBehaviour
             input = joystick.GetInputDirection();
         if (input.magnitude < inputThreshold) input = new Vector2(0f, 0f);
 
-        // Removed tutorial movement tracking - no longer needed
-
         // Jump input
         bool jumpPressed = Input.GetKeyDown(KeyCode.Space);
         if (jumpButton)
@@ -136,7 +134,6 @@ public class WaterPlayerController : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        // Enter water layer
         if (((1 << other.gameObject.layer) & waterMask) != 0)
         {
             inWater = true;
@@ -144,18 +141,16 @@ public class WaterPlayerController : MonoBehaviour
             nextJumpTime -= jumpCoolDown;
         }
 
-        // 🔹 Detect hiding in coral
         if (other.CompareTag("HidingSpot"))
         {
             if (!hasNotifiedFirstHide)
             {
                 hasNotifiedFirstHide = true;
 
-                // Find TutorialManager and call OnPlayerHidden()
                 TutorialManager tutorial = FindFirstObjectByType<TutorialManager>();
                 if (tutorial != null)
                 {
-                    tutorial.OnPlayerHidden(other.gameObject); // 👈 pass the coral the player is hiding in
+                    tutorial.OnPlayerHidden(other.gameObject); 
                 }
             }
         }
